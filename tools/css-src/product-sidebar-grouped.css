@@ -1,0 +1,74 @@
+/* Approved product-family navigation for all eleven product detail pages. */
+.product-sidebar-grouped .product-layout { grid-template-columns: 235px minmax(0, 1fr); gap: 32px; align-items: start; padding-top: 24px; padding-bottom: 36px; }
+.product-sidebar-grouped .product-summary-grid { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
+.product-sidebar-grouped .range-sidebar > h2 { padding: 14px 16px; font-size: 16px; line-height: 1.5; }
+.product-sidebar-grouped .product-family-menu { display: block; }
+.product-sidebar-grouped .product-family-menu > .product-family-group { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--line); }
+.product-sidebar-grouped .product-family-group > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.product-sidebar-grouped .product-family-label { flex: 1; min-width: 0; }
+.product-sidebar-grouped .product-family-count { flex: 0 0 auto; color: var(--muted); font-size: 11px; font-weight: 400; }
+.product-sidebar-grouped .product-family-group > summary:after { content: '\25b8'; flex: 0 0 auto; font-size: 14px; color: var(--green-dark); }
+.product-sidebar-grouped .product-family-group[open] > summary:after { content: '\25be'; }
+.product-sidebar-grouped .product-family-group.is-current > summary { color: var(--brand-ink); background: var(--green-light); }
+.product-sidebar-grouped .product-family-group > summary:hover { background: var(--paper); }
+.product-sidebar-grouped .product-family-links { padding: 0 0 6px; }
+.product-sidebar-grouped .product-family-group:not([open]) > .product-family-links { display: none; }
+.product-sidebar-grouped .product-family-links > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 34px;
+  padding: 7px 14px 7px 25px;
+  border-left: 3px solid transparent;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.product-sidebar-grouped .product-family-links > a:hover { color: var(--brand-ink); background: var(--paper); }
+.product-sidebar-grouped .product-family-links > a[aria-current=page] { border-left-color: var(--caramel); color: var(--brand-ink); background: var(--green-light); font-weight: 600; }
+.product-sidebar-grouped .product-family-direct {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.product-sidebar-grouped .product-family-direct > span:last-child { flex-shrink: 0; color: var(--green-dark); }
+.product-sidebar-grouped .product-family-direct:hover { color: var(--brand-ink); background: var(--paper); }
+.product-sidebar-grouped .sidebar-contact-compact { margin: 0; padding: 14px 12px; border-top: 0; }
+.product-sidebar-grouped .sidebar-contact-compact .button { width: 100%; min-height: 44px; padding: 10px 12px; font-size: 13px; }
+.product-sidebar-grouped .product-family-direct[aria-current=page] {
+  padding-left: 9px;
+  border-left: 3px solid var(--caramel);
+  color: var(--brand-ink);
+  background: var(--green-light);
+}
+@media (max-width: 1000px) {
+  .product-sidebar-grouped .product-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .product-sidebar-grouped .product-layout > .range-sidebar { display: none; }
+  .product-sidebar-grouped .product-directory-mobile { display: block; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+  .product-sidebar-grouped .product-directory-mobile > summary { padding: 13px 16px; font-size: 14px; background: var(--green-light); }
+}
+@media (max-width: 700px) {
+  .product-sidebar-grouped .product-summary-grid { grid-template-columns: minmax(0, 1fr); }
+  .product-sidebar-grouped .product-layout { padding-top: 20px; padding-bottom: 32px; }
+}

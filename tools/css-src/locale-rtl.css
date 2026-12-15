@@ -1,0 +1,73 @@
+/* Arabic (html[lang=ar]) mirrors for physical left/right declarations in the
+   base layers. Appended last inside site.css; selectors never match en/ru
+   pages, so their computed styles stay byte-identical. */
+
+/* header + navigation */
+html[lang=ar] .localized-parity .header-row nav{margin-left:0;margin-right:auto}
+html[lang=ar] .localized-parity .menu-toggle{margin-left:0;margin-right:auto}
+html[lang=ar] .localized-parity .language{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:16px}
+html[lang=ar] .localized-parity .language-switch .language-options{left:0;right:auto}
+
+/* utility strip separators */
+html[lang=ar] .localized-parity .buyer-strip span{border-left:1px solid #ffffff38;border-right:0}
+html[lang=ar] .localized-parity .buyer-strip span:first-child{border-right:1px solid #ffffff38;border-left:1px solid #ffffff38}
+
+/* banner chrome */
+html[lang=ar] .localized-parity .banner-prev{left:auto;right:15px}
+html[lang=ar] .localized-parity .banner-next{left:15px;right:auto}
+html[lang=ar] .localized-parity .banner-play{border-left:0;border-right:1px solid rgba(255,255,255,.4)}
+html[lang=ar] .localized-parity .banner-art-label{left:22px;right:auto}
+/* the "1 / 5" slide counter is written by JS as Latin digits; keep its order */
+html[lang=ar] .localized-parity .banner-counter{direction:ltr;unicode-bidi:isolate}
+
+/* content blocks */
+html[lang=ar] .localized-parity .company-main{border-left:0;border-right:8px solid var(--green)}
+html[lang=ar] .localized-parity .company-bullets li{padding-left:0;padding-right:24px}
+html[lang=ar] .localized-parity .company-bullets li:before{left:auto;right:0}
+html[lang=ar] .localized-parity .technical-layout ul{padding-left:0;padding-right:18px}
+html[lang=ar] .localized-parity .benefit-list{padding-left:0;padding-right:20px}
+html[lang=ar] .localized-parity .product-visual .image-caption{left:auto;right:12px}
+html[lang=ar] .localized-parity .anchor-nav a{border-left:1px solid var(--line);border-right:0}
+html[lang=ar] .localized-parity .product-range-index a{border-left:1px solid #edf0eb;border-right:0}
+html[lang=ar] .localized-parity .application-list>a>span{left:6px;right:auto}
+html[lang=ar] .localized-parity .draft-dot{margin-left:0;margin-right:auto}
+html[lang=ar] .localized-parity .top-button{left:18px;right:auto}
+html[lang=ar] .localized-parity .blog-categories>button{text-align:right;border-left:1px solid var(--line);border-right:0}
+
+/* range links + product sidebar */
+html[lang=ar] .localized-parity .range-links a[aria-current]{border-left:0;border-right:3px solid var(--caramel);padding-left:0;padding-right:15px}
+html[lang=ar] .localized-parity .catalog-layout .range-links a,html[lang=ar] .localized-parity .product-layout .range-links a{border-left:1px solid var(--line);border-right:0}
+html[lang=ar] .localized-parity .product-family-links > a{padding-left:14px;padding-right:25px;border-left:0;border-right:3px solid transparent}
+html[lang=ar] .localized-parity .product-family-links > a[aria-current=page]{border-right-color:var(--caramel);border-left-color:transparent}
+html[lang=ar] .localized-parity .product-family-direct[aria-current=page]{padding-left:12px;padding-right:9px;border-left:0;border-right:3px solid var(--caramel)}
+html[lang=ar] .localized-parity .product-grade-note{border-left:0;border-right:2px solid #b8945c}
+html[lang=ar] .localized-parity .product-directory-mobile .range-links a[aria-current]{padding-left:0;padding-right:9px}
+
+/* accent boxes: border moves to the right, rounded corners to the left */
+html[lang=ar] .localized-parity .review{border-left:0;border-right:3px solid #ba8a4d;border-radius:3px 0 0 3px}
+html[lang=ar] .client-preview .scope-note{border-left:0;border-right:2px solid var(--line);border-radius:3px 0 0 3px}
+
+/* company photos gutter */
+html[lang=ar] .localized-parity .company-photos{padding-right:0;padding-left:56px}
+
+@media(max-width:1200px){html[lang=ar] .localized-parity .language{padding-left:0;padding-right:12px}}
+@media(max-width:1000px){
+ html[lang=ar] .localized-parity .company-photos{padding-left:40px}
+ html[lang=ar] .localized-parity .range-links a[aria-current]{padding-left:0;padding-right:11px}
+}
+@media(max-width:900px){
+ html[lang=ar] .localized-parity .banner-prev{left:auto;right:10px}
+ html[lang=ar] .localized-parity .banner-next{left:10px;right:auto}
+ html[lang=ar] .localized-parity .banner-art-label{left:13px;right:auto}
+}
+@media(max-width:700px){
+ html[lang=ar] .localized-parity .company-photos{padding-left:44px}
+ html[lang=ar] .localized-parity .catalog-layout .range-links a[aria-current],html[lang=ar] .localized-parity .product-layout .range-links a[aria-current]{padding-left:0;padding-right:7px}
+}
+@media(max-width:600px){
+ html[lang=ar] .localized-parity .buyer-strip span:first-child{border-right:0}
+ html[lang=ar] .localized-parity .top-button{left:10px;right:auto}
+ html[lang=ar] .localized-parity .banner-prev{left:auto;right:6px}
+ html[lang=ar] .localized-parity .banner-next{left:6px;right:auto}
+ html[lang=ar] .localized-parity .language.language-switch{padding-left:0;padding-right:9px}
+}

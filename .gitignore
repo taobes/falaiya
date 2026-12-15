@@ -1,0 +1,21 @@
+# Dependencies & build artifacts
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+.cache/
+*.log
+*.tmp
+
+# Editor / OS
+.vscode/
+.trae/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local temp
+*.swp
+*.bak

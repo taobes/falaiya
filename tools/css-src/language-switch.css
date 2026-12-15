@@ -1,0 +1,16 @@
+/* Compact language menu on the English pages. */
+.language-switch{position:relative;white-space:nowrap}
+.language-switch summary{cursor:pointer;list-style:none;font-size:12px;font-weight:700;color:var(--green-dark)}
+.language-switch summary::-webkit-details-marker{display:none}
+.language-switch summary:after{content:"⌄";font-size:11px;margin-inline-start:5px}
+.language-switch details[open] summary:after{content:"⌃"}
+.language-switch .language-options{position:absolute;top:calc(100% + 17px);right:0;min-width:140px;padding:7px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px #1c302326;z-index:40}
+.language-switch .language-options a{display:block;padding:8px 10px;font-size:12px;color:var(--ink)}
+.language-switch .language-options a:hover,.language-switch .language-options a:focus-visible{background:var(--green-light);color:var(--green-dark)}
+@media(max-width:600px){
+ .language.language-switch{display:block;padding-left:9px}
+ .language-switch .language-options{right:0}
+}
+@media(max-width:480px){
+ .header-row:has(.language-switch) .header-quote{display:none}
+}

@@ -1,0 +1,39 @@
+/* Language-specific adjustments; page components remain the English components. */
+.localized-parity .header-row{gap:14px}
+.localized-parity .header-row nav{gap:14px;font-size:12px}
+.localized-parity .header-quote{font-size:11px}
+.localized-parity h1,.localized-parity h2,.localized-parity h3,
+.localized-parity .product-full-name,.localized-parity .catalog-full-name{overflow-wrap:anywhere}
+.localized-parity .button{white-space:normal}
+.localized-parity .banner-content h1{max-width:760px}
+.localized-parity .banner-art-label{max-width:360px}
+.localized-parity .form-feedback pre{white-space:pre-wrap;overflow-wrap:anywhere}
+/* Arabic type; html[dir=rtl] mirrors the layout, Latin contact values stay LTR. */
+html[lang=ar] .localized-parity{font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.85}
+html[lang=ar] .localized-parity h1,html[lang=ar] .localized-parity h2,html[lang=ar] .localized-parity h3{line-height:1.5;letter-spacing:0}
+html[lang=ar] .localized-parity :is(p,h1,h2,h3,h4,dt,dd,figcaption,th,td,textarea),
+html[lang=ar] .localized-parity .form-grid label>span,
+html[lang=ar] .localized-parity .product-family-label,
+html[lang=ar] .localized-parity .scene-placeholder-title,
+html[lang=ar] .localized-parity .scene-placeholder-description,
+html[lang=ar] .localized-parity .scene-placeholder-note{text-align:right}
+html[lang=ar] .localized-parity a[href^="tel:"],
+html[lang=ar] .localized-parity a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate}
+html[lang=ar] .localized-parity input[type=email]{direction:ltr;text-align:left}
+@media(max-width:1180px){
+ .localized-parity .header-row{height:80px}
+ .localized-parity .menu-toggle{display:flex;align-items:center;gap:12px;min-height:42px;margin-left:auto;padding:9px 12px;border:1px solid #c3cebd;background:#fff;font-size:12px}
+ .localized-parity .header-row nav{display:none;position:absolute;top:80px;left:0;right:0;margin:0;padding:16px 24px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;font-size:14px;max-height:calc(100vh - 80px);overflow:auto}
+ .localized-parity .header-row nav.open{display:flex}
+ .localized-parity .header-row nav a{padding:11px 0}
+ .localized-parity .header-row nav a[aria-current=page]:after{display:none}
+}
+@media(max-width:700px){
+ .localized-parity .banner-art-label{max-width:230px}
+ .localized-parity .product-family-label{overflow-wrap:anywhere}
+}
+@media(max-width:500px){
+ .localized-parity .header-quote{display:none}
+ .localized-parity .language.language-switch{display:block}
+ .localized-parity .header-row .brand,.localized-parity .header-row .brand img{width:120px}
+}

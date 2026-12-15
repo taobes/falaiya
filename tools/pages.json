@@ -1,0 +1,803 @@
+[
+    {
+        "path":  "about.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "about",
+        "closing":  true,
+        "title":  "About FALAIYA | FALAIYA Food Ingredients",
+        "description":  "Learn how FALAIYA coordinates food emulsifier selection, application evaluation and supply support for overseas buyers."
+    },
+    {
+        "path":  "application-bakery.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Bakery emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Bread, cakes and frozen dough have different requirements. Start with the structure you want to achieve."
+    },
+    {
+        "path":  "application-beverages.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Beverages \u0026amp; Creamer emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Liquid beverages and spray-dried creamers need different approaches to dispersion and emulsion stability."
+    },
+    {
+        "path":  "application-chocolate.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Chocolate \u0026amp; Confectionery emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Flow behaviour, mould filling and coating are useful starting points for a chocolate emulsifier brief."
+    },
+    {
+        "path":  "application-dairy.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Dairy \u0026amp; Ice Cream emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Emulsion, aeration and freezing conditions shape very different product briefs. Share your process before selecting an emulsifier."
+    },
+    {
+        "path":  "application-fats.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Fats \u0026amp; Oils emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Margarine, shortening and other emulsified fat products call for a close look at the fat blend and production process."
+    },
+    {
+        "path":  "application-noodles.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Noodles \u0026amp; Flour Products emulsifier applications | FALAIYA Food Ingredients",
+        "description":  "Fresh, dried, instant and frozen flour products each need a specific texture and handling brief."
+    },
+    {
+        "path":  "applications.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Applications | FALAIYA Food Ingredients",
+        "description":  "Explore food emulsifier applications in bakery, dairy, chocolate, beverages, fats and flour products."
+    },
+    {
+        "path":  "ar/about.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "about",
+        "closing":  true,
+        "title":  "عن FALAIYA | FALAIYA Food Ingredients",
+        "description":  "تعرّف كيف تنسق FALAIYA اختيار المستحلبات الغذائية وتقييم تطبيقها ودعم توريدها للمشترين الدوليين."
+    },
+    {
+        "path":  "ar/application-bakery.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: المخبوزات | FALAIYA Food Ingredients",
+        "description":  "يختلف الخبز والكعك والعجين المجمد في احتياجاته. ابدأ بالبنية المطلوبة للمنتج."
+    },
+    {
+        "path":  "ar/application-beverages.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: المشروبات ومبيضات القهوة | FALAIYA Food Ingredients",
+        "description":  "تختلف المشروبات السائلة ومبيضات القهوة المجففة في التشتت وثبات المستحلب."
+    },
+    {
+        "path":  "ar/application-chocolate.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: الشوكولاتة والحلويات | FALAIYA Food Ingredients",
+        "description":  "يُعد الانسياب وملء القوالب والتغطية نقاط بداية مهمة عند اختيار مستحلب الشوكولاتة."
+    },
+    {
+        "path":  "ar/application-dairy.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: الألبان والآيس كريم | FALAIYA Food Ingredients",
+        "description":  "تؤثر ظروف الاستحلاب والخفق والتجميد بطرق مختلفة؛ صف العملية قبل اختيار المستحلب."
+    },
+    {
+        "path":  "ar/application-fats.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: الدهون والزيوت | FALAIYA Food Ingredients",
+        "description":  "يعتمد اختيار المستحلب للمارغرين والسمن الصناعي والمنتجات الدهنية على خليط الدهون وعملية التصنيع."
+    },
+    {
+        "path":  "ar/application-noodles.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "تطبيقات المستحلبات: المعكرونة ومنتجات الدقيق | FALAIYA Food Ingredients",
+        "description":  "تختلف المنتجات الطازجة والمجففة والفورية والمجمدة في متطلبات القوام والمناولة والتخزين."
+    },
+    {
+        "path":  "ar/applications.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "التطبيقات | FALAIYA Food Ingredients",
+        "description":  "استكشف تطبيقات المستحلبات الغذائية في المخبوزات والألبان والشوكولاتة والمشروبات والدهون ومنتجات الدقيق."
+    },
+    {
+        "path":  "ar/blog.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "المدونة | FALAIYA Food Ingredients",
+        "description":  "ملاحظات عملية عن المستحلبات الغذائية: كيف تقارن الأصناف وتُعدّ تجربة تطبيقية وطلب عرض سعر يمكن للمورّد الرد عليه."
+    },
+    {
+        "path":  "ar/blog-bakery-emulsifier-evaluation.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "التحضير لتقييم مستحلب للمخبوزات | FALAIYA Food Ingredients",
+        "description":  "التحضير لتقييم مستحلب للمخبوزات — مقالات المكونات الغذائية من FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-14"
+    },
+    {
+        "path":  "ar/blog-choosing-food-emulsifiers.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "اختيار المستحلب الغذائي: ابدأ بالتطبيق | FALAIYA Food Ingredients",
+        "description":  "اختيار المستحلب الغذائي: ابدأ بالتطبيق — مقالات المكونات الغذائية من FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-13"
+    },
+    {
+        "path":  "ar/blog-preparing-an-emulsifier-quotation.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "ما الذي تذكره في طلب عرض سعر لمستحلب غذائي؟ | FALAIYA Food Ingredients",
+        "description":  "ما الذي تذكره في طلب عرض سعر لمستحلب غذائي؟ — مقالات المكونات الغذائية من FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-15"
+    },
+    {
+        "path":  "ar/contact.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "contact",
+        "closing":  false,
+        "title":  "الاتصال والاستفسارات — FALAIYA Food Ingredients",
+        "description":  "تواصل مع FALAIYA بشأن أصناف المستحلبات الغذائية والعينات والمستندات الفنية وعروض التصدير."
+    },
+    {
+        "path":  "ar/enquiry.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  false,
+        "title":  "إعداد الاستفسار — FALAIYA Food Ingredients",
+        "description":  "حضّر استفسار المستحلب الغذائي مع المنتج والتطبيق والكمية والوجهة قبل مراسلة FALAIYA."
+    },
+    {
+        "path":  "ar/index.html",
+        "locale":  "ar",
+        "pageType":  "home",
+        "nav":  "home",
+        "closing":  true,
+        "title":  "توريد مدروس للمستحلبات الغذائية — FALAIYA Food Ingredients",
+        "description":  "مستحلبات غذائية وإرشاد تطبيقي وتوريد مكونات من FALAIYA Food Ingredients."
+    },
+    {
+        "path":  "ar/privacy.html",
+        "locale":  "ar",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  true,
+        "title":  "إشعار الخصوصية — FALAIYA Food Ingredients",
+        "description":  "اقرأ كيف يتعامل موقع FALAIYA الثابت مع معلومات الاستفسار ومسودات البريد المعدة محلياً."
+    },
+    {
+        "path":  "ar/product-citrem.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CITREM — إسترات حمض الستريك لأحادي وثنائي الغليسريد | FALAIYA Food Ingredients",
+        "description":  "مستحلب من إسترات حمض الستريك لبعض الأنظمة الغذائية المستحلبة. يبدأ الاختيار بالتركيب وظروف المعالجة والثبات المطلوب."
+    },
+    {
+        "path":  "ar/product-csl.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CSL — ستيارويل لاكتيلات الكالسيوم | FALAIYA Food Ingredients",
+        "description":  "مستحلب لبعض تركيبات الدقيق وغيرها من الأغذية. ناقش ظروف المعالجة والقوام النهائي المطلوب عند مقارنة الأصناف المتاحة."
+    },
+    {
+        "path":  "ar/product-datem.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "DATEM — إسترات حمض ثنائي الأسيتيل الطرطريك لأحادي وثنائي الغليسريد | FALAIYA Food Ingredients",
+        "description":  "مستحلب يركز على المخبوزات لتطوير قوة العجين واحتفاظه بالغاز وبنية الرغيف، مع استخدامات محددة أخرى في منتجات الدقيق."
+    },
+    {
+        "path":  "ar/product-gml.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GML — أحادي لورات الغليسيرول | FALAIYA Food Ingredients",
+        "description":  "غليسريد من حمض اللوريك يُقدم لتقييم المكون حسب التطبيق. يجب تحديد الصنف والاستخدام المسموح به في الوجهة المقصودة."
+    },
+    {
+        "path":  "ar/product-gms.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GMS — أحادي وثنائي غليسريد الأحماض الدهنية | FALAIYA Food Ingredients",
+        "description":  "مجموعة متعددة الاستخدامات من المستحلبات للمخبوزات والحلويات المجمدة والمنتجات الدهنية. اختر الصنف وفق العملية والتركيب ومتطلبات المنتج النهائي."
+    },
+    {
+        "path":  "ar/product-lecithin.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "ليسيثين الصويا | FALAIYA Food Ingredients",
+        "description":  "مستحلب من مصدر الصويا للشوكولاتة والمخبوزات والمنتجات الدهنية وبعض تطبيقات تصنيع المساحيق. يصف الكتالوج المتاح منتجاً سائلاً."
+    },
+    {
+        "path":  "ar/product-pge.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGE — إسترات البولي غليسيرول والأحماض الدهنية | FALAIYA Food Ingredients",
+        "description":  "مجموعة واسعة من المستحلبات يعتمد سلوكها على الصنف. ابدأ بنوع الغذاء وظروف العملية والمستحلب المطلوب قبل اختيار المنتج."
+    },
+    {
+        "path":  "ar/product-pgms.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGMS — إسترات البروبيلين غليكول والأحماض الدهنية | FALAIYA Food Ingredients",
+        "description":  "مستحلب لبعض الأنظمة الغذائية المهواة والدهنية التي تحتاج إلى تشتت الدهون وبنية الرغوة معاً."
+    },
+    {
+        "path":  "ar/product-pgpr.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGPR — بولي غليسيرول بولي ريسينوليات | FALAIYA Food Ingredients",
+        "description":  "مستحلب يستخدم في الشوكولاتة وبعض الأنظمة الدهنية لدعم الانسياب والتصنيع. يُعد نقطة بداية مفيدة عند التركيز على ملء القوالب وسلوك التغطية."
+    },
+    {
+        "path":  "ar/products.html",
+        "locale":  "ar",
+        "pageType":  "products",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "دليل المنتجات — FALAIYA Food Ingredients",
+        "description":  "تصفح 11 مجموعة من المستحلبات الغذائية، منها GMS وPGPR وDATEM وSSL والليسيثين وإسترات السكروز."
+    },
+    {
+        "path":  "ar/product-ssl.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "SSL — ستيارويل لاكتيلات الصوديوم | FALAIYA Food Ingredients",
+        "description":  "مستحلب لبعض المخبوزات والأنظمة الغذائية الأخرى، ويركز تقييم تطبيقه غالباً على مناولة العجين والبنية والقوام."
+    },
+    {
+        "path":  "ar/product-sugar-esters.html",
+        "locale":  "ar",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Sugar Esters — إسترات السكروز والأحماض الدهنية | FALAIYA Food Ingredients",
+        "description":  "مجموعة مستحلبات لتطبيقات غذائية متعددة تختلف حسب الصنف. تُعد قيمة HLB وتركيب الإسترات ومحتوى البروتين والدهون عوامل مهمة في الاختيار."
+    },
+    {
+        "path":  "ar/quality.html",
+        "locale":  "ar",
+        "pageType":  "applications",
+        "nav":  "quality",
+        "closing":  true,
+        "title":  "الجودة والتوريد — FALAIYA Food Ingredients",
+        "description":  "تعرف كيف تنسق FALAIYA مواصفات الأصناف وطلبات المستندات والعينات والعبوات والتوريد للتصدير."
+    },
+    {
+        "path":  "blog.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Blog | FALAIYA Food Ingredients",
+        "description":  "Practical notes on food emulsifiers: how to compare grades, prepare an application trial, and build a quotation request a supplier can answer."
+    },
+    {
+        "path":  "blog-bakery-emulsifier-evaluation.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Preparing a bakery emulsifier evaluation | FALAIYA Food Ingredients",
+        "description":  "Preparing a bakery emulsifier evaluation — food ingredient articles from FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-14"
+    },
+    {
+        "path":  "blog-choosing-food-emulsifiers.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Choosing a food emulsifier: start with the application | FALAIYA Food Ingredients",
+        "description":  "Choosing a food emulsifier: start with the application — food ingredient articles from FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-13"
+    },
+    {
+        "path":  "blog-preparing-an-emulsifier-quotation.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "What to include in a food emulsifier quotation request | FALAIYA Food Ingredients",
+        "description":  "What to include in a food emulsifier quotation request — food ingredient articles from FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-15"
+    },
+    {
+        "path":  "contact.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "contact",
+        "closing":  false,
+        "title":  "Contact \u0026amp; enquiries | FALAIYA Food Ingredients",
+        "description":  "Contact FALAIYA about food emulsifier grades, samples, technical documents and export quotations."
+    },
+    {
+        "path":  "enquiry.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  false,
+        "title":  "Enquiry preparation | FALAIYA Food Ingredients",
+        "description":  "Prepare a food emulsifier enquiry with product, application, quantity and destination details before emailing FALAIYA."
+    },
+    {
+        "path":  "index.html",
+        "locale":  "en",
+        "pageType":  "home",
+        "nav":  "home",
+        "closing":  true,
+        "title":  "Food emulsifiers, thoughtfully supplied | FALAIYA Food Ingredients",
+        "description":  "Food emulsifiers, application guidance and ingredient supply from FALAIYA Food Ingredients."
+    },
+    {
+        "path":  "privacy.html",
+        "locale":  "en",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  true,
+        "title":  "Privacy notice | FALAIYA Food Ingredients",
+        "description":  "Read how this static FALAIYA website handles enquiry information and locally prepared email drafts."
+    },
+    {
+        "path":  "product-citrem.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CITREM — Citric Acid Esters of Mono- and Diglycerides | FALAIYA Food Ingredients",
+        "description":  "A citric-acid ester emulsifier for selected emulsified food systems. Product selection starts with the composition, processing conditions and required stability."
+    },
+    {
+        "path":  "product-csl.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CSL — Calcium Stearoyl Lactylate | FALAIYA Food Ingredients",
+        "description":  "An emulsifier for selected flour-based and other food formulations. Discuss processing conditions and the desired finished texture when comparing available grades."
+    },
+    {
+        "path":  "product-datem.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "DATEM — Diacetyl Tartaric Acid Esters of Mono- and Diglycerides | FALAIYA Food Ingredients",
+        "description":  "A bakery-focused emulsifier for formulation work around dough strength, gas retention and loaf structure, with further selected uses in flour-based foods."
+    },
+    {
+        "path":  "product-gml.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GML — Glycerol Monolaurate | FALAIYA Food Ingredients",
+        "description":  "A lauric-acid glyceride supplied for application-led ingredient evaluation. Product grade and permitted use need to be established for the intended destination."
+    },
+    {
+        "path":  "product-gms.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GMS — Mono- and Diglycerides of Fatty Acids | FALAIYA Food Ingredients",
+        "description":  "A versatile emulsifier family for bakery, frozen desserts and fat-based foods. Select the grade around your process, composition and finished-product requirements."
+    },
+    {
+        "path":  "product-lecithin.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Soya Lecithin | FALAIYA Food Ingredients",
+        "description":  "A soy-derived emulsifier for chocolate, bakery, fat-based foods and selected powder-processing applications. The supplied catalogue describes a liquid product."
+    },
+    {
+        "path":  "product-pge.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGE — Polyglycerol Esters of Fatty Acids | FALAIYA Food Ingredients",
+        "description":  "A broad emulsifier family whose behaviour depends on the grade. Begin with the food system, processing conditions and desired emulsion before selecting a product."
+    },
+    {
+        "path":  "product-pgms.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGMS — Propylene Glycol Esters of Fatty Acids | FALAIYA Food Ingredients",
+        "description":  "An emulsifier for selected aerated and fat-based food systems, where fat dispersion and foam structure need to work together."
+    },
+    {
+        "path":  "product-pgpr.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGPR — Polyglycerol Polyricinoleate | FALAIYA Food Ingredients",
+        "description":  "An emulsifier used in chocolate and selected fat-based systems to support flow and processing. A useful starting point when mould filling and coating behaviour are central to the brief."
+    },
+    {
+        "path":  "products.html",
+        "locale":  "en",
+        "pageType":  "products",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Product directory | FALAIYA Food Ingredients",
+        "description":  "Browse 11 food emulsifier families, including GMS, PGPR, DATEM, SSL, lecithin and sugar esters."
+    },
+    {
+        "path":  "product-ssl.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "SSL — Sodium Stearoyl Lactylate | FALAIYA Food Ingredients",
+        "description":  "An emulsifier used in selected bakery and other food systems, with application work often focused on dough handling, structure and texture."
+    },
+    {
+        "path":  "product-sugar-esters.html",
+        "locale":  "en",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Sugar Esters — Sucrose Esters of Fatty Acids | FALAIYA Food Ingredients",
+        "description":  "A grade-dependent emulsifier family for a range of food systems. HLB, ester composition and the food’s protein and fat content are important to the selection discussion."
+    },
+    {
+        "path":  "quality.html",
+        "locale":  "en",
+        "pageType":  "applications",
+        "nav":  "quality",
+        "closing":  true,
+        "title":  "Quality \u0026amp; supply | FALAIYA Food Ingredients",
+        "description":  "See how FALAIYA coordinates grade specifications, document requests, samples, packaging and export supply."
+    },
+    {
+        "path":  "ru/about.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "about",
+        "closing":  true,
+        "title":  "О компании FALAIYA | FALAIYA Food Ingredients",
+        "description":  "Узнайте, как FALAIYA помогает зарубежным покупателям с подбором пищевых эмульгаторов, оценкой применения и поставками."
+    },
+    {
+        "path":  "ru/application-bakery.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Хлебопечение | FALAIYA Food Ingredients",
+        "description":  "Хлеб, кексы и замороженное тесто требуют разных решений. Начните с желаемой структуры изделия."
+    },
+    {
+        "path":  "ru/application-beverages.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Напитки и сухие сливки | FALAIYA Food Ingredients",
+        "description":  "Для жидких напитков и сухих сливок нужны разные подходы к диспергированию и устойчивости эмульсии."
+    },
+    {
+        "path":  "ru/application-chocolate.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Шоколад и кондитерские изделия | FALAIYA Food Ingredients",
+        "description":  "Для шоколада важны текучесть, заполнение форм и поведение при глазировании."
+    },
+    {
+        "path":  "ru/application-dairy.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Молочные продукты и мороженое | FALAIYA Food Ingredients",
+        "description":  "Эмульсия, взбивание и замораживание по-разному влияют на выбор ингредиента. Опишите процесс перед подбором эмульгатора."
+    },
+    {
+        "path":  "ru/application-fats.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Жиры и масла | FALAIYA Food Ingredients",
+        "description":  "Для маргарина, шортенинга и других эмульгированных жиров важны состав жировой смеси и процесс производства."
+    },
+    {
+        "path":  "ru/application-noodles.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение эмульгаторов: Лапша и мучные изделия | FALAIYA Food Ingredients",
+        "description":  "Свежие, сухие, быстрого приготовления и замороженные изделия требуют разных свойств при обработке и хранении."
+    },
+    {
+        "path":  "ru/applications.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "applications",
+        "closing":  true,
+        "title":  "Применение | FALAIYA Food Ingredients",
+        "description":  "Изучите применение пищевых эмульгаторов в выпечке, молочных продуктах, шоколаде, напитках, жирах и мучных изделиях."
+    },
+    {
+        "path":  "ru/blog.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Блог | FALAIYA Food Ingredients",
+        "description":  "Практические заметки о пищевых эмульгаторах: как сравнивать марки, готовить испытание в продукте и составлять запрос, на который ответит поставщик."
+    },
+    {
+        "path":  "ru/blog-bakery-emulsifier-evaluation.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Как подготовить испытание эмульгатора для выпечки | FALAIYA Food Ingredients",
+        "description":  "Подготовка испытания эмульгатора для выпечки — статьи о пищевых ингредиентах от FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-14"
+    },
+    {
+        "path":  "ru/blog-choosing-food-emulsifiers.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Как выбрать пищевой эмульгатор: начните с применения | FALAIYA Food Ingredients",
+        "description":  "Выбор пищевого эмульгатора: начните с применения — статьи о пищевых ингредиентах от FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-13"
+    },
+    {
+        "path":  "ru/blog-preparing-an-emulsifier-quotation.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "blog",
+        "closing":  true,
+        "title":  "Что включить в запрос цены на пищевой эмульгатор | FALAIYA Food Ingredients",
+        "description":  "Что включить в запрос цены на пищевой эмульгатор — статьи о пищевых ингредиентах от FALAIYA.",
+        "ogType":  "article",
+        "date":  "2026-12-15"
+    },
+    {
+        "path":  "ru/contact.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "contact",
+        "closing":  false,
+        "title":  "Контакты и запросы — FALAIYA Food Ingredients",
+        "description":  "Свяжитесь с FALAIYA по вопросам марок пищевых эмульгаторов, образцов, технических документов и экспортных предложений."
+    },
+    {
+        "path":  "ru/enquiry.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  false,
+        "title":  "Подготовка запроса — FALAIYA Food Ingredients",
+        "description":  "Подготовьте запрос с продуктом, применением, количеством и местом назначения перед отправкой письма в FALAIYA."
+    },
+    {
+        "path":  "ru/index.html",
+        "locale":  "ru",
+        "pageType":  "home",
+        "nav":  "home",
+        "closing":  true,
+        "title":  "Продуманная поставка пищевых эмульгаторов — FALAIYA Food Ingredients",
+        "description":  "Пищевые эмульгаторы, консультации по применению и поставка ингредиентов от FALAIYA Food Ingredients."
+    },
+    {
+        "path":  "ru/privacy.html",
+        "locale":  "ru",
+        "pageType":  "standard",
+        "nav":  "none",
+        "closing":  true,
+        "title":  "Уведомление о конфиденциальности — FALAIYA Food Ingredients",
+        "description":  "Узнайте, как статический сайт FALAIYA обрабатывает сведения запроса и локально подготовленные письма."
+    },
+    {
+        "path":  "ru/product-citrem.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CITREM — Эфиры лимонной кислоты моно- и диглицеридов | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор на основе эфиров лимонной кислоты для отдельных пищевых эмульсий. Подбор начинается с состава, условий обработки и требуемой стабильности."
+    },
+    {
+        "path":  "ru/product-csl.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "CSL — Стеароиллактилат кальция | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор для отдельных мучных и других пищевых рецептур. Сравнивая марки, обсудите условия обработки и требуемую текстуру готового продукта."
+    },
+    {
+        "path":  "ru/product-datem.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "DATEM — Эфиры диацетилвинной кислоты моно- и диглицеридов | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор преимущественно для хлебопечения: прочность теста, удержание газа и структура хлеба, а также отдельные применения в мучных продуктах."
+    },
+    {
+        "path":  "ru/product-gml.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GML — Монолаурат глицерина | FALAIYA Food Ingredients",
+        "description":  "Глицерид лауриновой кислоты для оценки в конкретном применении. Для рынка назначения необходимо установить марку и разрешённое использование."
+    },
+    {
+        "path":  "ru/product-gms.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "GMS — Моно- и диглицериды жирных кислот | FALAIYA Food Ingredients",
+        "description":  "Универсальная группа эмульгаторов для выпечки, замороженных десертов и жировых продуктов. Подбирайте марку с учётом процесса, состава и требований к готовому продукту."
+    },
+    {
+        "path":  "ru/product-lecithin.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Соевый лецитин | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор соевого происхождения для шоколада, выпечки, жировых продуктов и отдельных процессов производства порошков. В предоставленном каталоге описан жидкий продукт."
+    },
+    {
+        "path":  "ru/product-pge.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGE — Эфиры полиглицерина и жирных кислот | FALAIYA Food Ingredients",
+        "description":  "Широкая группа эмульгаторов, свойства которых зависят от марки. Перед выбором определите пищевую систему, условия процесса и нужный тип эмульсии."
+    },
+    {
+        "path":  "ru/product-pgms.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGMS — Эфиры пропиленгликоля и жирных кислот | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор для отдельных взбитых и жировых пищевых систем, где необходимо совместно обеспечить диспергирование жира и структуру пены."
+    },
+    {
+        "path":  "ru/product-pgpr.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "PGPR — Полиглицерилполирицинолеат | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор для шоколада и отдельных жировых систем, помогающий управлять текучестью и обработкой. Подходит для начала обсуждения заполнения форм и глазирования."
+    },
+    {
+        "path":  "ru/products.html",
+        "locale":  "ru",
+        "pageType":  "products",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Каталог продуктов — FALAIYA Food Ingredients",
+        "description":  "Каталог 11 групп пищевых эмульгаторов, включая GMS, PGPR, DATEM, SSL, лецитин и эфиры сахарозы."
+    },
+    {
+        "path":  "ru/product-ssl.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "SSL — Стеароиллактилат натрия | FALAIYA Food Ingredients",
+        "description":  "Эмульгатор для отдельных хлебопекарных и других пищевых систем; оценка применения часто посвящена работе с тестом, структуре и текстуре."
+    },
+    {
+        "path":  "ru/product-sugar-esters.html",
+        "locale":  "ru",
+        "pageType":  "product",
+        "nav":  "products",
+        "closing":  true,
+        "title":  "Sugar Esters — Сложные эфиры сахарозы и жирных кислот | FALAIYA Food Ingredients",
+        "description":  "Группа эмульгаторов для разных пищевых систем, свойства которой зависят от марки. При подборе важны HLB, состав эфиров, содержание белка и жира в продукте."
+    },
+    {
+        "path":  "ru/quality.html",
+        "locale":  "ru",
+        "pageType":  "applications",
+        "nav":  "quality",
+        "closing":  true,
+        "title":  "Качество и поставки — FALAIYA Food Ingredients",
+        "description":  "Узнайте, как FALAIYA координирует спецификации марок, запросы документов, образцы, упаковку и экспортные поставки."
+    }
+]

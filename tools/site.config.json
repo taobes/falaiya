@@ -1,0 +1,149 @@
+{
+  "siteName": "FALAIYA Food Ingredients",
+  "siteUrl": "https://www.falaiya.com",
+  "indexable": true,
+  "ogImage": "assets/og-banner.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 406,
+  "email": "sales@falaiya.com",
+  "phones": [
+    { "href": "+8618967363608", "label": "+86 189 6736 3608" },
+    { "href": "+8615669339678", "label": "+86 156 6933 9678" }
+  ],
+  "brandAlt": "法莱雅 FALAIYA",
+  "menuIcon": "☰",
+  "topIcon": "↑",
+  "copyright": "© 2026 FALAIYA Food Ingredients",
+  "addressHtml": "Room 1804, Guanhai Building,<br>Haijingwan Garden, Longhua District,<br>Haikou, Hainan, China",
+  "localeOrder": ["en", "ru", "ar"],
+  "locales": {
+    "en": {
+      "lang": "en",
+      "dir": null,
+      "ogLocale": "en_US",
+      "summary": "EN",
+      "summaryAria": "Choose language",
+      "skip": "Skip to content",
+      "utility": "Food emulsifiers for food manufacturers, importers & distributors",
+      "emailLabel": "Email: sales@falaiya.com",
+      "brandAria": "FALAIYA home",
+      "navAria": "Main navigation",
+      "menu": "Menu",
+      "quote": "Request a Quote",
+      "quoteHref": "contact.html",
+      "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "products": "Products",
+        "applications": "Applications",
+        "quality": "Quality & Supply",
+        "blog": "Blog",
+        "contact": "Contact"
+      },
+      "closing": {
+        "title": "Looking for a food emulsifier?",
+        "text": "Send your product, application, quantity and destination requirements.",
+        "button": "Send an Enquiry"
+      },
+      "footer": {
+        "about": "FALAIYA Food Ingredients supplies food emulsifiers for overseas food manufacturers, importers and distributors.",
+        "location": "Haikou, Hainan, China",
+        "productsHeading": "Products",
+        "quickHeading": "Quick Links",
+        "contactHeading": "Contact Us",
+        "allProducts": "All Products ›",
+        "noscript": "Email FALAIYA",
+        "privacy": "Privacy Policy",
+        "draft": "",
+        "top": "Back to top"
+      }
+    },
+    "ru": {
+      "lang": "ru",
+      "dir": null,
+      "ogLocale": "ru_RU",
+      "summary": "RU",
+      "summaryAria": "Выбрать язык",
+      "skip": "Перейти к содержанию",
+      "utility": "Пищевые эмульгаторы для производителей, импортёров и дистрибьюторов",
+      "emailLabel": "Эл. почта: sales@falaiya.com",
+      "brandAria": "Главная FALAIYA",
+      "navAria": "Основная навигация",
+      "menu": "Меню",
+      "quote": "Запросить предложение",
+      "quoteHref": "contact.html",
+      "nav": {
+        "home": "Главная",
+        "about": "О компании",
+        "products": "Продукты",
+        "applications": "Применение",
+        "quality": "Качество и поставки",
+        "blog": "Блог",
+        "contact": "Контакты"
+      },
+      "closing": {
+        "title": "Ищете пищевой эмульгатор?",
+        "text": "Пришлите требования к продукту, применению, объёму и месту назначения.",
+        "button": "Отправить запрос"
+      },
+      "footer": {
+        "about": "FALAIYA Food Ingredients предлагает пищевые эмульгаторы зарубежным производителям, импортёрам и дистрибьюторам.",
+        "location": "Haikou, Hainan, China",
+        "productsHeading": "Продукты",
+        "quickHeading": "Быстрые ссылки",
+        "contactHeading": "Связаться с нами",
+        "allProducts": "Все продукты ›",
+        "noscript": "Написать FALAIYA",
+        "privacy": "Конфиденциальность",
+        "draft": "",
+        "top": "Наверх"
+      }
+    },
+    "ar": {
+      "lang": "ar",
+      "dir": "rtl",
+      "ogLocale": "ar_AR",
+      "summary": "AR",
+      "summaryAria": "اختر اللغة",
+      "skip": "انتقل إلى المحتوى",
+      "utility": "مستحلبات غذائية للمصنعين والمستوردين والموزعين",
+      "emailLabel": "البريد الإلكتروني: sales@falaiya.com",
+      "brandAria": "الرئيسية FALAIYA",
+      "navAria": "التنقل الرئيسي",
+      "menu": "القائمة",
+      "quote": "اطلب عرض سعر",
+      "quoteHref": "contact.html",
+      "nav": {
+        "home": "الرئيسية",
+        "about": "من نحن",
+        "products": "المنتجات",
+        "applications": "التطبيقات",
+        "quality": "الجودة والتوريد",
+        "blog": "المدونة",
+        "contact": "اتصل بنا"
+      },
+      "closing": {
+        "title": "هل تبحث عن مستحلب غذائي؟",
+        "text": "أرسل متطلبات المنتج والتطبيق والكمية والوجهة.",
+        "button": "أرسل استفساراً"
+      },
+      "footer": {
+        "about": "تقدم FALAIYA Food Ingredients مستحلبات غذائية للمصنعين والمستوردين والموزعين خارج الصين.",
+        "location": "Haikou, Hainan, China",
+        "productsHeading": "المنتجات",
+        "quickHeading": "روابط سريعة",
+        "contactHeading": "اتصل بنا",
+        "allProducts": "جميع المنتجات ›",
+        "noscript": "راسل FALAIYA",
+        "privacy": "الخصوصية",
+        "draft": "",
+        "top": "العودة إلى الأعلى"
+      }
+    }
+  },
+  "languageLabels": {
+    "en": { "text": "EN", "aria": null },
+    "ru": { "text": "Русский", "aria": "Русский" },
+    "ar": { "text": "العربية", "aria": "العربية" }
+  }
+}
