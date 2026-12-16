@@ -103,7 +103,9 @@
     "networkTitle": "مشكلة في الاتصال.",
     "networkBody": "يرجى التحقق من اتصالك والمحاولة مرة أخرى.",
     "genericTitle": "حدث خطأ ما.",
-    "genericBody": "يرجى المحاولة مرة أخرى أو المراسلة على sales@flaiafood.com."
+    "genericBody": "يرجى المحاولة مرة أخرى أو المراسلة على sales@flaiafood.com.",
+    "unavailableTitle": "الاستفسارات غير متاحة مؤقتاً.",
+    "unavailableBody": "يرجى المحاولة لاحقاً أو المراسلة على sales@flaiafood.com."
   },
   "navBreakpoint": 1181,
   "top": "العودة إلى الأعلى",

@@ -1,4 +1,5 @@
-const base = (process.env.BASE_URL || 'http://127.0.0.1:3100').replace(/\/$/, '');
+const base = (process.env.BASE_URL || 'http://localhost:3102').replace(/\/$/, '');
+const prodMockBase = (process.env.PROD_MOCK_BASE_URL || 'http://127.0.0.1:3100').replace(/\/$/, '');
 const failBase = (process.env.MAIL_FAIL_BASE_URL || 'http://127.0.0.1:3101').replace(/\/$/, '');
 
 const basePayload = {
@@ -88,6 +89,11 @@ check(Number(limited.response.headers.get('retry-after')) > 0, '429: expected Re
 const options = await fetch(`${base}/api/enquiry`, {method: 'OPTIONS'});
 check(options.status === 204, `OPTIONS: got ${options.status}`);
 
+const guarded = await post(`${prodMockBase}/api/enquiry`, {headers: client('10.0.0.8')});
+check(guarded.response.status === 503, `503 guard: got ${guarded.response.status}`);
+check(guarded.json?.error?.code === 'SERVICE_UNAVAILABLE', `503 guard: got ${guarded.json?.error?.code}`);
+check(!guarded.json?.data?.id, '503 guard: must not return a success reference');
+
 const failed = await post(`${failBase}/api/enquiry`, {headers: client('10.0.0.7')});
 check(failed.response.status === 502, `502: got ${failed.response.status}`);
 check(failed.json?.error?.code === 'MAIL_DELIVERY_FAILED', `502: got ${failed.json?.error?.code}`);
@@ -99,4 +105,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('Enquiry checks passed: 200, 400, 403, 413, 415, 429, 502, OPTIONS.');
+console.log('Enquiry checks passed: 200, 400, 403, 413, 415, 429, 502, 503 production-mock guard, OPTIONS.');

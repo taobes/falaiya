@@ -1,6 +1,7 @@
 import {chromium} from '@playwright/test';
 
-const base = process.env.BASE_URL || 'http://127.0.0.1:3100';
+const base = (process.env.BASE_URL || 'http://localhost:3102').replace(/\/$/, '');
+const prodMockBase = (process.env.PROD_MOCK_BASE_URL || 'http://127.0.0.1:3100').replace(/\/$/, '');
 const executablePath = process.env.CHROME_PATH || undefined;
 const failures = [];
 const check = (condition, message) => {
@@ -9,7 +10,7 @@ const check = (condition, message) => {
 
 const browser = await chromium.launch({executablePath});
 
-async function submit(page, {status, body} = {}) {
+async function submit(page, {status, body, urlBase = base} = {}) {
   if (status) {
     await page.route('**/api/enquiry', (route) =>
       route.fulfill({
@@ -20,7 +21,7 @@ async function submit(page, {status, body} = {}) {
     );
   }
 
-  await page.goto(`${base}/contact`, {waitUntil: 'networkidle'});
+  await page.goto(`${urlBase}/contact`, {waitUntil: 'networkidle'});
   await page.fill('input[name="name"]', 'Maria Rossi');
   await page.fill('input[name="email"]', 'maria.rossi@example.com');
   await page.fill('textarea[name="message"]', 'Please quote one tonne of GMS per month.');
@@ -91,6 +92,17 @@ check(limited.disabledDuring, '429: submit should be disabled during countdown')
 check(!limited.disabledAfter, '429: submit should re-enable after countdown');
 check(/too many requests/i.test(limited.status), '429: expected rate-limit message');
 
+const guarded = await (async () => {
+  const page = await browser.newPage();
+  const result = await submit(page, {urlBase: prodMockBase});
+  await page.close();
+  return result;
+})();
+check(/temporarily unavailable/i.test(guarded.status), `503 guard: unexpected text "${guarded.status}"`);
+check(!/enq_/.test(guarded.status), '503 guard: must not show a success reference');
+check(!/thank you/i.test(guarded.status), '503 guard: must not show success copy');
+check(!guarded.buttonDisabled, '503 guard: submit should be enabled again');
+
 await browser.close();
 
 if (failures.length) {
@@ -99,4 +111,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('Contact checks passed: success, 400, 403, 413, 415, 429, 502.');
+console.log('Contact checks passed: success, 400, 403, 413, 415, 429, 502, 503 production-mock guard.');

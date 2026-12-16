@@ -103,7 +103,9 @@
     "networkTitle": "Проблема с соединением.",
     "networkBody": "Проверьте подключение и попробуйте снова.",
     "genericTitle": "Что-то пошло не так.",
-    "genericBody": "Попробуйте снова или напишите на sales@flaiafood.com."
+    "genericBody": "Попробуйте снова или напишите на sales@flaiafood.com.",
+    "unavailableTitle": "Отправка запросов временно недоступна.",
+    "unavailableBody": "Попробуйте позже или напишите на sales@flaiafood.com."
   },
   "navBreakpoint": 1181,
   "top": "Наверх",

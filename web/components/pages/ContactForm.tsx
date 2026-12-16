@@ -169,6 +169,8 @@ export function ContactForm() {
         } else if (response.status === 502 || code === 'MAIL_DELIVERY_FAILED') {
           if (submit) submit.disabled = false;
           showStatus('error', t('mailTitle'), t('mailBody', {reference: reference || '—'}));
+        } else if (response.status === 503 || code === 'SERVICE_UNAVAILABLE') {
+          showStatus('error', t('unavailableTitle'), t('unavailableBody'));
         } else {
           showStatus('error', t('genericTitle'), t('genericBody'));
         }

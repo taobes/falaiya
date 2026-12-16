@@ -103,7 +103,9 @@
     "networkTitle": "Connection problem.",
     "networkBody": "Please check your connection and try again.",
     "genericTitle": "Something went wrong.",
-    "genericBody": "Please try again or email sales@flaiafood.com."
+    "genericBody": "Please try again or email sales@flaiafood.com.",
+    "unavailableTitle": "Enquiries are temporarily unavailable.",
+    "unavailableBody": "Please try again later or email sales@flaiafood.com."
   },
   "navBreakpoint": 1001,
   "top": "Back to top",
