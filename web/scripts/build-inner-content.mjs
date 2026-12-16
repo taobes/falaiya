@@ -85,10 +85,50 @@ for (const locale of locales) {
 fs.writeFileSync(path.join(outDir, 'build-summary.json'), `${JSON.stringify(summary, null, 2)}\n`);
 
 const notFoundMain = stripDisclaimers(extractMain(readReference('404.html'), '404.html'), 'notFound');
-const notFoundHtml = rewriteUrls(replaceBrand(notFoundMain), 'en', '404.html');
+const notFound = {
+  en: rewriteUrls(replaceBrand(notFoundMain), 'en', '404.html'),
+  ru: `
+      <div class="wrap breadcrumbs">        <a href="/ru">Главная</a><span>/</span>Страница не найдена
+      </div>
+      <section class="page-intro wrap">
+        <h1>          Страница не найдена
+        </h1>
+        <p class="lead">          Страница, которую вы искали, недоступна. Возможно, она была перемещена или адрес введён с ошибкой.
+        </p>
+      </section>
+      <section class="wrap section">
+        <div class="actions">          <a class="button" href="/ru">На главную</a><a class="button secondary" href="/ru/products">Продукты</a><a class="button secondary" href="/ru/contact">Связаться с нами</a>
+        </div>
+        <p class="small-note">          Если вы перешли по ссылке с другой страницы этого сайта, сообщите нам на<a class="text-link" href="mailto:sales@flaiafood.com">sales@flaiafood.com</a>.
+        </p>
+      </section>
+    `,
+  ar: `
+      <div class="wrap breadcrumbs">        <a href="/ar">الرئيسية</a><span>/</span>الصفحة غير موجودة
+      </div>
+      <section class="page-intro wrap">
+        <h1>          الصفحة غير موجودة
+        </h1>
+        <p class="lead">          الصفحة التي تبحث عنها غير متاحة. ربما تم نقلها أو أن العنوان غير صحيح.
+        </p>
+      </section>
+      <section class="wrap section">
+        <div class="actions">          <a class="button" href="/ar">العودة إلى الرئيسية</a><a class="button secondary" href="/ar/products">المنتجات</a><a class="button secondary" href="/ar/contact">اتصل بنا</a>
+        </div>
+        <p class="small-note">          إذا وصلت إلى هنا عبر رابط من صفحة أخرى في هذا الموقع، فيرجى إخبارنا على<a class="text-link" href="mailto:sales@flaiafood.com">sales@flaiafood.com</a>.
+        </p>
+      </section>
+    `,
+};
+
 fs.writeFileSync(
   path.join(webRoot, 'content', 'not-found.ts'),
-  `export const notFoundHtml = ${JSON.stringify(notFoundHtml)};\n`,
+  [
+    `export const notFoundHtml = ${JSON.stringify(notFound, null, 2)} as const;`,
+    '',
+    'export type NotFoundLocale = keyof typeof notFoundHtml;',
+    '',
+  ].join('\n'),
 );
 
 console.log(`Generated ${summary.length} inner pages.`);

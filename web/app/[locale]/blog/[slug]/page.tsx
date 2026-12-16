@@ -10,6 +10,8 @@ import {BlogPostTemplate} from '@/components/templates/BlogPostTemplate';
 
 type Props = {params: Promise<{locale: string; slug: string}>};
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
     BLOG_SLUGS.map((slug) => ({locale, slug})),

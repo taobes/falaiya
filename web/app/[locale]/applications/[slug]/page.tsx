@@ -10,6 +10,8 @@ import {ApplicationDetailTemplate} from '@/components/templates/ApplicationDetai
 
 type Props = {params: Promise<{locale: string; slug: string}>};
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
     APPLICATION_SLUGS.map((slug) => ({locale, slug})),

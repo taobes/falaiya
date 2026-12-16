@@ -9,7 +9,8 @@
     "content:build": "node scripts/build-reference-content.mjs",
     "content:build:inner": "node scripts/build-inner-content.mjs",
     "test:visual": "node scripts/visual/compare.mjs",
-    "test:visual:inner": "node scripts/visual/compare-inner.mjs"
+    "test:visual:inner": "node scripts/visual/compare-inner.mjs",
+    "test:routes": "node scripts/check-routes.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

@@ -6,6 +6,7 @@ const handleI18nRouting = createMiddleware(routing);
 
 export default function middleware(request: NextRequest) {
   const {pathname} = request.nextUrl;
+  request.headers.set('x-pathname', pathname);
 
   // English lives at the root. Keep /en and /en/* working as permanent
   // (301) redirects to the matching root path instead of a canonical prefix.
@@ -28,5 +29,7 @@ export default function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!api|_next|_vercel|assets|favicon.ico|.*\\..*).*)'],
+  matcher: [
+    '/((?!api|_next|_vercel|assets|favicon\\.ico|.*\\.(?:js|css|map|webp|jpg|jpeg|png|gif|svg|ico|woff2?|ttf|eot|txt|xml|json)$).*)',
+  ],
 };
