@@ -1,6 +1,6 @@
 # Phase 1 visual baseline
 
-Generated: 2026-12-16T05:22:03.812Z
+Generated: 2026-12-16T11:20:06.781Z
 New site: http://127.0.0.1:3100
 
 | Locale | Case | Viewport | Ref height | New height | Δheight | Pixel diff | Diff ratio | DOM diffs |

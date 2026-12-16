@@ -18,6 +18,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from '@playwright/test';
 import pixelmatch from 'pixelmatch';
 import {PNG} from 'pngjs';
+import {stripDisclaimers} from '../lib/content-transform.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const webRoot = path.resolve(__dirname, '../..');
@@ -47,8 +48,9 @@ function prepareReference() {
     if (!entry.isFile()) continue;
     if (!/\.(html|js)$/i.test(entry.name)) continue;
     const file = path.join(entry.parentPath, entry.name);
-    const source = fs.readFileSync(file, 'utf8');
-    fs.writeFileSync(file, replaceBrand(source));
+    let source = replaceBrand(fs.readFileSync(file, 'utf8'));
+    if (entry.name.endsWith('.html')) source = stripDisclaimers(source, 'home');
+    fs.writeFileSync(file, source);
   }
 }
 
@@ -161,7 +163,7 @@ function extractDom(kind, locale) {
         if (value === null || value === '') continue;
         if (name === 'class') value = value.split(/\s+/).filter(Boolean).sort().join(' ');
         if (name === 'href') value = normalize(value);
-        if (name === 'src') value = '/' + value.split('/').filter(Boolean).pop();
+        if (name === 'src') value = '/' + value.split('/').filter(Boolean).pop().replace(/^falaiya-logo\.webp$/, 'flaia-logo.webp');
         attrs[name] = value;
       }
       const ownText = [...element.childNodes]

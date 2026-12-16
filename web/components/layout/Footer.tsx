@@ -72,7 +72,7 @@ export function Footer({locale}: {locale: string}) {
       <div className="wrap footer-grid">
         <div>
           <a className="brand" href={localeHref(locale)}>
-            <img src="/assets/falaiya-logo.webp" alt={t('brand')} width="180" height="60" />
+            <img src="/assets/flaia-logo.webp" alt={t('brand')} width="180" height="60" />
           </a>
           <p>{t('footer.about')}</p>
           <p>{t('footer.location')}</p>

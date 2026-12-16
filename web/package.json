@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "content:build": "node scripts/build-reference-content.mjs",
-    "test:visual": "node scripts/visual/compare.mjs"
+    "content:build:inner": "node scripts/build-inner-content.mjs",
+    "test:visual": "node scripts/visual/compare.mjs",
+    "test:visual:inner": "node scripts/visual/compare-inner.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

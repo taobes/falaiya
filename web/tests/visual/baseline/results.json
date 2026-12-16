@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:22:03.811Z",
+  "generatedAt": "2026-12-16T11:20:06.781Z",
   "newBase": "http://127.0.0.1:3100",
   "results": [
     {
@@ -24,14 +24,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/about?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/products?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/applications?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/quality?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/blog?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
-        ]
+        "next": []
       }
     },
     {
@@ -56,9 +49,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
-        ]
+        "next": []
       }
     },
     {
@@ -108,9 +99,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
-        ]
+        "next": []
       }
     },
     {
@@ -135,14 +124,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/about?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/products?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/applications?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/quality?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/blog?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
-        ]
+        "next": []
       }
     },
     {
@@ -167,14 +149,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ru/about?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/products?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/applications?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/quality?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/blog?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
-        ]
+        "next": []
       }
     },
     {
@@ -199,9 +174,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
-        ]
+        "next": []
       }
     },
     {
@@ -251,9 +224,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
-        ]
+        "next": []
       }
     },
     {
@@ -278,14 +249,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ru/about?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/products?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/applications?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/quality?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/blog?_rsc=YXjo2QQV-UF-gyuQ",
-          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
-        ]
+        "next": []
       }
     },
     {
@@ -310,14 +274,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ar/about?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/products?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/applications?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/quality?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/blog?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
-        ]
+        "next": []
       }
     },
     {
@@ -342,9 +299,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
-        ]
+        "next": []
       }
     },
     {
@@ -394,9 +349,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
-        ]
+        "next": []
       }
     },
     {
@@ -421,14 +374,7 @@
       },
       "notFound": {
         "reference": [],
-        "next": [
-          "http://127.0.0.1:3100/ar/about?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/products?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/applications?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/quality?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/blog?_rsc=uHqCsj4SQR6vibxi",
-          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
-        ]
+        "next": []
       }
     }
   ]

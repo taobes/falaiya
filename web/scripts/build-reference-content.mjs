@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {stripDisclaimers} from './lib/content-transform.mjs';
 
 const webRoot = process.cwd();
 const repoRoot = path.resolve(webRoot, '..');
@@ -133,7 +134,7 @@ for (const locale of locales) {
   const source = read(homeFile[locale]);
   const mainMatch = source.match(/<main id="main">([\s\S]*?)<\/main>/);
   if (!mainMatch) throw new Error(`main not found in ${homeFile[locale]}`);
-  const transformed = replaceLinks(replaceBrand(mainMatch[1]), locale).trim();
+  const transformed = replaceLinks(stripDisclaimers(replaceBrand(mainMatch[1]), 'home'), locale).trim();
   fs.writeFileSync(path.join(webRoot, 'content', 'home', `${locale}.html`), transformed);
   fs.writeFileSync(
     path.join(webRoot, 'content', 'home', `${locale}.ts`),

@@ -3,6 +3,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
 import {homeHtml, type HomeLocale} from '@/content/home';
 import {HomeCarousel} from '@/components/home/HomeCarousel';
+import {ClosingBand} from '@/components/layout/Footer';
 import {localeHref} from '@/lib/nav';
 
 export function generateStaticParams() {
@@ -89,6 +90,7 @@ export default async function HomePage({params}: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{__html: JSON.stringify(STRUCTURED_DATA)}}
       />
+      <ClosingBand locale={locale} />
     </>
   );
 }
