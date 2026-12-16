@@ -159,8 +159,11 @@ handler 不返回 CORS 头，浏览器跨站表单也无法直接以 `applicatio
    - 验证通过后设置 `RESEND_API_KEY`、`ENQUIRY_MAIL_PROVIDER=resend`（或删除该变量走 `auto`）；
    - 发一封真实询盘验证收件、`Reply-To`、退信。
 3. `web/app/api/enquiry/route.ts` 使用 Node runtime（`export const runtime = "nodejs"`）；如需 Edge，核心 handler 兼容，但 `next-route.ts` 读取 `process.env` 的时机需改为请求内。
-4. 上线后检查 Vercel 日志事件：`enquiry.sent`、`enquiry.validation_failed`、`enquiry.rate_limited`、`enquiry.honeypot_triggered`、`enquiry.mail_failed`、`enquiry.fallback`。
-5. 保留上一版部署以便回滚（D16）。
+4. **构建上下文**：若 Vercel 的 Root Directory 设为 `web/`，Vercel 不会上传仓库根下的 `services/`，§4.1 的相对路径引用会在构建时找不到模块。二选一：
+   - Root Directory 设为仓库根，Build Command / Output Directory 指向 `web/`（推荐，无需改根 `package.json`）；
+   - 或把 `services/enquiry` 作为 workspace/`file:` 依赖装进 `web/`（需要改根 `package.json`，属其他任务边界）。
+5. 上线后检查 Vercel 日志事件：`enquiry.sent`、`enquiry.validation_failed`、`enquiry.rate_limited`、`enquiry.honeypot_triggered`、`enquiry.mail_failed`、`enquiry.fallback`。
+6. 保留上一版部署以便回滚（D16）。
 
 ## 6. 测试覆盖
 
