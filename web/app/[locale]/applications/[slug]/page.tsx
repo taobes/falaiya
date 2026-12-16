@@ -3,7 +3,7 @@ import {hasLocale} from 'next-intl';
 import {setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
-import {getPage, hasPage} from '@/content/pages';
+import {loadPage} from '@/lib/sanity/pages';
 import {buildPageMetadata} from '@/lib/page-metadata';
 import {APPLICATION_SLUGS} from '@/lib/page-manifest';
 import {ApplicationDetailTemplate} from '@/components/templates/ApplicationDetailTemplate';
@@ -22,15 +22,16 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale, slug} = await params;
   if (!hasLocale(routing.locales, locale)) return {};
   const key = `application-${slug}`;
-  if (!hasPage(locale, key)) return {};
-  return buildPageMetadata(locale, getPage(locale, key));
+  const page = await loadPage(locale, key);
+  return page ? buildPageMetadata(locale, page) : {};
 }
 
 export default async function ApplicationPage({params}: Props) {
   const {locale, slug} = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   const key = `application-${slug}`;
-  if (!hasPage(locale, key)) notFound();
   setRequestLocale(locale);
-  return <ApplicationDetailTemplate locale={locale} page={getPage(locale, key)} />;
+  const page = await loadPage(locale, key);
+  if (!page) notFound();
+  return <ApplicationDetailTemplate locale={locale} page={page} />;
 }

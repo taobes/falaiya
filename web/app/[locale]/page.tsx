@@ -1,7 +1,8 @@
 import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
-import {homeHtml, type HomeLocale} from '@/content/home';
+import {loadHome} from '@/lib/sanity/pages';
+import type {HomeLocale} from '@/content/home';
 import {HomeCarousel} from '@/components/home/HomeCarousel';
 import {ClosingBand} from '@/components/layout/Footer';
 import {localeHref} from '@/lib/nav';
@@ -80,7 +81,7 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
 export default async function HomePage({params}: Props) {
   const {locale} = await params;
   setRequestLocale(locale);
-  const html = homeHtml[locale as HomeLocale];
+  const html = await loadHome(locale as HomeLocale);
 
   return (
     <>

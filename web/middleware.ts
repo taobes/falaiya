@@ -30,6 +30,6 @@ export default function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    '/((?!api|_next|_vercel|assets|favicon\\.ico|.*\\.(?:js|css|map|webp|jpg|jpeg|png|gif|svg|ico|woff2?|ttf|eot|txt|xml|json)$).*)',
+    '/((?!api|studio|_next|_vercel|assets|favicon\\.ico|.*\\.(?:js|css|map|webp|jpg|jpeg|png|gif|svg|ico|woff2?|ttf|eot|txt|xml|json)$).*)',
   ],
 };

@@ -3,7 +3,7 @@ import {hasLocale} from 'next-intl';
 import {setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
-import {getPage} from '@/content/pages';
+import {loadPage} from '@/lib/sanity/pages';
 import {buildPageMetadata} from '@/lib/page-metadata';
 import {ProductsIndexTemplate} from '@/components/templates/ProductsIndexTemplate';
 
@@ -16,12 +16,15 @@ export function generateStaticParams() {
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale} = await params;
   if (!hasLocale(routing.locales, locale)) return {};
-  return buildPageMetadata(locale, getPage(locale, 'products'));
+  const page = await loadPage(locale, 'products');
+  return page ? buildPageMetadata(locale, page) : {};
 }
 
 export default async function ProductsPage({params}: Props) {
   const {locale} = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
-  return <ProductsIndexTemplate locale={locale} page={getPage(locale, 'products')} />;
+  const page = await loadPage(locale, 'products');
+  if (!page) notFound();
+  return <ProductsIndexTemplate locale={locale} page={page} />;
 }

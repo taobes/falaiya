@@ -3,7 +3,7 @@ import {hasLocale} from 'next-intl';
 import {setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
-import {getPage} from '@/content/pages';
+import {loadPage} from '@/lib/sanity/pages';
 import {buildPageMetadata} from '@/lib/page-metadata';
 import {QualityTemplate} from '@/components/templates/QualityTemplate';
 
@@ -16,12 +16,15 @@ export function generateStaticParams() {
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale} = await params;
   if (!hasLocale(routing.locales, locale)) return {};
-  return buildPageMetadata(locale, getPage(locale, 'quality'));
+  const page = await loadPage(locale, 'quality');
+  return page ? buildPageMetadata(locale, page) : {};
 }
 
 export default async function QualityPage({params}: Props) {
   const {locale} = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
-  return <QualityTemplate locale={locale} page={getPage(locale, 'quality')} />;
+  const page = await loadPage(locale, 'quality');
+  if (!page) notFound();
+  return <QualityTemplate locale={locale} page={page} />;
 }
