@@ -18,6 +18,7 @@ export function testConfig(overrides: Partial<EnquiryConfig> = {}): EnquiryConfi
     },
     rateLimit: { limit: 10, windowMs: 600_000 },
     maxBodyBytes: 32_768,
+    allowedOrigins: ["https://www.flaiafood.com", "https://flaiafood.com"],
     ...overrides,
   };
 }

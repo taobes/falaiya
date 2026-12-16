@@ -7,6 +7,8 @@
  * store (for example Redis) before relying on strict limits in production.
  */
 
+import { isIP } from "node:net";
+
 export interface RateLimitOptions {
   limit: number;
   windowMs: number;
@@ -95,16 +97,36 @@ export class RateLimiter {
   }
 }
 
+/** Last hop of an `x-forwarded-for` chain (the value appended by our own proxy). */
+function lastForwardedHop(value: string | null): string | null {
+  if (!value) return null;
+  const hops = value.split(",");
+  return hops[hops.length - 1]?.trim() || null;
+}
+
 /**
- * Best-effort client identity. On Vercel `x-forwarded-for` is set by the edge;
- * in local development the header is usually absent and all requests share
- * the "unknown" bucket.
+ * Client identity for rate limiting, in order of trust:
+ *   cf-connecting-ip -> x-real-ip -> last hop of x-forwarded-for -> "unknown".
+ *
+ * Only a syntactically valid IP becomes a bucket key. When the highest-priority
+ * header is present but invalid, we deliberately fall back to the fixed
+ * "unknown" bucket instead of trying a lower-priority, more spoofable header.
+ *
+ * Note: `node:net` makes this module Node-only; the Next.js adapter already
+ * pins `runtime = "nodejs"`.
  */
 export function clientKeyFromRequest(request: Request): string {
-  const forwarded = request.headers.get("x-forwarded-for");
-  if (forwarded) {
-    const first = forwarded.split(",")[0]?.trim();
-    if (first) return first;
+  const candidates = [
+    request.headers.get("cf-connecting-ip"),
+    request.headers.get("x-real-ip"),
+    lastForwardedHop(request.headers.get("x-forwarded-for")),
+  ];
+
+  for (const candidate of candidates) {
+    const value = candidate?.trim();
+    if (!value) continue;
+    return isIP(value) ? value : "unknown";
   }
-  return request.headers.get("cf-connecting-ip")?.trim() || request.headers.get("x-real-ip")?.trim() || "unknown";
+
+  return "unknown";
 }

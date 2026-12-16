@@ -15,9 +15,28 @@ export interface EnquiryConfig {
   };
   rateLimit: { limit: number; windowMs: number };
   maxBodyBytes: number;
+  /** Origins allowed to submit; requests without an Origin header stay allowed. */
+  allowedOrigins: string[];
 }
 
 export type EnvSource = Record<string, string | undefined>;
+
+export const DEFAULT_ALLOWED_ORIGINS = ["https://www.flaiafood.com", "https://flaiafood.com"] as const;
+
+/** Origins are compared without trailing slashes and case-insensitively for scheme/host. */
+export function normalizeOrigin(value: string): string {
+  return value.trim().replace(/\/+$/, "").toLowerCase();
+}
+
+function parseOrigins(value: string | undefined): string[] {
+  const raw = nonEmpty(value);
+  if (!raw) return [...DEFAULT_ALLOWED_ORIGINS];
+  const origins = raw
+    .split(",")
+    .map((origin) => normalizeOrigin(origin))
+    .filter((origin) => origin.length > 0);
+  return origins.length > 0 ? origins : [...DEFAULT_ALLOWED_ORIGINS];
+}
 
 function positiveInt(value: string | undefined, fallback: number, min = 1): number {
   if (!value) return fallback;
@@ -63,5 +82,6 @@ export function loadConfigFromEnv(env: EnvSource = process.env): EnquiryConfig {
       windowMs: positiveInt(env.ENQUIRY_RATE_LIMIT_WINDOW_SECONDS, 600) * 1000,
     },
     maxBodyBytes: positiveInt(env.ENQUIRY_MAX_BODY_BYTES, 32_768),
+    allowedOrigins: parseOrigins(env.ENQUIRY_ALLOWED_ORIGINS),
   };
 }

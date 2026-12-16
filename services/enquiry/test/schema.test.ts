@@ -83,4 +83,25 @@ describe("enquirySchema", () => {
     if (result.success) return;
     expect(result.fields[0]).toMatchObject({ field: "message", code: "too_short" });
   });
+
+  it("rejects CRLF and NUL in single-line fields", () => {
+    const result = parseEnquiry(
+      enquiryBody({
+        name: "Maria\r\nBcc: attacker@example.com",
+        company: "Rossi\u0000Foods",
+        country: "Italy\nBcc: attacker@example.com",
+        quantity: "1 tonne\r\nBcc: attacker@example.com",
+      }),
+    );
+    expect(result.success).toBe(false);
+    if (result.success) return;
+    const fields = result.fields.map((field) => field.field);
+    expect(fields).toEqual(expect.arrayContaining(["name", "company", "country", "quantity"]));
+    expect(result.fields.every((field) => field.code === "invalid")).toBe(true);
+  });
+
+  it("still accepts multi-line messages", () => {
+    const result = parseEnquiry(enquiryBody({ message: "Line one.\nLine two.\r\nLine three." }));
+    expect(result.success).toBe(true);
+  });
 });

@@ -18,6 +18,7 @@ describe("loadConfigFromEnv", () => {
     expect(config.mail.apiKey).toBeUndefined();
     expect(config.rateLimit).toEqual({ limit: 10, windowMs: 600_000 });
     expect(config.maxBodyBytes).toBe(32_768);
+    expect(config.allowedOrigins).toEqual(["https://www.flaiafood.com", "https://flaiafood.com"]);
   });
 
   it("reads overrides and ignores invalid numbers", () => {
@@ -30,6 +31,7 @@ describe("loadConfigFromEnv", () => {
       ENQUIRY_RATE_LIMIT_MAX: "3",
       ENQUIRY_RATE_LIMIT_WINDOW_SECONDS: "60",
       ENQUIRY_MAX_BODY_BYTES: "not-a-number",
+      ENQUIRY_ALLOWED_ORIGINS: "https://staging.example.com, https://FlaiaFood.com/ ",
     });
     expect(config.environment).toBe("production");
     expect(config.mail.from).toBe("Flaia <forms@flaiafood.com>");
@@ -37,6 +39,7 @@ describe("loadConfigFromEnv", () => {
     expect(config.brand.supportEmail).toBe("hello@flaiafood.com");
     expect(config.rateLimit).toEqual({ limit: 3, windowMs: 60_000 });
     expect(config.maxBodyBytes).toBe(32_768);
+    expect(config.allowedOrigins).toEqual(["https://staging.example.com", "https://flaiafood.com"]);
   });
 });
 

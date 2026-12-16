@@ -56,11 +56,19 @@ function labelFor(product?: Product): string {
   return product ? PRODUCT_LABELS[product] : "Not specified";
 }
 
+/** Defence in depth: the schema rejects CR/LF/NUL, and the subject is flattened again. */
+function flattenHeader(value: string): string {
+  return value
+    .replace(/[\r\n\0]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function buildSubject(payload: EnquiryMailPayload): string {
   const { id, data } = payload;
-  const who = data.company?.trim() || data.name;
-  const topic = data.product ? PRODUCT_LABELS[data.product].split(" — ")[0] : "General";
-  return `[${BRAND.name} enquiry ${id}] ${topic} — ${who}`;
+  const who = flattenHeader(data.company?.trim() || data.name);
+  const topic = flattenHeader(data.product ? PRODUCT_LABELS[data.product].split(" — ")[0]! : "General");
+  return flattenHeader(`[${BRAND.name} enquiry ${id}] ${topic} — ${who}`);
 }
 
 interface SummaryRow {

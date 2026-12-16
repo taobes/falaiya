@@ -9,6 +9,20 @@ import { enquiryBody, jsonRequest, testConfig } from "./helpers";
 
 const silentLogger: Logger = { info: () => {}, warn: () => {}, error: () => {} };
 
+interface CapturedLog {
+  level: "info" | "warn" | "error";
+  event: string;
+  fields: Record<string, unknown>;
+}
+
+function captureLogger(): { logger: Logger; entries: CapturedLog[] } {
+  const entries: CapturedLog[] = [];
+  const push = (level: CapturedLog["level"]) => (event: string, fields: Record<string, unknown> = {}) => {
+    entries.push({ level, event, fields });
+  };
+  return { logger: { info: push("info"), warn: push("warn"), error: push("error") }, entries };
+}
+
 function setup(overrides: Parameters<typeof createEnquiryHandler>[0] = {}) {
   const mailer = new MockMailer();
   const records: LeadRecord[] = [];
@@ -216,5 +230,172 @@ describe("POST /api/enquiry", () => {
     const response = await handler(jsonRequest(enquiryBody()));
     expect(response.status).toBe(500);
     expect(((await response.json()) as EnquiryErrorResponse).error.code).toBe("INTERNAL_ERROR");
+  });
+});
+
+describe("client IP and Origin trust", () => {
+  it("does not let a spoofed first X-Forwarded-For hop bypass the limit", async () => {
+    const limiter = new RateLimiter(new MemoryRateLimitStore(), { limit: 2, windowMs: 600_000 });
+    const { handler } = setup({ limiter });
+
+    const statuses: number[] = [];
+    for (let i = 1; i <= 3; i += 1) {
+      statuses.push(
+        (
+          await handler(
+            jsonRequest(enquiryBody(), { headers: { "X-Forwarded-For": `203.0.113.${i}, 198.51.100.77` } }),
+          )
+        ).status,
+      );
+    }
+
+    expect(statuses).toEqual([200, 200, 429]);
+  });
+
+  it("uses cf-connecting-ip even when x-forwarded-for changes", async () => {
+    const limiter = new RateLimiter(new MemoryRateLimitStore(), { limit: 2, windowMs: 600_000 });
+    const { handler } = setup({ limiter });
+
+    const statuses: number[] = [];
+    for (let i = 1; i <= 3; i += 1) {
+      statuses.push(
+        (
+          await handler(
+            jsonRequest(enquiryBody(), {
+              headers: { "CF-Connecting-IP": "198.51.100.42", "X-Forwarded-For": `203.0.113.${i}` },
+            }),
+          )
+        ).status,
+      );
+    }
+
+    expect(statuses).toEqual([200, 200, 429]);
+  });
+
+  it("puts invalid IP header values into one shared unknown bucket", async () => {
+    const limiter = new RateLimiter(new MemoryRateLimitStore(), { limit: 1, windowMs: 600_000 });
+    const { handler } = setup({ limiter });
+
+    const first = await handler(jsonRequest(enquiryBody(), { headers: { "X-Real-IP": "not-an-ip" } }));
+    const second = await handler(jsonRequest(enquiryBody(), { headers: { "X-Real-IP": "another-bogus-value" } }));
+
+    expect(first.status).toBe(200);
+    expect(second.status).toBe(429);
+  });
+
+  it("accepts the configured production origins", async () => {
+    for (const origin of ["https://www.flaiafood.com", "https://flaiafood.com"]) {
+      const { handler } = setup();
+      const response = await handler(jsonRequest(enquiryBody(), { headers: { Origin: origin } }));
+      expect(response.status).toBe(200);
+    }
+  });
+
+  it("rejects an unknown Origin with 403 and sends nothing", async () => {
+    const { handler, mailer } = setup();
+    const response = await handler(jsonRequest(enquiryBody(), { headers: { Origin: "https://evil.example" } }));
+    const body = (await response.json()) as EnquiryErrorResponse;
+
+    expect(response.status).toBe(403);
+    expect(body.error.code).toBe("ORIGIN_NOT_ALLOWED");
+    expect(mailer.sent).toHaveLength(0);
+  });
+
+  it("keeps requests without an Origin header working for curl and tests", async () => {
+    const { handler } = setup();
+    expect((await handler(jsonRequest(enquiryBody()))).status).toBe(200);
+  });
+
+  it("honours ENQUIRY_ALLOWED_ORIGINS overrides and rejects the defaults", async () => {
+    const { handler } = setup({ config: testConfig({ allowedOrigins: ["https://staging.example.com"] }) });
+
+    expect((await handler(jsonRequest(enquiryBody(), { headers: { Origin: "https://staging.example.com" } }))).status).toBe(200);
+    expect((await handler(jsonRequest(enquiryBody(), { headers: { Origin: "https://www.flaiafood.com" } }))).status).toBe(403);
+  });
+
+  it("blocks a disallowed Origin on OPTIONS as well", async () => {
+    const { handler } = setup();
+    const response = await handler(
+      new Request("https://www.example.com/api/enquiry", { method: "OPTIONS", headers: { Origin: "https://evil.example" } }),
+    );
+    expect(response.status).toBe(403);
+  });
+});
+
+describe("honeypot audit trail", () => {
+  it("answers 200, sends nothing, and logs a de-identified audit record", async () => {
+    const { logger, entries } = captureLogger();
+    const { handler, mailer, records } = setup({
+      logger,
+      generateId: () => "enq_honeypot_1",
+      config: testConfig({ allowedOrigins: ["https://www.flaiafood.com"] }),
+    });
+
+    const response = await handler(
+      jsonRequest(enquiryBody({ website: "https://spam.example" }), {
+        headers: {
+          Origin: "https://www.flaiafood.com",
+          "CF-Connecting-IP": "203.0.113.55",
+          "User-Agent": "spam-bot/1.0",
+        },
+      }),
+    );
+    const body = (await response.json()) as EnquirySuccessResponse;
+
+    expect(response.status).toBe(200);
+    expect(body.data).toEqual({
+      id: "enq_honeypot_1",
+      status: "accepted",
+      receivedAt: expect.any(String),
+    });
+    expect(mailer.sent).toHaveLength(0);
+    expect(records).toHaveLength(0);
+
+    const auditEntries = entries.filter((entry) => entry.event === "enquiry.honeypot_triggered");
+    expect(auditEntries).toHaveLength(1);
+    const audit = auditEntries[0]!.fields;
+    expect(audit).toMatchObject({
+      reference: "enq_honeypot_1",
+      ipHash: expect.stringMatching(/^[0-9a-f]{64}$/),
+      userAgentHash: expect.stringMatching(/^[0-9a-f]{64}$/),
+      fieldLengths: expect.objectContaining({
+        name: expect.any(Number),
+        email: expect.any(Number),
+        message: expect.any(Number),
+      }),
+    });
+    expect(audit.time).toEqual(expect.any(String));
+
+    const serialized = JSON.stringify(auditEntries[0]);
+    expect(serialized).not.toContain("maria.rossi@example.com");
+    expect(serialized).not.toContain("Maria Rossi");
+    expect(serialized).not.toContain("CIF Genoa");
+    expect(serialized).not.toContain("spam.example");
+    expect(serialized).not.toContain("203.0.113.55");
+    expect(serialized).not.toContain("spam-bot/1.0");
+  });
+});
+
+describe("mail header injection guard", () => {
+  it("rejects CRLF and NUL in single-line fields", async () => {
+    const cases: Array<[string, Record<string, unknown>]> = [
+      ["name", { name: "Maria\r\nBcc: attacker@example.com" }],
+      ["name", { name: "Maria\u0000Rossi" }],
+      ["company", { company: "Rossi\r\nX-Injected: 1" }],
+      ["country", { country: "Italy\nBcc: attacker@example.com" }],
+      ["quantity", { quantity: "1 tonne\r\nBcc: attacker@example.com" }],
+      ["email", { email: "maria@example.com\r\nBcc: attacker@example.com" }],
+    ];
+
+    for (const [field, overrides] of cases) {
+      const { handler, mailer } = setup();
+      const response = await handler(jsonRequest(enquiryBody(overrides)));
+      const body = (await response.json()) as EnquiryErrorResponse;
+
+      expect(response.status).toBe(400);
+      expect(body.error.code).toBe("VALIDATION_ERROR");
+      expect(body.error.fields?.some((error) => error.field === field)).toBe(true);
+      expect(mailer.sent).toHaveLength(0);
+    }
   });
 });

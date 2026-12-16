@@ -30,20 +30,43 @@ describe("MemoryRateLimitStore", () => {
 });
 
 describe("clientKeyFromRequest", () => {
-  it("uses the first x-forwarded-for entry", () => {
+  it("uses the last x-forwarded-for hop, not the client-supplied first one", () => {
     const request = new Request("https://example.com/api/enquiry", {
       headers: { "X-Forwarded-For": "203.0.113.7, 70.41.3.18" },
     });
-    expect(clientKeyFromRequest(request)).toBe("203.0.113.7");
+    expect(clientKeyFromRequest(request)).toBe("70.41.3.18");
   });
 
-  it("falls back to cf-connecting-ip, x-real-ip and finally unknown", () => {
+  it("prefers cf-connecting-ip over x-real-ip and x-forwarded-for", () => {
+    const request = new Request("https://example.com", {
+      headers: {
+        "CF-Connecting-IP": "198.51.100.4",
+        "X-Real-IP": "198.51.100.5",
+        "X-Forwarded-For": "203.0.113.7, 198.51.100.6",
+      },
+    });
+    expect(clientKeyFromRequest(request)).toBe("198.51.100.4");
+  });
+
+  it("prefers x-real-ip over x-forwarded-for", () => {
+    const request = new Request("https://example.com", {
+      headers: { "X-Real-IP": "198.51.100.5", "X-Forwarded-For": "203.0.113.7, 198.51.100.6" },
+    });
+    expect(clientKeyFromRequest(request)).toBe("198.51.100.5");
+  });
+
+  it("maps invalid values to the shared unknown bucket", () => {
     expect(
-      clientKeyFromRequest(new Request("https://example.com", { headers: { "CF-Connecting-IP": "198.51.100.4" } })),
-    ).toBe("198.51.100.4");
+      clientKeyFromRequest(new Request("https://example.com", { headers: { "X-Real-IP": "not-an-ip" } })),
+    ).toBe("unknown");
     expect(
-      clientKeyFromRequest(new Request("https://example.com", { headers: { "X-Real-IP": "198.51.100.5" } })),
-    ).toBe("198.51.100.5");
+      clientKeyFromRequest(
+        new Request("https://example.com", { headers: { "X-Forwarded-For": "203.0.113.7, 999.999.999.999" } }),
+      ),
+    ).toBe("unknown");
+  });
+
+  it("returns unknown when no IP header is present", () => {
     expect(clientKeyFromRequest(new Request("https://example.com"))).toBe("unknown");
   });
 });

@@ -68,6 +68,20 @@ describe("notification templates", () => {
     expect(escapeHtml(`<>&"'`)).toBe("&lt;&gt;&amp;&quot;&#39;");
   });
 
+  it("flattens CRLF and NUL in the subject even if validation is bypassed", () => {
+    const hostile: EnquiryMailPayload = {
+      ...payload,
+      data: {
+        ...payload.data,
+        company: undefined,
+        name: "Maria\r\nBcc: attacker@example.com\u0000",
+      },
+    };
+    const subject = buildSubject(hostile);
+    expect(subject).not.toMatch(/[\r\n\0]/);
+    expect(subject).toContain("Bcc: attacker@example.com");
+  });
+
   it("sets reply-to to the enquirer so the team can answer directly", () => {
     const message = buildNotification(payload, {
       from: "Flaia Website <no-reply@flaiafood.com>",

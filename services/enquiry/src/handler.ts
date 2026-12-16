@@ -1,4 +1,5 @@
-import { loadConfigFromEnv, type EnquiryConfig } from "./config";
+import { loadConfigFromEnv, normalizeOrigin, type EnquiryConfig } from "./config";
+import { buildHoneypotAudit } from "./audit";
 import {
   CONTRACT_VERSION,
   ENQUIRY_ERROR_CODES,
@@ -33,6 +34,7 @@ const STATUS_BY_CODE: Record<EnquiryErrorCode, number> = {
   UNSUPPORTED_MEDIA_TYPE: 415,
   PAYLOAD_TOO_LARGE: 413,
   METHOD_NOT_ALLOWED: 405,
+  ORIGIN_NOT_ALLOWED: 403,
   RATE_LIMITED: 429,
   MAIL_DELIVERY_FAILED: 502,
   INTERNAL_ERROR: 500,
@@ -91,7 +93,7 @@ function headerWithin(value: string | null, max: number): string | undefined {
 
 /**
  * Portable POST /api/enquiry handler: standard Fetch API in, Fetch Response out.
- * Mount it in Next.js App Router, Vercel Functions, Hono, Cloudflare Workers, etc.
+ * Mount it in Next.js App Router, Vercel Functions or Hono on a Node runtime.
  */
 export function createEnquiryHandler(options: EnquiryHandlerOptions = {}): EnquiryHandler {
   const config = options.config ?? loadConfigFromEnv();
@@ -103,11 +105,26 @@ export function createEnquiryHandler(options: EnquiryHandlerOptions = {}): Enqui
   const leadSink = options.leadSink ?? new ConsoleLeadSink();
   const generateId = options.generateId ?? (() => createEnquiryId(clock()));
   const clientKey = options.clientKey ?? clientKeyFromRequest;
+  const allowedOrigins = new Set(config.allowedOrigins.map(normalizeOrigin));
+
+  /** Requests without an Origin header stay allowed for curl and server-to-server tests. */
+  function isBlockedOrigin(request: Request): boolean {
+    const origin = request.headers.get("origin")?.trim();
+    if (!origin) return false;
+    return !allowedOrigins.has(normalizeOrigin(origin));
+  }
 
   return async function handleEnquiry(request: Request): Promise<Response> {
     const requestId = `req_${encodeId(randomIdBytes())}`;
 
     if (request.method === "OPTIONS") {
+      if (isBlockedOrigin(request)) {
+        return errorResponse(
+          ENQUIRY_ERROR_CODES.ORIGIN_NOT_ALLOWED,
+          "This origin is not allowed to submit enquiries.",
+          requestId,
+        );
+      }
       return new Response(null, {
         status: 204,
         headers: { Allow: "POST, OPTIONS", "Cache-Control": "no-store" },
@@ -123,6 +140,15 @@ export function createEnquiryHandler(options: EnquiryHandlerOptions = {}): Enqui
     }
 
     try {
+      if (isBlockedOrigin(request)) {
+        logger.warn("enquiry.origin_blocked", { requestId });
+        return errorResponse(
+          ENQUIRY_ERROR_CODES.ORIGIN_NOT_ALLOWED,
+          "This origin is not allowed to submit enquiries.",
+          requestId,
+        );
+      }
+
       const limitKey = clientKey(request);
       const limit = await limiter.check(limitKey);
       if (!limit.allowed) {
@@ -191,12 +217,21 @@ export function createEnquiryHandler(options: EnquiryHandlerOptions = {}): Enqui
       const receivedAt = new Date(clock()).toISOString();
 
       if (isSpamSubmission(parsed.data)) {
-        // Honeypot: answer like a normal success so bots do not learn, but
-        // never send or store the submission.
-        logger.warn("enquiry.honeypot_triggered", { requestId });
+        // Honeypot: answer like a normal success so bots do not learn. Nothing
+        // is emailed or persisted as a lead; only a de-identified audit line is
+        // written so false positives can be counted and investigated.
+        const reference = generateId();
+        const audit = await buildHoneypotAudit({
+          receivedAt,
+          reference,
+          clientKey: limitKey,
+          userAgent: headerWithin(request.headers.get("user-agent"), 300),
+          data: parsed.data,
+        });
+        logger.warn("enquiry.honeypot_triggered", { requestId, ...audit });
         const success: EnquirySuccessResponse = {
           ok: true,
-          data: { id: generateId(), status: "accepted", receivedAt },
+          data: { id: reference, status: "accepted", receivedAt },
         };
         return jsonResponse(success, 200);
       }

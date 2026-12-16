@@ -26,6 +26,8 @@
 
 `company` / `country` / `quantity` 传空字符串 `""` 等同于未传，便于表单直接序列化。
 
+**单行字段**（`name`、`email`、`company`、`country`、`quantity`、`website`）禁止包含 `\r`、`\n`、`\0`；命中返回 `400 VALIDATION_ERROR`（字段错误码 `invalid`），用于阻断邮件头注入。`message` 是多行字段，允许换行。
+
 ### 枚举值
 
 `product`（与参考站产品一致）：
@@ -74,8 +76,8 @@
 
 | 字段 | 说明 |
 |---|---|
-| `id` | 询盘编号，同时出现在通知邮件正文与失败兜底日志中 |
-| `status` | `sent` = 已交给邮件服务；`accepted` = 蜜罐命中，已静默丢弃（不发送、不存储） |
+| `id` | 询盘编号，同时出现在通知邮件正文与失败兜底日志中；蜜罐命中时也会返回，用于关联审计日志 |
+| `status` | `sent` = 已交给邮件服务；`accepted` = 蜜罐命中，已静默丢弃（不发送、不存储线索，仅记审计） |
 | `receivedAt` | 服务端接收时间（ISO 8601，UTC） |
 
 ## 3. 错误响应
@@ -101,25 +103,27 @@
 | `UNSUPPORTED_MEDIA_TYPE` | 415 | `Content-Type` 不是 JSON | 修正请求头 |
 | `PAYLOAD_TOO_LARGE` | 413 | 请求体 > `ENQUIRY_MAX_BODY_BYTES`（默认 32 KiB） | 提示精简内容 |
 | `METHOD_NOT_ALLOWED` | 405 | 非 POST/OPTIONS；响应带 `Allow` | 修正调用方式 |
+| `ORIGIN_NOT_ALLOWED` | 403 | 请求带 `Origin` 且不在 `ENQUIRY_ALLOWED_ORIGINS` 允许列表 | 检查部署域名配置；同域提交正常不会触发 |
 | `RATE_LIMITED` | 429 | 超出单 IP 频率限制；响应带 `Retry-After` 秒数 | 禁用提交按钮并倒计时，保留表单内容 |
 | `MAIL_DELIVERY_FAILED` | 502 | Resend 重试后仍失败（或生产环境未配置密钥） | 展示兜底联系方式，带上 `error.reference`；线索已写入兜底日志 |
 | `INTERNAL_ERROR` | 500 | 未预期异常 | 通用错误提示 + 兜底邮箱 |
 
 错误对象字段：
 
-- `requestId`：每次请求唯一，用于在 Vercel 日志中检索（日志事件如 `enquiry.validation_failed`、`enquiry.mail_failed`）
+- `requestId`：每次请求唯一，用于在 Vercel 日志中检索（日志事件如 `enquiry.validation_failed`、`enquiry.origin_blocked`、`enquiry.honeypot_triggered`、`enquiry.mail_failed`）
 - `retryAfterSeconds`：仅 429
-- `reference`：仅 `MAIL_DELIVERY_FAILED`，即询盘编号
+- `reference`：`MAIL_DELIVERY_FAILED` 时为询盘编号；蜜罐命中时 `data.id` 即审计 reference
 - `fields[]`：仅 `VALIDATION_ERROR`
 
 字段错误码：`required` · `invalid` · `too_short` · `too_long` · `unsupported_value` · `must_accept`
 
 ## 4. 防滥用行为
 
-1. **蜜罐**（`website`）：非空即判定为机器人，返回与成功完全一致的 `200`（`status: "accepted"`），但不发信、不落兜底日志，仅记录 `enquiry.honeypot_triggered` 事件。
-2. **限流**：按客户端 IP 固定窗口计数，默认 `10 次 / 10 分钟`（`ENQUIRY_RATE_LIMIT_MAX`、`ENQUIRY_RATE_LIMIT_WINDOW_SECONDS`）。IP 依次取 `x-forwarded-for` 首段 → `cf-connecting-ip` → `x-real-ip` → `unknown`。
-3. **请求体上限**：先看 `Content-Length`，再按实际字节数二次校验。
-4. 限流发生在业务校验之前，被限流的请求不会读取正文，也不会发信。
+1. **来源校验（Origin）**：请求携带 `Origin` 时，必须命中 `ENQUIRY_ALLOWED_ORIGINS`（逗号分隔，默认 `https://www.flaiafood.com`, `https://flaiafood.com`），否则返回 `403 ORIGIN_NOT_ALLOWED`，不发信、不计数。无 `Origin` 的请求（curl、服务端调用、测试）保持可用。
+2. **蜜罐**（`website`）：非空即判定为机器人，返回 `200`（`status: "accepted"`）且不发送邮件、不写兜底线索；同时写一条**脱敏审计日志** `enquiry.honeypot_triggered`（`time`、`reference`、`ipHash`、`userAgentHash`、`fieldLengths`），不含姓名、邮箱、正文或原始 IP/UA。响应中的 `data.id` 即审计 `reference`。
+3. **限流**：按客户端 IP 固定窗口计数，默认 `10 次 / 10 分钟`（`ENQUIRY_RATE_LIMIT_MAX`、`ENQUIRY_RATE_LIMIT_WINDOW_SECONDS`）。取值顺序：`cf-connecting-ip` → `x-real-ip` → `x-forwarded-for` **最后一跳**；值必须通过 `net.isIP` 校验，非法值统一进入固定 `unknown` 桶，不能用任意字符串创建新桶。
+4. **请求体上限**：先看 `Content-Length`，再按实际字节数二次校验。
+5. 限流发生在业务校验之前，被限流的请求不会读取正文，也不会发信。
 
 > 限流默认存储为**进程内内存**：单实例有效，Vercel 多实例并发时只能做到尽力而为。需要严格全局限流时必须替换为共享存储（如 Redis），属新增付费依赖，未在本期引入（见 README「已知缺口」）。
 
@@ -132,7 +136,8 @@
 ## 6. 隐私与合规
 
 - 接口不设置任何 Cookie，不写入浏览器存储，不接分析工具（对应 D15）。
-- 日志只记录 `requestId`、`enquiryId`、产品/应用枚举、失败原因；**不记录**姓名、邮箱、正文。
+- 正常日志只记录 `requestId`、`enquiryId`、产品/应用枚举、失败原因；**不记录**姓名、邮箱、正文。
+- 蜜罐审计日志只记录哈希（SHA-256）与字段长度，不记录原始 IP、UA 或提交内容。
 - 兜底日志为防丢单包含完整询盘内容，属个人数据；留存期应与 Resend 侧及隐私政策声明一致，需法务确认（本包不实现日志轮转）。
 - 前端提交前必须展示隐私声明与同意勾选框，文案由 `web/` 与法务负责（本包只强制 `consent === true`）。
 
