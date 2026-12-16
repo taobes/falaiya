@@ -1,0 +1,435 @@
+{
+  "generatedAt": "2026-12-16T03:13:03.651Z",
+  "newBase": "http://127.0.0.1:3100",
+  "results": [
+    {
+      "locale": "en",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "referenceHeight": 5364,
+      "newHeight": 5364,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/en/about?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/products?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/applications?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/quality?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/blog?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "referenceHeight": 6500,
+      "newHeight": 6500,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "referenceHeight": 9815,
+      "newHeight": 9815,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": []
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "name": "breakpoint-999",
+        "width": 999,
+        "height": 900
+      },
+      "referenceHeight": 5591,
+      "newHeight": 5591,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "name": "breakpoint-1001",
+        "width": 1001,
+        "height": 900
+      },
+      "referenceHeight": 5175,
+      "newHeight": 5175,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/en/about?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/products?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/applications?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/quality?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/blog?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+        ]
+      }
+    },
+    {
+      "locale": "ru",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "referenceHeight": 5408,
+      "newHeight": 5408,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ru/about?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/products?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/applications?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/quality?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/blog?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
+        ]
+      }
+    },
+    {
+      "locale": "ru",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "referenceHeight": 6801,
+      "newHeight": 6801,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
+        ]
+      }
+    },
+    {
+      "locale": "ru",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "referenceHeight": 10063,
+      "newHeight": 10063,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": []
+      }
+    },
+    {
+      "locale": "ru",
+      "viewport": {
+        "name": "breakpoint-1179",
+        "width": 1179,
+        "height": 900
+      },
+      "referenceHeight": 5306,
+      "newHeight": 5306,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
+        ]
+      }
+    },
+    {
+      "locale": "ru",
+      "viewport": {
+        "name": "breakpoint-1181",
+        "width": 1181,
+        "height": 900
+      },
+      "referenceHeight": 5314,
+      "newHeight": 5314,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ru/about?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/products?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/applications?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/quality?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/blog?_rsc=YXjo2QQV-UF-gyuQ",
+          "http://127.0.0.1:3100/ru/contact?_rsc=YXjo2QQV-UF-gyuQ"
+        ]
+      }
+    },
+    {
+      "locale": "ar",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "referenceHeight": 5333,
+      "newHeight": 5333,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ar/about?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/products?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/applications?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/quality?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/blog?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
+        ]
+      }
+    },
+    {
+      "locale": "ar",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "referenceHeight": 6314,
+      "newHeight": 6314,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
+        ]
+      }
+    },
+    {
+      "locale": "ar",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "referenceHeight": 9590,
+      "newHeight": 9590,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": []
+      }
+    },
+    {
+      "locale": "ar",
+      "viewport": {
+        "name": "breakpoint-1179",
+        "width": 1179,
+        "height": 900
+      },
+      "referenceHeight": 5232,
+      "newHeight": 5232,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
+        ]
+      }
+    },
+    {
+      "locale": "ar",
+      "viewport": {
+        "name": "breakpoint-1181",
+        "width": 1181,
+        "height": 900
+      },
+      "referenceHeight": 5239,
+      "newHeight": 5239,
+      "heightDelta": 0,
+      "diffPixels": 0,
+      "diffRatio": 0,
+      "dom": {
+        "diffCount": 0,
+        "diffs": []
+      },
+      "errors": {
+        "reference": [],
+        "next": []
+      },
+      "notFound": {
+        "reference": [],
+        "next": [
+          "http://127.0.0.1:3100/ar/about?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/products?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/applications?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/quality?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/blog?_rsc=uHqCsj4SQR6vibxi",
+          "http://127.0.0.1:3100/ar/contact?_rsc=uHqCsj4SQR6vibxi"
+        ]
+      }
+    }
+  ]
+}

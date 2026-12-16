@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Продуманная поставка пищевых эмульгаторов — Flaia Food Ingredients",
+    "description": "Пищевые эмульгаторы, консультации по применению и поставка ингредиентов от Flaia Food Ingredients."
+  },
+  "utility": "Пищевые эмульгаторы для производителей, импортёров и дистрибьюторов",
+  "emailLabel": "Эл. почта: sales@flaiafood.com",
+  "skip": "Перейти к содержанию",
+  "brand": "Flaia",
+  "brandAria": "Главная Flaia",
+  "navAria": "Основная навигация",
+  "menu": "Меню",
+  "quote": "Запросить предложение",
+  "nav": {
+    "home": "Главная",
+    "about": "О компании",
+    "products": "Продукты",
+    "applications": "Применение",
+    "quality": "Качество и поставки",
+    "blog": "Блог",
+    "contact": "Контакты"
+  },
+  "closing": {
+    "title": "Ищете пищевой эмульгатор?",
+    "text": "Пришлите требования к продукту, применению, объёму и месту назначения.",
+    "button": "Отправить запрос"
+  },
+  "footer": {
+    "about": "Flaia Food Ingredients предлагает пищевые эмульгаторы зарубежным производителям, импортёрам и дистрибьюторам.",
+    "location": "Haikou, Hainan, China",
+    "productsHeading": "Продукты",
+    "quickHeading": "Быстрые ссылки",
+    "contactHeading": "Связаться с нами",
+    "allProducts": "Все продукты ›",
+    "noscript": "Написать Flaia",
+    "privacy": "Конфиденциальность",
+    "draft": "",
+    "top": "Наверх"
+  },
+  "language": {
+    "summary": "RU",
+    "summaryAria": "Выбрать язык",
+    "labels": {
+      "en": {
+        "text": "EN",
+        "aria": null
+      },
+      "ru": {
+        "text": "Русский",
+        "aria": "Русский"
+      },
+      "ar": {
+        "text": "العربية",
+        "aria": "العربية"
+      }
+    }
+  },
+  "contact": {
+    "email": "sales@flaiafood.com",
+    "phones": [
+      {
+        "href": "+8618967363608",
+        "label": "+86 189 6736 3608"
+      },
+      {
+        "href": "+8615669339678",
+        "label": "+86 156 6933 9678"
+      }
+    ],
+    "addressLines": [
+      "Room 1804, Guanhai Building,",
+      "Haijingwan Garden, Longhua District,",
+      "Haikou, Hainan, China"
+    ]
+  },
+  "social": {
+    "follow": "Социальные сети",
+    "contact": "Связаться с Flaia",
+    "opens": "откроется в новой вкладке",
+    "pending": "ссылка на профиль будет добавлена"
+  },
+  "carousel": {
+    "start": "Запустить автоматическую смену баннеров",
+    "pause": "Приостановить автоматическую смену баннеров"
+  },
+  "navBreakpoint": 1181,
+  "top": "Наверх",
+  "copyright": "© 2026 Flaia Food Ingredients"
+}

@@ -1,0 +1,68 @@
+import type {Metadata} from 'next';
+import {getTranslations, setRequestLocale} from 'next-intl/server';
+import {routing} from '@/i18n/routing';
+import {homeHtml, type HomeLocale} from '@/content/home';
+import {HomeCarousel} from '@/components/home/HomeCarousel';
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({locale}));
+}
+
+type Props = {
+  params: Promise<{locale: string}>;
+};
+
+const OG_LOCALE: Record<string, string> = {
+  en: 'en_US',
+  ru: 'ru_RU',
+  ar: 'ar_AR',
+};
+
+export async function generateMetadata({params}: Props): Promise<Metadata> {
+  const {locale} = await params;
+  const t = await getTranslations({locale});
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.flaiafood.com';
+
+  return {
+    metadataBase: new URL(siteUrl),
+    title: {absolute: t('meta.title')},
+    description: t('meta.description'),
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        en: '/en',
+        ru: '/ru',
+        ar: '/ar',
+        'x-default': '/en',
+      },
+    },
+    openGraph: {
+      type: 'website',
+      siteName: 'Flaia',
+      locale: OG_LOCALE[locale],
+      title: t('meta.title'),
+      description: t('meta.description'),
+      url: `/${locale}`,
+      images: [{url: '/assets/og-banner.jpg', width: 1200, height: 406}],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t('meta.title'),
+      description: t('meta.description'),
+      images: ['/assets/og-banner.jpg'],
+    },
+  };
+}
+
+export default async function HomePage({params}: Props) {
+  const {locale} = await params;
+  setRequestLocale(locale);
+  const html = homeHtml[locale as HomeLocale];
+
+  return (
+    <>
+      <main id="main" dangerouslySetInnerHTML={{__html: html}} />
+      <HomeCarousel locale={locale} />
+    </>
+  );
+}

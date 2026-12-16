@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Food emulsifiers, thoughtfully supplied | Flaia Food Ingredients",
+    "description": "Food emulsifiers, application guidance and ingredient supply from Flaia Food Ingredients."
+  },
+  "utility": "Food emulsifiers for food manufacturers, importers & distributors",
+  "emailLabel": "Email: sales@flaiafood.com",
+  "skip": "Skip to content",
+  "brand": "Flaia",
+  "brandAria": "Flaia home",
+  "navAria": "Main navigation",
+  "menu": "Menu",
+  "quote": "Request a Quote",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "applications": "Applications",
+    "quality": "Quality & Supply",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "closing": {
+    "title": "Looking for a food emulsifier?",
+    "text": "Send your product, application, quantity and destination requirements.",
+    "button": "Send an Enquiry"
+  },
+  "footer": {
+    "about": "Flaia Food Ingredients supplies food emulsifiers for overseas food manufacturers, importers and distributors.",
+    "location": "Haikou, Hainan, China",
+    "productsHeading": "Products",
+    "quickHeading": "Quick Links",
+    "contactHeading": "Contact Us",
+    "allProducts": "All Products ›",
+    "noscript": "Email Flaia",
+    "privacy": "Privacy Policy",
+    "draft": "",
+    "top": "Back to top"
+  },
+  "language": {
+    "summary": "EN",
+    "summaryAria": "Choose language",
+    "labels": {
+      "en": {
+        "text": "EN",
+        "aria": null
+      },
+      "ru": {
+        "text": "Русский",
+        "aria": "Русский"
+      },
+      "ar": {
+        "text": "العربية",
+        "aria": "العربية"
+      }
+    }
+  },
+  "contact": {
+    "email": "sales@flaiafood.com",
+    "phones": [
+      {
+        "href": "+8618967363608",
+        "label": "+86 189 6736 3608"
+      },
+      {
+        "href": "+8615669339678",
+        "label": "+86 156 6933 9678"
+      }
+    ],
+    "addressLines": [
+      "Room 1804, Guanhai Building,",
+      "Haijingwan Garden, Longhua District,",
+      "Haikou, Hainan, China"
+    ]
+  },
+  "social": {
+    "follow": "Follow Us",
+    "contact": "Connect with Flaia",
+    "opens": "opens in a new tab",
+    "pending": "profile link coming soon"
+  },
+  "carousel": {
+    "start": "Start automatic slide rotation",
+    "pause": "Pause automatic slide rotation"
+  },
+  "navBreakpoint": 1001,
+  "top": "Back to top",
+  "copyright": "© 2026 Flaia Food Ingredients"
+}

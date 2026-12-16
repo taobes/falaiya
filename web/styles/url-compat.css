@@ -1,0 +1,31 @@
+/* Clean-URL compatibility for reference site.css selectors keyed on .html hrefs.
+   site.css is kept byte-identical; this file mirrors its href-based rules for the
+   rewritten clean paths. Scoped to the few selectors the reference uses. */
+
+/* site.css:1219-1220 — enquiry buttons linked to contact.html */
+a.button[href*="/contact"],
+a.button[href^="mailto:"] {
+  background: var(--caramel);
+  border-color: var(--caramel);
+  color: #fff;
+}
+
+a.button[href*="/contact"]:hover,
+a.button[href^="mailto:"]:hover {
+  background: #81502d;
+  border-color: #81502d;
+  color: #fff;
+}
+
+/* site.css:1221-1222 — ghost button in the homepage technical band */
+.home-technical a.button[href$="/quality"] {
+  background: transparent;
+  border-color: #d1dccc;
+  color: #fff;
+}
+
+.home-technical a.button[href$="/quality"]:hover {
+  background: #fff;
+  border-color: #fff;
+  color: var(--green-dark);
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "توريد مدروس للمستحلبات الغذائية — Flaia Food Ingredients",
+    "description": "مستحلبات غذائية وإرشاد تطبيقي وتوريد مكونات من Flaia Food Ingredients."
+  },
+  "utility": "مستحلبات غذائية للمصنعين والمستوردين والموزعين",
+  "emailLabel": "البريد الإلكتروني: sales@flaiafood.com",
+  "skip": "انتقل إلى المحتوى",
+  "brand": "Flaia",
+  "brandAria": "الرئيسية Flaia",
+  "navAria": "التنقل الرئيسي",
+  "menu": "القائمة",
+  "quote": "اطلب عرض سعر",
+  "nav": {
+    "home": "الرئيسية",
+    "about": "من نحن",
+    "products": "المنتجات",
+    "applications": "التطبيقات",
+    "quality": "الجودة والتوريد",
+    "blog": "المدونة",
+    "contact": "اتصل بنا"
+  },
+  "closing": {
+    "title": "هل تبحث عن مستحلب غذائي؟",
+    "text": "أرسل متطلبات المنتج والتطبيق والكمية والوجهة.",
+    "button": "أرسل استفساراً"
+  },
+  "footer": {
+    "about": "تقدم Flaia Food Ingredients مستحلبات غذائية للمصنعين والمستوردين والموزعين خارج الصين.",
+    "location": "Haikou, Hainan, China",
+    "productsHeading": "المنتجات",
+    "quickHeading": "روابط سريعة",
+    "contactHeading": "اتصل بنا",
+    "allProducts": "جميع المنتجات ›",
+    "noscript": "راسل Flaia",
+    "privacy": "الخصوصية",
+    "draft": "",
+    "top": "العودة إلى الأعلى"
+  },
+  "language": {
+    "summary": "AR",
+    "summaryAria": "اختر اللغة",
+    "labels": {
+      "en": {
+        "text": "EN",
+        "aria": null
+      },
+      "ru": {
+        "text": "Русский",
+        "aria": "Русский"
+      },
+      "ar": {
+        "text": "العربية",
+        "aria": "العربية"
+      }
+    }
+  },
+  "contact": {
+    "email": "sales@flaiafood.com",
+    "phones": [
+      {
+        "href": "+8618967363608",
+        "label": "+86 189 6736 3608"
+      },
+      {
+        "href": "+8615669339678",
+        "label": "+86 156 6933 9678"
+      }
+    ],
+    "addressLines": [
+      "Room 1804, Guanhai Building,",
+      "Haijingwan Garden, Longhua District,",
+      "Haikou, Hainan, China"
+    ]
+  },
+  "social": {
+    "follow": "شبكات التواصل",
+    "contact": "تواصل مع Flaia",
+    "opens": "يفتح في علامة تبويب جديدة",
+    "pending": "سيُضاف رابط الحساب لاحقاً"
+  },
+  "carousel": {
+    "start": "تشغيل تبديل الشرائح تلقائياً",
+    "pause": "إيقاف تبديل الشرائح تلقائياً"
+  },
+  "navBreakpoint": 1181,
+  "top": "العودة إلى الأعلى",
+  "copyright": "© 2026 Flaia Food Ingredients"
+}
