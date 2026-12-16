@@ -1,79 +1,83 @@
-# FALAIYA 官网 Sanity 接入方案
+# Flaia 官网 Sanity 接入方案（全新构建版）
 
-**基线仓库**：`taobes/falaiya`，`main` 分支，commit `a5f92b5`  
-**审查日期**：2026-12-15  
-**范围**：代码结构审查 + Sanity 接入设计；本方案不修改任何代码，不包含截图实测。
+**参考底稿**：`taobes/falaiya`，`main` 分支，commit `a5f92b5`（只作视觉、结构与文案参考，不是生产历史站点）  
+**更新日期**：2026-12-16  
+**构建前提**：全新构建。无历史 URL、无 301/旧链接兼容、无 GSC 历史迁移；参考站只提供页面结构、样式和内容底稿。  
+**范围**：Sanity 接入设计 + 全新 Next.js 实现方案；本方案不修改业务代码，不包含截图实测。
 
 ---
 
 ## 0. 结论先行
 
-### 0.1 必须先知道的事实
+### 0.1 已确认的 Phase 0 前提
 
-1. **仓库当前不是 Next.js 项目。** 仓库里没有 `package.json`、`tsconfig.json`、`next.config.*`、Tailwind 配置或任何 React 代码；站点是 88 个手写 HTML 页面（英文 30 个，含 `404.html`；俄文 29 个；阿文 29 个），由 Windows PowerShell 脚本维护外壳与 CSS。既定技术路线（Next.js App Router + TypeScript + Tailwind + Vercel）与仓库现状不一致，**Sanity 接入前必须先完成 Next.js 迁移**，否则 `/studio` 嵌入、ISR、webhook 按需刷新都没有落点。
-2. **正文内容 100% 写死在 HTML 的 `<main>` 中。** 只有页头、页脚、导航、结尾 CTA 和 SEO/JSON-LD 是由 `tools/site.config.json` + `tools/pages.json` + `tools/build.ps1` 生成的；`build.ps1` 明确只重建外壳，`<main>` 原样保留（`tools/build.ps1` 第 1–20 行、第 446–536 行）。
-3. **三语种是三套完整独立文档，不是字段级语言包。** 29 个页面 × 3 语种 = 87 条 `pages.json` 记录，每语种都有 73 张表格、相同数量的标题层级，正文词数约为 EN 15,536 / RU 14,531 / AR 13,686（按 `<main>` 内文本统计，含页面内重复侧栏）。这决定了推荐 **文档级 i18n**，而不是把三种语言塞进一个文档。
-4. **零视觉变化的最大风险不是 CMS，而是迁移方式。** 现有样式是 11 个手写 CSS 层合并/压缩出的 1,509 行 `site.css`，不是 Tailwind；如果借迁移重写样式，必然产生像素差异。建议 1:1 移植 DOM、类名和 CSS，Sanity 只替换数据源；Tailwind 只用于新增组件，且必须关闭 preflight 对旧页面的影响。
-5. **内容尚未冻结。** `客户审核清单.html` 与 `review/业务资料核对重点.md` 显示：公司英文名、邮箱、电话、实际牌号、规格、MOQ、样品、备货期、包装、证书、六类应用图片均待客户确认；清单中的邮箱 `bucent@toabes.com` 与站点配置里的 `sales@falaiya.com` 不一致。CMS 上线前必须先做内容定稿，否则只是把待确认内容搬进数据库。
+1. **全新构建，不是历史站迁移。** 参考仓库里没有 `package.json`、`tsconfig.json`、`next.config.*`、Tailwind 配置或 React 代码；88 个手写 HTML 只作为页面结构、CSS 和文案底稿。新站从 Next.js 空项目开始，不继承旧 URL、不需要 301、不迁移 GSC 历史数据。
+2. **单域 + 路径前缀。** 最终使用一个主域，英文在根路径，俄文 `/ru/`，阿文 `/ar/`；所有路由使用干净路径，不使用 `.html`。
+3. **品牌与主体已定。** 公司名 `Hainan Flaia Industry Co., Ltd.`，品牌 `Flaia`；公开邮箱统一使用 `@flaiafood.com`，主邮箱 `sales@flaiafood.com`；电话、地址沿用参考站；`bucent@toabes.com` 不公开。本文示例主域使用 `https://www.flaiafood.com`，最终以部署配置为准。
+4. **参考站内容即定稿底稿。** 只替换品牌与做事实纠错，不重写、不扩写；产品字段照搬，免责声明保留；六类应用图先用现有通用图，后续在 CMS 替换；社交链接先保留不可点击占位。
+5. **表单改为 Serverless + 邮件。** 使用 Next.js Route Handler + Resend/SMTP，不再采用参考站的 mailto 草稿；隐私政策需同步改为“表单提交到服务器并由邮件服务发送”。
+6. **三语种仍是三套完整文档。** 29 个参考页面 × 3 语种，每语种 73 张表格、标题层级一致；新站去掉独立的 `enquiry` 页面，可路由内容为 28 页 × 3 语种 = 84 个页面文档。现有俄文/阿文译稿直接发布，上线后再修订。
 
 ### 0.2 方案主张
 
 | 决策 | 建议 | 理由 |
 |---|---|---|
-| 前置工程 | 先做 Next.js 1:1 迁移，再接 CMS | 当前仓库无法承载 App Router、Studio、ISR |
-| 页面建模 | 固定模板 + 类型化字段，不做自由 page builder | 现有 13 套模板 / 30 个英文页面结构稳定，自由拖拽会破坏零视觉变化 |
+| 工程量 | 按参考站 1:1 重建 Next.js 前端，再接 CMS；不做历史站迁移 | 参考代码是静态底稿，生产是全新构建；无旧 URL/301/GSC 负担 |
+| 页面建模 | 固定模板 + 类型化字段，不做自由 page builder | 12 套模板 / 28 个内容页结构稳定，自由拖拽会破坏视觉一致性 |
 | 三语种 | 路由内容用文档级；站点设置用字段级；产品事实放语言中立共享文档 | 见第 3 节 |
-| URL | 保留 `/ru/`、`/ar/` 路径前缀，改为无 `.html` 的干净路径 | 与现有 hreflang/canonical 一致；`migration/301-map.csv` 的子域方案尚未确认 |
-| 样式 | 继续使用现有 `site.css`，不重写为 Tailwind | 保护像素一致性 |
-| 表单 | 本期保持“本地邮件草稿”行为不变 | 当前隐私页明确声明不上传服务器；改 Serverless 是另一项变更 |
-| 内容治理 | 客户确认后再发布；未核验字段用草稿/校验拦截 | 现有页面大量“目录参考、以报价为准”免责声明 |
+| URL | 单域，英文根路径，俄文 `/ru/`，阿文 `/ar/`，全部干净路径 | Phase 0 已确认；无历史链接兼容需求 |
+| 样式 | 继续使用参考站 `site.css`，不重写为 Tailwind | 保护像素一致性 |
+| 表单 | Serverless API + Resend/SMTP | Phase 0 已确认；联系页、隐私页和 API 同步设计 |
+| 内容治理 | 参考站文案为底稿，只做品牌与事实纠错；免责声明保留；法务审阅在上线后 | 客户已确认内容即定稿，避免二次创作和范围膨胀 |
+| 品牌 | `Flaia` / `Hainan Flaia Industry Co., Ltd.` / `sales@flaiafood.com` | 全站统一品牌与联系信息，`bucent@toabes.com` 不公开 |
 
 ### 0.3 本次分析的限制
 
-- 仓库完整（审查时 `git status` 干净，160 个受版本控制文件），未发现缺分支或缺文件。
+- 参考仓库完整（审查时 `git status` 干净，160 个受版本控制文件），未发现缺分支或缺文件。
 - 当前 Linux 环境没有 `pwsh`/`powershell`，**无法运行** `tools/build.ps1 -Verify` 和 `tools/build-css.ps1`，因此“磁盘 HTML 与生成脚本完全一致”只能静态核对，未做运行验证。
 - 仓库没有 `package.json`、测试、CI、锁文件，也没有可启动的开发服务器；本次未启动站点、未截图、未跑 Lighthouse。
-- 俄文/阿文只做了结构与数量核对，没有做语言质量审校。
-- 未接入 Sanity/Vercel 账号，projectId、dataset、域名、token 均需后续创建。
+- 俄文/阿文只做了结构与数量核对，没有做语言质量审校；Phase 0 已决定直接发布现有译稿，上线后再改。
+- 未接入 Sanity/Vercel/Resend 账号，projectId、dataset、发件域名、token 均需后续创建。
+- 主域字符串以最终 DNS 为准；本文用 `https://www.flaiafood.com` 作为示例，替换时只需改 `SITE_URL`。
 
 ---
 
 ## 1. 技术栈与目录结构
 
-### 1.1 仓库现状（实测）
+### 1.1 参考站现状（实测）
 
-| 维度 | 现状 | 证据 |
+| 维度 | 参考站现状 | 证据 |
 |---|---|---|
-| 框架 | 无框架，纯静态 HTML5 | 无 `package.json`；`website/*.html`、`website/ru/*.html`、`website/ar/*.html` |
+| 框架 | 无框架，纯静态 HTML5；新站不复用其构建方式 | 无 `package.json`；`website/*.html`、`website/ru/*.html`、`website/ar/*.html` |
 | 路由 | 文件路径路由：英文在根目录，俄文 `/ru/`，阿文 `/ar/`，三语种同名文件 | `tools/build.ps1` 的 `Get-TargetPrefix`（第 74–80 行）；`website/` 目录结构 |
 | 样式 | 手写 CSS，11 个层文件由脚本合并/压缩成 `website/assets/site.css`（1,509 行）和 `site-applications.css`；字体为 `Arial, 'Segoe UI', sans-serif`；无 Tailwind | `tools/css-src/` 共 11 个文件；`website/assets/site.css` 头部注释与 `:root` |
-| 构建 | Windows PowerShell 5：`build.ps1` 重建外壳，`build-css.ps1` 重建 CSS，支持 `-Verify` | `tools/build.ps1`、`tools/build-css.ps1` |
+| 构建 | Windows PowerShell 5：`build.ps1` 重建外壳，`build-css.ps1` 重建 CSS，支持 `-Verify`；仅用于参考站基线，不进入新站生产 | `tools/build.ps1`、`tools/build-css.ps1` |
 | 关键依赖 | 无 npm 依赖；5 个原生 JS 文件共 342 行；43 个静态资源（34 个 `.webp`、1 个 `.jpg`、1 个 `.png`、5 个 `.js`、2 个 `.css`） | `website/assets/`；`wc -l assets/*.js` |
-| 正文内容 | 每个页面 `<main>` 手写 | 例如 `website/index.html` 第 56–315 行、`website/product-gms.html` 第 55–502 行 |
-| 外壳内容 | `site.config.json` 提供品牌、联系方式、导航、页脚、结尾 CTA 的三语种文案 | `tools/site.config.json` 第 18–148 行；`build.ps1` 第 124–177 行 |
-| SEO 元数据 | `pages.json` 每页 title/description；`build.ps1` 生成 canonical、hreflang、OG、Twitter、JSON-LD、sitemap、robots | `tools/pages.json`（87 条）；`build.ps1` 第 179–318 行、第 506–527 行 |
+| 正文内容 | 每个页面 `<main>` 手写，作为新站内容底稿 | 例如 `website/index.html` 第 56–315 行、`website/product-gms.html` 第 55–502 行 |
+| 外壳内容 | `site.config.json` 提供品牌、联系方式、导航、页脚、结尾 CTA 的三语种文案，作为新站设置底稿 | `tools/site.config.json` 第 18–148 行；`build.ps1` 第 124–177 行 |
+| SEO 元数据 | `pages.json` 每页 title/description；`build.ps1` 生成 canonical、hreflang、OG、Twitter、JSON-LD、sitemap、robots；新站只沿用字段值，不继承 URL | `tools/pages.json`（87 条）；`build.ps1` 第 179–318 行、第 506–527 行 |
 | 三语种机制 | 三套独立 HTML；`html lang` 与 `dir="rtl"`（仅阿文）；hreflang 3 种 + `x-default`；`ogLocale`；语言切换按同文件名跳转 | `build.ps1` 第 101–122 行、第 179–248 行、第 402–443 行；`site.config.json` 第 20–148 行 |
 | UI 微文案 | 询盘表单状态、产品/文章计数、轮播 aria、社交标题等另存在 `site.js` 的 `COPY` 对象和三处 HTML 内联 | `website/assets/site.js` 第 6–55 行；`banner-carousel.js`、`social-links.js` |
-| 表单 | `contact.html` 的 `<form action="contact.html" method="post">` 被 JS 拦截，只生成 mailto 草稿和下载文本；无服务端 | `website/contact.html` 第 75 行起；`site.js` 第 119–180 行；`privacy.html` |
+| 表单 | `contact.html` 的 `<form action="contact.html" method="post">` 被 JS 拦截，只生成 mailto 草稿和下载文本；**新站改为 Serverless + Resend/SMTP** | `website/contact.html` 第 75 行起；`site.js` 第 119–180 行；`privacy.html` |
 | 部署 | 纯静态，仓库内无 Vercel/Netlify 配置；`sitemap.xml` 84 条 URL，`robots.txt` 由 `indexable` 开关生成 | `website/sitemap.xml`、`website/robots.txt` |
 | 测试/CI | 无 | 无测试目录、无 CI 配置、无锁文件 |
 
-**规模数据**：
+**参考站规模（用于内容清点）**：
 
 | 指标 | 数量 |
 |---|---:|
-| HTML 页面 | 88（EN 30，RU 29，AR 29） |
+| 参考 HTML 页面 | 88（EN 30，RU 29，AR 29） |
 | `pages.json` 页面记录 | 87（29 × 3） |
-| 每语种表格 | 73（11 个产品 × 6 + 6 个应用详情 × 1 + 质量页 × 1） |
+| 参考站每语种表格 | 73（11 个产品 × 6 + 6 个应用详情 × 1 + 质量页 × 1） |
 | 产品家族 | 11 |
 | 应用详情页 | 6（每语种） |
 | 博客文章 | 3（每语种） |
-| `sitemap.xml` URL | 84（87 去掉 3 个 `enquiry.html`） |
-| `migration/301-map.csv` 记录 | 80（仅覆盖改路径的页面，不是全量 URL 映射） |
+| 新站可路由页面 | 85（84 个内容页 + 1 个 404；不建 `enquiry`） |
+| 新站页面文档 | 84（28 × 3） |
 
 ### 1.2 目标技术栈（建议锁定版本）
 
-版本于 2026-12-15 通过 npm registry 查询；落地时写入 lockfile，不使用 `latest`。
+版本于 2026-12-16 通过 npm registry 查询；落地时写入 lockfile，不使用 `latest`。
 
 | 包 | 建议版本 | 用途/备注 |
 |---|---:|---|
@@ -81,9 +85,9 @@
 | `next` | 16.5.1 | App Router、ISR、Route Handlers |
 | `react` / `react-dom` | 19.3.1 | Sanity 7 的 peer 要求 `^19.3.1` |
 | `typescript` | 7.0.2 | 若 Sanity/编辑器工具链出现兼容问题，回退到 5.9.x 并锁 minor |
-| `tailwindcss` | 4.3.5 | **仅用于新增组件/后台辅助 UI**；旧页面不改写 |
+| `tailwindcss` | 4.3.5 | **仅用于新增组件/后台辅助 UI**；参考页面不改写 |
 | `sanity` | 7.0.0 | Studio |
-| `next-sanity` | 13.5.2 | `sanityFetch`、`NextStudio`、`parseBody`、Stega |
+| `next-sanity` | 13.5.2 | `sanityFetch`、`NextStudio`、`parseBody` |
 | `@sanity/client` | 8.18.0 | 数据客户端 |
 | `@sanity/image-url` | 2.2.0 | 图片 URL |
 | `@sanity/document-internationalization` | 7.0.3 | 文档级翻译元数据 |
@@ -91,13 +95,16 @@
 | `@sanity/locale-zh-hans` | 2.1.42 | Studio 中文界面，降低客户使用门槛 |
 | `@portabletext/react` | 8.0.2 | 博客/隐私页富文本渲染 |
 | `next-intl` | 4.17.3 | 三语种路由与 UI messages |
+| `resend` | 6.45.0 | 询盘邮件发送 |
+| `zod` | 4.6.7 | 表单/API 服务端校验 |
+| `@upstash/ratelimit` | 2.2.4 | 可选：API 限流；若不用则用 Vercel WAF/简单蜜罐 |
 | `@playwright/test` | 1.66.0 | 视觉回归 |
 | `pixelmatch` | 8.0.0 | 像素差异对比（Playwright 内置也可） |
 
-**Tailwind 的边界**：`preflight` 会重置 `body`、标题、列表、图片等基础样式，直接引入会破坏现有 1,509 行 CSS 的视觉结果。建议：
-- 根布局只引入现有 `site.css` / `site-applications.css`；
+**Tailwind 的边界**：`preflight` 会重置 `body`、标题、列表、图片等基础样式，直接引入会破坏参考站 1,509 行 CSS 的视觉结果。建议：
+- 根布局只引入参考站 `site.css` / `site-applications.css`；
 - Tailwind 只按需引入 `theme` + `utilities`，不加载 preflight；
-- 旧页面不使用任何 Tailwind 类；新增组件优先 CSS Modules，避免与旧层叠冲突。
+- 参考页面不使用任何 Tailwind 类；新增组件优先 CSS Modules，避免与参考层叠冲突。
 
 ### 1.3 目标目录结构
 
@@ -117,7 +124,6 @@ app/
       blog/[slug]/page.tsx
       contact/page.tsx
       privacy/page.tsx
-      enquiry/page.tsx               # 若确认 301 到 contact，可删除
       not-found.tsx
   (studio)/
     layout.tsx                       # Studio 独立根布局（html/body），不套站点 Header/Footer
@@ -125,6 +131,7 @@ app/
   api/
     draft-mode/enable/route.ts
     revalidate/route.ts
+    enquiry/route.ts                 # 询盘 Serverless API（Resend/SMTP）
   sitemap.ts
   robots.ts
 
@@ -139,8 +146,8 @@ components/
 
 lib/
   sanity/{client.ts,fetch.ts,image.ts,queries/*.ts}
-  i18n/{routing.ts,navigation.ts,messages.ts}
-  routes.ts                          # localePath、旧 .html → 新路径映射
+  i18n/{routing.ts,navigation.ts,messages.ts,paths.ts}
+  email/{send-enquiry.ts,render.ts,rate-limit.ts}
   seo.ts
   format.ts                          # Intl 日期、复数
 
@@ -149,20 +156,20 @@ sanity/
   schemaTypes/
     documents/{siteSettings,homePage,aboutPage,productsPage,productFamily,productPage,
                applicationsPage,applicationPage,qualityPage,blogIndexPage,blogCategory,
-               blogPost,contactPage,privacyPage,enquiryPage}.ts
+               blogPost,contactPage,privacyPage}.ts
     objects/{seo,localizedString,localizedText,imageWithAlt,dataRow,faqItem,cta}.ts
     index.ts
   structure.ts
   presentation.ts
 
 messages/{en,ru,ar}.json             # 表单、计数、轮播/导航 aria 等 UI 文案
-public/assets/                        # 原 43 个静态资源先原样迁入
-styles/legacy/site.css                # 从 website/assets/site.css 原样复制
-styles/legacy/site-applications.css
+public/assets/                        # 参考站 43 个静态资源先原样迁入
+styles/site.css                       # 从 website/assets/site.css 原样复制
+styles/site-applications.css
 scripts/
   import/{extract-html.ts,seed.ts,verify-counts.ts}
   visual/{manifest.ts,capture.ts,diff.ts}
-tests/visual/
+tests/{visual,e2e,api}/
 sanity.config.ts
 sanity.cli.ts
 next.config.ts
@@ -170,57 +177,57 @@ next.config.ts
 
 > 路由组/根布局的最终形态按 next-intl 官方 App Router 模板落地；硬约束只有两个：`/studio` 不进入 locale 中间件、不套站点 Header/Footer；站点 `layout.tsx` 负责输出 `<html lang/dir>`。
 
-### 1.4 三语种实现机制（现有 → 目标）
+### 1.4 三语种实现机制（参考站对照 → 新站）
 
-**现有机制（事实）**：
+**参考站机制（只作对照）**：
 
 - 英文页面直接位于 `website/` 根目录，俄文/阿文分别在 `website/ru/`、`website/ar/`。
 - 语言切换由 `build.ps1` 的 `Get-LangOptions` + `Get-TargetPrefix` 生成，目标是“同文件名、不同语言目录”（`build.ps1` 第 74–80、101–122 行）。
 - `html` 元素按 `site.config.json` 的 `lang`、`dir` 输出；只有阿文 `dir="rtl"`（`build.ps1` 第 402–443 行）。
 - `Get-SeoHead` 为每页生成 3 个 `hreflang` + `x-default`（英文），canonical 指向本站对应路径（`build.ps1` 第 179–248 行）。
 - 语言切换只切成同栏目/同产品，不翻译 slug。
-- 阿文不是整页镜像：`review/语言审阅说明.md` 明确“导航、图文、侧栏和页脚的左右位置与英文一致，仅阿文文字块保留从右向左阅读”。迁移时不能引入会自动翻转布局的逻辑属性。
+- 阿文不是整页镜像：`review/语言审阅说明.md` 明确“导航、图文、侧栏和页脚的左右位置与英文一致，仅阿文文字块保留从右向左阅读”。新站不能引入会自动翻转布局的逻辑属性。
 
-**目标机制**：
+**新站机制**：
 
 | 项目 | 设计 |
 |---|---|
 | 路由 | `next-intl` + `app/(site)/[locale]/...`；`localePrefix: 'as-needed'`，英文在根，俄文 `/ru`，阿文 `/ar` |
-| 自动语言跳转 | `localeDetection: false`，保持现状：不根据 `Accept-Language` 自动跳转 |
+| 自动语言跳转 | `localeDetection: false`，不根据 `Accept-Language` 自动跳转 |
 | 静态参数 | 每个路由 `generateStaticParams()` 返回 `en`、`ru`、`ar` |
 | `html` 属性 | `lang={locale}`；`dir={locale === 'ar' ? 'rtl' : undefined}` |
 | 语言切换 | `usePathname()` 替换 locale 前缀；目标语言没有对应文档时隐藏该语言链接，不做跨语言正文回退 |
-| slug | 三语种共用同一 ASCII slug（`gms`、`bakery`、`choosing-food-emulsifiers`），避免 hreflang 与 301 复杂化 |
+| slug | 三语种共用同一 ASCII slug（`gms`、`bakery`、`choosing-food-emulsifiers`），保持 hreflang 与语言切换简单 |
 | UI 文案 | `messages/{en,ru,ar}.json`（表单标签、状态、计数、轮播/侧栏 aria、复数规则） |
 | 页面文案 | 每个语种一份 CMS 文档（文档级 i18n） |
-| RTL | 只设置 `dir="rtl"`；保留现有 `locale-rtl.css` 的覆盖方式，不做布局镜像 |
-| hreflang | `generateMetadata.alternates.languages` 输出 `en`/`ru`/`ar`/`x-default`，规则与现有 `Get-SeoHead` 一致 |
+| RTL | 只设置 `dir="rtl"`；保留参考站 `locale-rtl.css` 的覆盖方式，不做布局镜像 |
+| hreflang | `generateMetadata.alternates.languages` 输出 `en`/`ru`/`ar`/`x-default`，规则与参考站 `Get-SeoHead` 一致 |
 
-**URL 映射建议**：
+**新站 URL 结构（全部干净路径，不使用 `.html`）**：
 
-| 现有 URL | 目标 URL | 处理 |
+| 路由 | 内容 | 语种 |
 |---|---|---|
-| `/`、`/index.html` | `/` | `/index.html` 301 到 `/` |
-| `/about.html` | `/about` | 301 |
-| `/products.html` | `/products` | 301 |
-| `/product-gms.html` | `/products/gms` | 301 |
-| `/applications.html` | `/applications` | 301 |
-| `/application-bakery.html` | `/applications/bakery` | 301 |
-| `/quality.html` | `/quality` | 301 |
-| `/blog.html` | `/blog` | 301 |
-| `/blog-choosing-food-emulsifiers.html` | `/blog/choosing-food-emulsifiers` | 301 |
-| `/contact.html` | `/contact` | 301 |
-| `/privacy.html` | `/privacy` | 301 |
-| `/enquiry.html` | `/contact` | 301，与 `migration/301-map.csv` 的“orphan page merged into contact”一致 |
-| `/ru/...`、`/ar/...` | `/ru/...`、`/ar/...` | 同上，保留路径前缀 |
-| `/404.html` | 由 `not-found.tsx` 处理（可 301 到 `/`） | 不索引 |
+| `/` | 首页 | en / ru / ar |
+| `/about` | 关于我们 | en / ru / ar |
+| `/products` | 产品列表 | en / ru / ar |
+| `/products/[slug]` | 11 个产品详情（`gms`、`datem`…） | en / ru / ar |
+| `/applications` | 应用总览 | en / ru / ar |
+| `/applications/[slug]` | 6 个应用详情（`bakery`…） | en / ru / ar |
+| `/quality` | 质量与供应 | en / ru / ar |
+| `/blog` | 博客列表 | en / ru / ar |
+| `/blog/[slug]` | 3 篇文章 | en / ru / ar |
+| `/contact` | 联系我们 | en / ru / ar |
+| `/privacy` | 隐私政策 | en / ru / ar |
+| `/ru/...`、`/ar/...` | 上述路由的语言前缀版本 | ru / ar |
+| 未匹配路由 | `not-found.tsx` 输出 404，不单独建 `/404` 页面 | 全部 |
 
-**URL/域名冲突（必须先决策）**：
+**全新构建的 URL 约束**：
 
-- 当前 hreflang/canonical 使用 `https://www.falaiya.com/ru/...` 路径前缀。
-- `migration/301-map.csv` 却把俄文/阿文目标写成 `https://ru.falaiya.com/...`、`https://ar.falaiya.com/...`（56 条 cross-domain），且新产品/应用/博客目标仍带 `.html`（如 `/products/gms.html`）。
-- 这两套方案不能同时成立。建议 v1 保留路径前缀 + 干净 URL：改动最小、hreflang 不变、Vercel 单域名部署最简单。若客户坚持子域，需改用 `next-intl` 的 `domains` 配置，并重做全部 canonical/hreflang/301。
-- Next.js 的 `permanent: true` 默认返回 **308**；若 SEO 要求严格 301，使用 `statusCode: 301`。
+- 不生成 `.html` 路径，不需要 301/旧链接兼容，不迁移 GSC 历史数据。
+- 不建 `/enquiry` 路由；参考站的 `enquiry.html` 内容不进入新站，导航和表单不再指向它；直接访问 `/enquiry` 由 `not-found.tsx` 返回 404。
+- 英文不使用 `/en` 前缀；`/en/...` 不建路由。
+- `trailingSlash: false`；canonical 与 hreflang 只指向新 URL。
+- 只保留一个主域作为 canonical；apex 到 `www` 的 host 级跳转可在部署层处理，不属于历史 URL 兼容。
 
 ### 1.5 构建与运行脚本（目标）
 
@@ -232,10 +239,12 @@ next.config.ts
 | `pnpm content:extract` | 从静态 HTML 抽取 JSON（只读，不写 website） |
 | `pnpm content:seed` | 幂等导入 Sanity（`createOrReplace`，固定 `_id`） |
 | `pnpm content:verify` | 校验文档数、表格数、图片、必填字段 |
-| `pnpm visual:baseline` | 对旧静态站截图 |
-| `pnpm visual:diff` | 新旧截图对比并输出 HTML 报告 |
+| `pnpm visual:baseline` | 对参考站截图，建立视觉基线 |
+| `pnpm visual:diff` | 参考站与新站截图对比，输出 HTML 报告 |
+| `pnpm test:e2e` | Playwright 交互与表单测试 |
+| `pnpm test:api` | 询盘 API 校验/邮件发送测试 |
 
-`tools/*.ps1` 在迁移期保留，用于在 Windows 上重建旧站外壳和 CSS，作为视觉基线；上线后再决定是否删除。CI（GitHub Actions/Vercel）不能依赖 PowerShell。
+`tools/*.ps1` 只用于在 Windows 上重建参考站外壳和 CSS，作为视觉基线与内容抽取来源；不进入新站生产构建。CI（GitHub Actions/Vercel）不能依赖 PowerShell。
 
 ---
 
@@ -243,7 +252,7 @@ next.config.ts
 
 ### 2.1 全局外壳（每页复用）
 
-| 区块 | 现有来源 | 是否进 CMS | 说明 |
+| 区块 | 参考站来源 | 是否进 CMS | 说明 |
 |---|---|---|---|
 | Utility bar（行业说明 + 邮箱） | `site.config.json` 的 `locales.*.utility`、`emailLabel`；`build.ps1` 第 420 行附近 | 是 | `siteSettings.localeCopy` |
 | Header（Logo、菜单按钮、主导航、报价按钮、语言切换） | `build.ps1` 第 402–443 行；`site.config.json` 的 `nav`、`quote`、`languageLabels` | 部分是 | 文案/链接目标进 CMS；导航顺序、图标、路由结构由代码维护 |
@@ -253,7 +262,7 @@ next.config.ts
 | Back to top / 菜单图标 | `site.config.json` 的 `top`、`menuIcon`、`topIcon` | 部分是 | 文案进 CMS；图标字符由代码维护 |
 | SEO/JSON-LD/sitemap/robots | `pages.json` + `build.ps1` 模板 | 部分是 | 字段进 CMS；模板与 Breadcrumb/JSON-LD 结构由代码维护 |
 
-### 2.2 逐页清单（以英文页为准；除 404 外每页另有 RU/AR 两份）
+### 2.2 逐页清单（参考站清点；除 404 外每页另有 RU/AR 两份；新站不建 enquiry）
 
 > 词数为 `<main>` 内可见文本统计，含产品页侧栏重复；表格数含产品页 6 张表。  
 > “CMS”列：全部 = 正文/图片/表格全部由 CMS 驱动；部分 = 列表/选项由 CMS 派生，或仍有代码维护的交互文案；否 = 建议留在代码。
@@ -287,8 +296,8 @@ next.config.ts
 | 25 | 博客文章 2 | `blog-bakery-emulsifier-evaluation.html` | 345 | 0 | 同上模板 | 全部 |
 | 26 | 博客文章 3 | `blog-preparing-an-emulsifier-quotation.html` | 339 | 0 | 同上模板 | 全部 |
 | 27 | 联系我们 | `contact.html` | 361 | 0 | 联系信息、地址、社交、9 个表单字段 + 同意勾选、邮件草稿成功面板、noscript | 部分（联系信息/选项进 CMS；字段名/校验/提交逻辑在代码） |
-| 28 | 询盘（孤儿页） | `enquiry.html` | 31 | 0 | 一段导语 + 返回/邮件链接 | 否（建议 301 到 `/contact`） |
-| 29 | 隐私政策 | `privacy.html` | 143 | 0 | 4 节说明（表单本地草稿、信息范围、外部服务、联系） | 全部（法务文案需审核） |
+| 28 | 询盘（参考站孤儿页） | `enquiry.html` | 31 | 0 | 一段导语 + 返回/邮件链接 | 不建路由；内容并入联系页，直接访问 `/enquiry` 返回 404 |
+| 29 | 隐私政策 | `privacy.html` | 143 | 0 | 4 节说明（表单本地草稿、信息范围、外部服务、联系） | 全部（按 Serverless 表单改写事实描述；法务审阅在上线后） |
 | 30 | 404 | `404.html` | 52 | 0 | 标题、说明、3 个按钮、提示 | 否（内容在 `build.ps1` 的 `$extraPages`，建议代码维护） |
 
 ### 2.3 内容来源分类与去留
@@ -300,16 +309,16 @@ next.config.ts
 | 图片、alt、caption、图片说明 | `website/assets/*` + HTML | 进 CMS（Sanity image） | 六类应用图、产品图、OG 图需客户替换 |
 | 导航/页脚/结尾 CTA/工具条文案 | `site.config.json` | 进 CMS（字段级） | 三语种同时维护，且与布局绑定 |
 | SEO title/description、文章日期、ogType | `pages.json` | 进 CMS | 每页独立 metadata |
-| 联系信息、电话、地址、社交 URL | `site.config.json`、`social-config.js` | 进 CMS | 客户会改；当前存在邮箱冲突，需单一来源 |
+| 联系信息、电话、地址、社交 URL | `site.config.json`、`social-config.js` | 进 CMS | Phase 0 已统一为 `sales@flaiafood.com`；`bucent@toabes.com` 不公开；单一来源 |
 | 产品事实（code、E 号、形态、应用标签、排序、图片） | 产品页、产品列表 `data-*`、应用页产品卡 | 进 CMS（语言中立的 `productFamily`） | 避免 33 份产品页各写一遍 E 号 |
-| 表单字段名、类型、必填、校验、mailto 逻辑 | `contact.html` + `site.js` | **代码** | 与可访问性和行为绑定，改文案不应改结构 |
+| 表单字段名、类型、必填、服务端校验、提交 API | `contact.html` + `site.js` | **代码** | 与可访问性和行为绑定；新站改用 Serverless API |
 | 产品搜索/应用筛选、博客分类筛选、轮播、移动菜单、回顶 | `site.js`、`banner-carousel.js` 等 | **代码** | 交互逻辑；数据来自 CMS 属性 |
 | UI 微文案（“3 articles”、表单状态、aria、复数） | `site.js` 的 `COPY`、HTML 内联 | **代码**（`messages/*.json`） | 与复数规则、表单行为绑定，放 CMS 容易与逻辑脱节 |
 | JSON-LD、BreadcrumbList、sitemap、robots | `build.ps1` 模板 | **代码** | 结构化数据模板不应由客户编辑 |
-| 合规/免责声明（“目录参考”“以报价为准”“不构成批准”） | 产品页 `scope-note`、质量页等 | **代码常量**，CMS 只读展示 | 属于法务表述，客户误改风险高；如需 CMS，加只读 + 审核角色 |
+| 合规/免责声明（“目录参考”“以报价为准”“不构成批准”） | 产品页 `scope-note`、质量页等 | 进 CMS（受控字段） | Phase 0 已定保留现有声明、法务审阅在上线后；放 CMS 便于修订，但字段必填并加说明，避免客户误删 |
 | 404 文案 | `build.ps1` `$extraPages` | **代码** | 单页、低频、无 SEO 价值 |
-| `review/*.md`、`migration/*`、`客户审核清单.html`、`开始查看.html` | 仓库根/子目录 | **不部署** | 内部审核与迁移资料，不属于站点内容 |
-| `enquiry.html` | 独立孤儿页 | **不建模**，301 到 `/contact` | 内容仅 31 词，已被联系页覆盖 |
+| `review/*.md`、`客户审核清单.html`、`开始查看.html` | 仓库根/子目录 | **不部署** | 内部审核资料，不属于新站内容 |
+| `enquiry.html` | 参考站独立孤儿页 | **不建模、不建路由** | 内容仅 31 词，已被联系页覆盖；`/enquiry` 直接 404 |
 
 ### 2.4 重复与耦合点（为什么需要单一内容源）
 
@@ -324,7 +333,7 @@ next.config.ts
 
 ## 3. 三语种内容组织评估
 
-### 3.1 现有结构的证据
+### 3.1 参考站结构的证据
 
 | 证据 | 数值/事实 | 含义 |
 |---|---|---|
@@ -332,24 +341,24 @@ next.config.ts
 | 标题层级 | 每页三语种 `h1/h2/h3` 数量一致（产品页 20–22 个） | 三语种是同一模板的完整翻译，不是摘要 |
 | 表格 | 每语种 73 张，行结构一致 | 产品/应用/质量内容全量翻译 |
 | 词数 | EN 15,536 / RU 14,531 / AR 13,686 | 译文完整，RU/AR 不是占位 |
-| 路由 | 同文件名跨语言目录 | 现有实践接近“每语种独立文档” |
+| 路由 | 同文件名跨语言目录 | 参考站实践接近“每语种独立文档” |
 | 外壳 | `site.config.json` 一个文件内含 3 个 locale 对象 | 小规模、布局绑定的文案适合字段级 |
 | UI 微文案 | `site.js` 一个 `COPY` 对象按 `lang` 分支 | 与表单/计数/复数逻辑绑定，适合代码维护 |
 
-结论：**现有站点在正文层面事实上就是文档级 i18n，只是“文档”是 HTML 文件；外壳是字段级。**
+结论：**参考站在正文层面事实上就是文档级 i18n，只是“文档”是 HTML 文件；外壳是字段级。新站沿用这个划分。**
 
 ### 3.2 字段级 vs 文档级
 
 | 维度 | 字段级（一个文档含 `{en,ru,ar}`） | 文档级（每语种独立文档） |
 |---|---|---|
-| 编辑体验 | 一个表单很长；产品页约 80+ 字段 × 3，客户容易迷失 | 每语种一个干净表单，和现有 29 页/语种一一对应 |
+| 编辑体验 | 一个表单很长；产品页约 80+ 字段 × 3，客户容易迷失 | 每语种一个干净表单，和参考站 28 页/语种一一对应 |
 | 发布粒度 | 三种语言同时发布 | 可按语种独立发布/回滚 |
-| 翻译工作流 | 译者在同一文档上改，易冲突；无独立草稿 | 每个语种独立草稿，译者/审校互不干扰 |
+| 翻译工作流 | 译者在同一文档上改，易冲突；无独立草稿 | 每个语种独立编辑，后续修订互不干扰 |
 | 缺失翻译 | 字段可空，页面可能出现空块 | 缺文档就不发布该语种；可显式隐藏语言入口 |
 | 引用 | 产品/应用引用简单，直接指向一个文档 | 引用必须区分语种；需用语言中立 key 解析 |
-| 迁移成本 | 需要把 3 份 HTML 合并成 1 份，逐字段对齐 | 3 份 HTML → 3 份文档，接近 1:1 |
+| 导入成本 | 需要把 3 份 HTML 合并成 1 份，逐字段对齐 | 3 份 HTML → 3 份文档，接近 1:1 |
 | 校验 | 每个语言字段分别校验，规则重复 | 文档级必填/长度校验更自然 |
-| 文档数量 | 约 30 个页面文档 + 11 产品 | 87 个页面文档 + 11 产品家族 |
+| 文档数量 | 约 28 个页面文档 + 11 产品 | 84 个页面文档 + 11 产品家族 |
 | 未来扩展 | 新语种要改所有文档结构 | 新语种只需新增一套文档 |
 | 主要风险 | 表单过长、发布耦合、翻译冲突 | 文档多、引用易错、共享事实重复 |
 
@@ -357,19 +366,19 @@ next.config.ts
 
 **推荐组合**：
 
-1. **可路由内容全部文档级**：`homePage`、`aboutPage`、`productsPage`、`productPage`、`applicationsPage`、`applicationPage`、`qualityPage`、`blogIndexPage`、`blogPost`、`contactPage`、`privacyPage`、`enquiryPage`。每语种一份，带 `language` 字段，用 `@sanity/document-internationalization` 的 `translation.metadata` 关联。
-2. **站点设置字段级**：`siteSettings` 单例，`localeCopy` 内按 `en/ru/ar` 存导航、页脚、结尾 CTA、工具条、语言标签等。它对应现有 `site.config.json` 的形态，字段少、总是三语一起改。
+1. **可路由内容全部文档级**：`homePage`、`aboutPage`、`productsPage`、`productPage`、`applicationsPage`、`applicationPage`、`qualityPage`、`blogIndexPage`、`blogPost`、`contactPage`、`privacyPage`。每语种一份，带 `language` 字段，用 `@sanity/document-internationalization` 的 `translation.metadata` 关联。**不建 `enquiryPage`**。
+2. **站点设置字段级**：`siteSettings` 单例，`localeCopy` 内按 `en/ru/ar` 存导航、页脚、结尾 CTA、工具条、语言标签等。它对应参考站 `site.config.json` 的形态，字段少、总是三语一起改。
 3. **产品共享事实语言中立**：`productFamily` 11 个文档保存 `code`、`eNumber`、`group`、`order`、`image`、`applicationKeys`、`relatedCodes`；三语种 `productPage` 通过 `family` 引用它。这样 E 号、应用标签、排序、图片只存一份。
 4. **博客分类字段级**：`blogCategory` 4 个文档（Product Knowledge、Application Guides、Buying Guides、Company News），`title` 用 `{en,ru,ar}`；“All Articles”是筛选按钮，不建模。
 5. **引用规则**：页面里的产品关联只引用 `productFamily`；应用关联用 `applicationKey` 字符串（`bakery`、`dairy`…），渲染时按当前 locale 查询对应 `applicationPage`。**不要**在英文首页里直接引用俄文/阿文文档，也不要让编辑器手动选“对应语种文档”。
 
-**理由（针对本仓库）**：
+**理由（针对本项目）**：
 
-- 现有 87 个页面记录正好是 29 × 3，文档级可以 **1:1 迁移**，不需要先把三份 HTML 合并；这是保证零视觉变化的最低风险路径。
-- 现有 RU/AR 是完整译稿且客户还要审校；文档级允许“英文先发布、俄文/阿文审校后再发布”，不会出现英文改动被迫带着未审校译文一起上线。
+- 去掉 `enquiry` 后，新站 84 个页面文档正好是 28 × 3，文档级可以 **1:1 对齐**参考站内容，不需要先把三份 HTML 合并；这是保证视觉一致的最低风险路径。
+- Phase 0 已定现有 RU/AR 译稿直接发布、上线后再改；文档级仍然更适合后续按语种修订和回滚，不会因为改俄文而牵动英文。
 - 博客目前只有 3 篇，但 `blog.html` 已预留 “Company News 0”；未来很可能英文先发、译文后补。文档级可以自然表达“某语种暂无此文”，字段级则要处理大量空字段。
 - 产品页字段多、表格多（每页 6 张表），字段级会形成超长表单；客户没有技术背景，文档级更接近“一页一表单”的直觉。
-- 与现有 `site.config.json` 的字段级外壳保持一致，避免为了“统一”而把导航/页脚也拆成 3 份文档。
+- 与 `siteSettings` 的字段级外壳保持一致，避免为了“统一”而把导航/页脚也拆成 3 份文档。
 
 ### 3.4 文档 ID、翻译关联与 slug 规范
 
@@ -387,14 +396,14 @@ next.config.ts
 - `language` 字段：`en` / `ru` / `ar`，由国际化插件写入；业务表单中隐藏/只读。
 - `translation.metadata`：由 `@sanity/document-internationalization` 自动创建，把同一内容的 3 个文档关联起来；不要在业务文档里手写翻译引用数组。
 - `slug`：三语共用，例如 `gms`、`bakery`、`choosing-food-emulsifiers`；产品页 slug 从 `family.code` 派生，应用页从 `key` 派生。
-- 页面 key：`home`、`about`、`products`、`applications`、`quality`、`blog`、`contact`、`privacy`、`enquiry`，用于代码中的固定路由与查询。
+- 页面 key：`home`、`about`、`products`、`applications`、`quality`、`blog`、`contact`、`privacy`，用于代码中的固定路由与查询；不设 `enquiry`。
 
 ### 3.5 缺失翻译、回退与 RTL 规则
 
-- **不做自动正文回退**：如果 `ru` 文档不存在，`/ru/...` 返回 404 或该语言入口隐藏；不要用英文正文填充俄文页面（会破坏 lang 语义和客户审校流程）。
+- **不做自动正文回退**：如果 `ru` 文档不存在，`/ru/...` 返回 404 或该语言入口隐藏；不要用英文正文填充俄文页面（会破坏 lang 语义）。
 - **语言切换**：目标语种没有文档时隐藏该语言链接；当前三语种完整，因此初期不会触发。
 - **RTL**：只设置 `dir="rtl"`；不引入 `margin-inline` 等会自动翻转的布局改动；保留 `locale-rtl.css` 的现有覆盖。`review/语言审阅说明.md` 明确阿文不整页镜像。
-- **审校状态**：建议在页面文档加 `reviewStatus`（`draft` / `reviewed` / `published`）或至少用 Sanity 草稿状态控制；客户审校通过的 RU/AR 才发布。
+- **发布策略**：Phase 0 已定 RU/AR 现有译稿直接发布、上线后再改；不设发布前审校卡点。可保留 `lastReviewedAt`/`reviewNote` 等辅助字段，但不阻断发布。
 - **翻译元数据**：Studio 中按语言筛选文档；`translation.metadata` 隐藏，不暴露给客户，避免误删关联。
 
 ---
@@ -405,22 +414,22 @@ next.config.ts
 
 | 项 | 建议 |
 |---|---|
-| Sanity 项目 | 客户或团队拥有 Organization；项目名 `falaiya`；生产 dataset `production` |
-| API 版本 | 固定 `2026-12-15`（写死在 `client` 与 `webhook` 配置中） |
+| Sanity 项目 | **客户 Organization 持有**，项目名 `flaia`，生产 dataset `production`；团队作为 Administrator，客户作为 Editor/Translator |
+| API 版本 | 固定 `2026-12-16`（写死在 `client` 与 `webhook` 配置中） |
 | CDN | 服务端发布态读取用 `useCdn: false`（由 Next 缓存兜底），避免 Sanity CDN 与 Next 双层缓存导致发布后短暂旧内容；预览态同样直连 |
-| 环境变量 | `NEXT_PUBLIC_SANITY_PROJECT_ID`、`NEXT_PUBLIC_SANITY_DATASET`、`SANITY_API_READ_TOKEN`（仅服务端）、`SANITY_REVALIDATE_SECRET`、`SANITY_PREVIEW_SECRET` |
-| CORS | 只允许 `https://www.falaiya.com`、Vercel 预览域名、`http://localhost:3000` |
+| 环境变量 | `NEXT_PUBLIC_SITE_URL`、`NEXT_PUBLIC_SANITY_PROJECT_ID`、`NEXT_PUBLIC_SANITY_DATASET`、`SANITY_API_READ_TOKEN`、`SANITY_REVALIDATE_SECRET`、`SANITY_PREVIEW_SECRET`、`RESEND_API_KEY`、`ENQUIRY_TO_EMAIL`、`ENQUIRY_FROM_EMAIL` |
+| CORS | 只允许 `https://www.flaiafood.com`、Vercel 预览域名、`http://localhost:3000` |
 | Studio | 嵌入 `/studio`，中文界面（`@sanity/locale-zh-hans`）；客户用 Sanity 账号登录；不额外做公开写接口 |
-| 角色 | Administrator（开发）、Editor（客户）、Translator（如套餐支持自定义角色）、Viewer（审阅） |
+| 角色 | 客户 Organization Owner；团队 Administrator；客户日常维护用 Editor；Translator 视套餐；Viewer 供审阅 |
 | 备份 | 定期 `sanity dataset export production`；上线前导出一次基线 |
 
-客户端代码中只能出现 `NEXT_PUBLIC_*`；读 token、webhook secret、preview secret 全部只放服务端环境变量。
+客户端代码中只能出现 `NEXT_PUBLIC_*`；读 token、webhook secret、preview secret、Resend key 全部只放服务端环境变量。
 
 ### 4.2 Schema 清单
 
-| Schema | 文档数 | 类型 | 关键字段 | 对应现有内容 |
+| Schema | 文档数 | 类型 | 关键字段 | 对应参考站内容 |
 |---|---:|---|---|---|
-| `siteSettings` | 1 | 单例，字段级 | `siteName`、`siteUrl`、`indexable`、`email`、`phones`、`address`、`copyright`、`localeCopy[]`、`languageLabels[]`、`socialLinks[]` | `site.config.json`、`social-config.js` |
+| `siteSettings` | 1 | 单例，字段级 | `siteName`、`siteUrl`、`indexable`、`email`、`phones`、`address`、`copyright`、`localeCopy[]`、`languageLabels[]`、`socialLinks[]` | `site.config.json`、`social-config.js`；品牌/邮箱按 Phase 0 决策替换 |
 | `homePage` | 3 | 文档级 | `seo`、`banner`、`buyerStrip`、`company`、`productsSection`、`technical`、`applicationsSection`、`documents`、`faq`、`blogBand` | `index.html` |
 | `aboutPage` | 3 | 文档级 | `seo`、`intro`、`main`、`gallery`、`rnd`、`steps` | `about.html` |
 | `productsPage` | 3 | 文档级 | `seo`、`intro`、`sidebarTitle`、`enquiryCard`、`gridTitle` | `products.html` |
@@ -432,12 +441,11 @@ next.config.ts
 | `blogIndexPage` | 3 | 文档级 | `seo`、`intro`、`sidebarTitle`、`enquiryCard`、`emptyState`、`note` | `blog.html` |
 | `blogCategory` | 4 | 字段级 | `key`、`title{en,ru,ar}`、`order` | 博客分类按钮（不含 All） |
 | `blogPost` | 9 | 文档级 | `slug`、`category`、`publishedAt`、`seo`、`title`、`lead`、`sections[]`、`closingNote`、`relatedProductCodes`、`relatedApplicationKey` | 3 篇文章 × 3 语种 |
-| `contactPage` | 3 | 文档级 | `seo`、`intro`、`aside`、`formCopy`、`success`、`noscript` | `contact.html` |
-| `privacyPage` | 3 | 文档级 | `seo`、`intro`、`sections[]` | `privacy.html` |
-| `enquiryPage` | 3 | 文档级（可选） | `seo`、`intro`、`actions` | `enquiry.html`；建议 301 后删除 |
+| `contactPage` | 3 | 文档级 | `seo`、`intro`、`aside`、`formCopy`、`success`、`error`、`noscript` | `contact.html`；新表单为 Serverless |
+| `privacyPage` | 3 | 文档级 | `seo`、`intro`、`sections[]` | `privacy.html`；需按 Serverless 表单改写 |
 | `notFoundPage` | 0–1 | 可选 | `title`、`lead`、`actions` | `404.html` / `build.ps1` `$extraPages` |
 
-**总数核对**：可路由页面文档 87 个（29 × 3），与 `pages.json` 完全对齐；另有 11 个产品家族、4 个分类、1 个设置。若 `enquiry` 改为 301，则降为 84 个页面文档。
+**总数核对**：可路由页面文档 84 个（28 × 3）；另有 11 个产品家族、4 个分类、1 个设置。`enquiry` 不建模、不建路由。
 
 **对象类型**：
 
@@ -452,7 +460,7 @@ next.config.ts
 
 #### 4.3.1 `siteSettings`
 
-| 字段 | 类型 | 映射现有来源 |
+| 字段 | 类型 | 映射参考站来源 |
 |---|---|---|
 | `siteName` / `siteUrl` / `indexable` | string / url / boolean | `site.config.json` 第 2–4 行 |
 | `email` / `phones[]` | string / array | 第 8–12 行 |
@@ -460,13 +468,15 @@ next.config.ts
 | `copyright` / `brandAlt` / `menuIcon` / `topIcon` | string | 第 13–16 行 |
 | `localeCopy[]` | array（3 项） | 第 20–143 行：`lang`、`dir`、`ogLocale`、`summary`、`summaryAria`、`skip`、`utility`、`emailLabel`、`brandAria`、`navAria`、`menu`、`quote`、`quoteHref`、`nav{}`、`closing{}`、`footer{}` |
 | `languageLabels[]` | array | 第 144–148 行 |
-| `socialLinks[]` | array | `social-config.js` 的 5 个平台 |
+| `socialLinks[]` | array | `social-config.js` 的 5 个平台；Phase 0 已定先保留空 URL 占位 |
 
+> **Phase 0 品牌替换**：`siteName` 用 `Flaia`；`siteUrl` 用 `https://www.flaiafood.com`（以最终主域为准）；`email` 用 `sales@flaiafood.com`；`copyright` 用 `Hainan Flaia Industry Co., Ltd.`；`localeCopy` 中所有 `FALAIYA`/旧品牌字符串替换为 `Flaia`；电话、地址沿用参考站。`bucent@toabes.com` 不进入任何公开字段。
+>
 > 注意：`addressHtml` 目前带 `<br>`；CMS 改为 `address` 多行文本，渲染组件按行输出 `<br>`，避免客户输入 HTML。
 
 #### 4.3.2 `homePage`
 
-| 区块 | 字段 | 现有位置（`index.html`） |
+| 区块 | 字段 | 参考站位置（`index.html`） |
 |---|---|---|
 | 轮播 | `banner.slides[5]{image,alt,label}`、`kicker`、`titleLines[]`、`leadLines[]`、`actions[2]{label,href,variant}` | 第 57–90 行 |
 | 买家条 | `buyerStrip[4]` | 第 91–94 行 |
@@ -496,7 +506,7 @@ next.config.ts
 
 #### 4.3.4 `productPage`（33 个）
 
-| 区块 | 字段 | 现有位置（以 `product-gms.html` 为例） |
+| 区块 | 字段 | 参考站位置（以 `product-gms.html` 为例） |
 |---|---|---|
 | 摘要 | `family`、`slug`、`seo`、`hero{image（引用 family 资产）,alt,caption,brandLabel,code,fullName,identityTag,focus,facts[3],gradeNote}` | 第 55–153 行 |
 | 概览 | `overview{title,lead,tableRows[2],characteristicsTitle,characteristics[3],useTitle,useBody[2],note}` | 第 154–195 行 |
@@ -509,7 +519,7 @@ next.config.ts
 
 `hero.facts` 的第三项是应用链接，存 `applicationKeys`，渲染为当前语种的链接文本；`identityTag` 是本地化字符串（如 `E471 · Identity reference` / `E471 · Идентификация` / `E471 · مرجع الهوية`）。
 
-`scopeNote` 是产品合规说明（如 `data-review="P-gms"`），建议做成 CMS 中的“只读/受控”字段或代码常量；不要把整段免责声明交给客户自由编辑。
+`scopeNote` 是产品合规说明（如 `data-review="P-gms"`），Phase 0 已定保留现有免责声明、法务审阅在上线后，因此做成 CMS 的**受控字段**：必填、字段说明写清用途、预置现有文案；客户可修订，但 Studio 预览会提示不得删除。
 
 ```ts
 // sanity/schemaTypes/documents/productPage.ts（节选）
@@ -566,7 +576,7 @@ export const productPage = defineType({
 
 #### 4.3.5 `applicationPage`（18 个）
 
-| 区块 | 字段 | 现有位置 |
+| 区块 | 字段 | 参考站位置 |
 |---|---|---|
 | 头部 | `key`、`slug`、`seo`、`title`、`lead`、`cardSummary`（总览卡短句）、`homeSummary`（首页应用卡文案）、`image{image,alt}`、`placeholder{title,description,note}` | `application-bakery.html` 第 55–80 行；`applications.html` 卡片短句；`index.html` 应用列表 |
 | 选型要点 | `points[3]{title,body}` | 第 81–105 行 |
@@ -583,7 +593,7 @@ export const productPage = defineType({
 |---|---|---|
 | `slug` / `language` | slug / string | 三语共用 slug |
 | `category` | reference `blogCategory` | 分类 key |
-| `publishedAt` | date | 现有 `2026-12-13` 等；`<time datetime>` 用 ISO |
+| `publishedAt` | date | 参考站 `2026-12-13` 等；`<time datetime>` 用 ISO |
 | `seo` | object | title/description/ogType=`article` |
 | `title` / `lead` | string / text | 文章标题与导语 |
 | `sections[]` | array `{heading, body}` | body 为受限 Portable Text（`normal`、`h2`、`ul`）；文章目录由 `sections[].heading` 自动生成 |
@@ -602,9 +612,10 @@ export const productPage = defineType({
 | `productsPage` | `seo`、`intro{title,lead}`、`sidebarTitle`、`enquiryCard{title,body,buttonLabel,email}`、`gridTitle`；产品卡自动生成 |
 | `applicationsPage` | `seo`、`intro{title,lead}`；6 张卡片从 `applicationPage` 的标题/简述/图片自动生成 |
 | `blogIndexPage` | `seo`、`intro`、`sidebarTitle`、`enquiryCard`、`emptyState{title,body,buttonLabel}`、`note`；分类与文章自动生成 |
-| `contactPage` | `seo`、`intro`、`aside{title,note}`、`formCopy{requestOptions[4],consentLabel,note}`、`success{title,note,openLabel,downloadLabel}`、`noscript`；联系信息来自 `siteSettings` |
-| `privacyPage` | `seo`、`intro`、`sections[4]{heading,body}`（Portable Text） |
-| `enquiryPage` | `seo`、`intro`、`actions`；建议不建模，301 到 `/contact` |
+| `contactPage` | `seo`、`intro`、`aside{title,note}`、`formCopy{requestOptions[4],consentLabel,note,submitLabel}`、`success{title,note}`、`error{network,validation,server}`、`noscript`；联系信息来自 `siteSettings`；提交到 `/api/enquiry`，不再 mailto |
+| `privacyPage` | `seo`、`intro`、`sections[4]{heading,body}`（Portable Text）；必须按 Serverless 表单与邮件服务改写 |
+
+> `enquiry` 不建模、不建路由；`/enquiry` 由 `not-found.tsx` 返回 404。
 
 #### 4.3.8 校验与布局约束
 
@@ -616,7 +627,8 @@ Sanity `validation` 必须承担“防止客户把布局改塌”的职责：
 - 应用页 `points`/`steps`：各 3 条；`selection.rows` 3–5 条；产品卡数量由产品家族自动决定，不由编辑手填。
 - 产品页 `facts`：3 条；FAQ 2 条；相关产品 2–4 个；规格/包装/清单/评估表行数分别保持 5/3/4/4，允许增行但需预览确认。
 - 图片 `alt` 必填；链接 `href` 只允许站内相对路径或 `https:`；社交 URL 允许空（渲染为占位）。
-- SEO title/description 必填；超长只给 warning，不阻断（现有标题有超过 60 字符的）。
+- 免责声明、`scopeNote`、隐私政策 `sections`、表单同意文案为必填；法务审阅在上线后，但不得留空或删除。
+- SEO title/description 必填；超长只给 warning，不阻断（参考站标题有超过 60 字符的）。
 - 产品/应用/博客文档的 `language` 由插件注入；业务表单中隐藏/只读（按插件配置），避免客户误改。
 
 ### 4.4 Studio 嵌入方式
@@ -649,8 +661,8 @@ import {structure} from './sanity/structure';
 import {locations} from './sanity/presentation';
 
 export default defineConfig({
-  name: 'falaiya',
-  title: 'FALAIYA 内容管理',
+  name: 'flaia',
+  title: 'Flaia 内容管理',
   basePath: '/studio',
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID!,
   dataset: process.env.NEXT_PUBLIC_SANITY_DATASET!,
@@ -669,7 +681,7 @@ export default defineConfig({
       schemaTypes: [
         'homePage', 'aboutPage', 'productsPage', 'productPage',
         'applicationsPage', 'applicationPage', 'qualityPage',
-        'blogIndexPage', 'blogPost', 'contactPage', 'privacyPage', 'enquiryPage',
+        'blogIndexPage', 'blogPost', 'contactPage', 'privacyPage',
       ],
     }),
     ...(process.env.NODE_ENV === 'development' ? [visionTool()] : []),
@@ -708,7 +720,7 @@ export default defineConfig({
 - `siteSettings` 用固定 `documentId` 做单例，`document.actions` 隐藏删除/复制。
 - 隐藏 `translation.metadata` 和系统类型；产品家族列表显示 `code + eNumber`。
 - 中文 UI + 字段 `description` 用中文写“这段对应网站哪个位置”；英文/俄文/阿文内容本身仍用各自语言。
-- 客户角色只给 Editor；不暴露 dataset 设置、token、webhook。
+- 客户日常维护角色用 Editor；Organization Owner 由客户指定；不暴露 dataset 设置、token、webhook。
 
 **安全**：
 - `/studio` 只允许 Sanity 登录用户；`robots.txt` 与页面 metadata 都 `noindex`。
@@ -718,7 +730,7 @@ export default defineConfig({
 
 ### 4.5 数据查询与替换点
 
-| 替换点 | 当前来源 | 目标组件/文件 | 查询与 tag |
+| 替换点 | 参考站来源 | 目标组件/文件 | 查询与 tag |
 |---|---|---|---|
 | Utility/Header/Nav/Footer/Closing/LanguageSwitch | `site.config.json`、`build.ps1` | `components/layout/*` | `siteSettings`；tag `settings` |
 | 首页全部区块 | `index.html` | `app/(site)/[locale]/page.tsx` | `homePage` + `productFamily` + `applicationPage` + 最新 `blogPost`；tag `page:home:<locale>`、`settings`、`product-list:<locale>`、`application-list:<locale>`、`blog-list:<locale>` |
@@ -730,6 +742,7 @@ export default defineConfig({
 | 博客列表/分类/空状态 | `blog.html` | `BlogPage` + `BlogFilter`（client） | `blogPost[]` + `blogCategory[]`；tag `blog-list:<locale>` |
 | 博客文章/相关/更多 | `blog-*.html` | `BlogPostPage` | `blogPost` by `slug + language` + 最新文章；tag `blog:<slug>:<locale>`、`blog-list:<locale>` |
 | 联系信息/表单选项 | `contact.html`、`site.js` | `ContactPage` + `EnquiryForm`（client） | `siteSettings` + `productFamily[]` + `applicationPage[]`；tag `settings`、`product-list:<locale>`、`application-list:<locale>` |
+| 询盘提交 | `site.js` 的 mailto 草稿 | `app/api/enquiry/route.ts` | 不经过 Sanity；`zod` 校验 → Resend/SMTP → JSON 响应 |
 | SEO `<head>` | `pages.json` + `build.ps1` | `generateMetadata` | 文档 `seo` 字段；tag 同页面 |
 | JSON-LD/Breadcrumb | `build.ps1` | `JsonLd` / `Breadcrumbs` | `siteSettings` + 页面标题/日期；tag 同页面 |
 | sitemap.xml | `build.ps1` | `app/sitemap.ts` | 全部可索引 slug；tag `sitemap` |
@@ -746,7 +759,7 @@ export default defineConfig({
 
 ### 4.6 草稿预览方式
 
-**方案：Sanity Presentation Tool + Next.js Draft Mode + Stega/Visual Editing。**
+**方案：Sanity Presentation Tool + Next.js Draft Mode，不做 Visual Editing 覆盖层（Phase 0 P0-12 A）。**
 
 流程：
 
@@ -756,9 +769,8 @@ export default defineConfig({
 4. 页面 `sanityFetch` 检测 `draftMode().isEnabled`：
    - `perspective: 'drafts'`，读到未发布草稿；
    - `cache: 'no-store'`，不写 Next 缓存；
-   - `stega: true`，输出可点击编辑的编码；
    - 页面 metadata 加 `robots: noindex`。
-5. 根布局在草稿态渲染 `<VisualEditing />`；正式态不渲染。
+5. 不做 `<VisualEditing />`、不注入 Stega 编辑覆盖层；客户在 Studio 表单里编辑，在 Presentation iframe 中看结果。
 
 ```ts
 // app/api/draft-mode/enable/route.ts
@@ -787,7 +799,7 @@ export async function sanityFetch<T>({query, params = {}, tags}: {
 }): Promise<T> {
   const {isEnabled} = await draftMode();
   return client.fetch<T>(query, params, isEnabled
-    ? {cache: 'no-store', perspective: 'drafts', stega: true}
+    ? {cache: 'no-store', perspective: 'drafts'}
     : {next: {revalidate: 3600, tags}});
 }
 ```
@@ -821,13 +833,13 @@ export const locations = {
 
 | 项 | 值 |
 |---|---|
-| URL | `https://www.falaiya.com/api/revalidate` |
+| URL | `https://www.flaiafood.com/api/revalidate` |
 | Dataset | `production` |
 | Trigger | Create / Update / Delete |
 | Filter | `_type in ["siteSettings","homePage","aboutPage","productsPage","productFamily","productPage","applicationsPage","applicationPage","qualityPage","blogIndexPage","blogCategory","blogPost","contactPage","privacyPage"] && !(_id in path("drafts.**"))` |
 | Projection | `{_type, _id, language, "slug": slug.current, "code": family->code, "key": key, operation}` |
 | Secret | `SANITY_REVALIDATE_SECRET`（与 `parseBody` 一致） |
-| API version | `2026-12-15` |
+| API version | `2026-12-16` |
 
 > 过滤草稿很重要：Sanity 的草稿也会触发 webhook，若不过滤，编辑每次保存都会刷新生产缓存。
 
@@ -918,42 +930,55 @@ export async function POST(req: NextRequest) {
 
 **图片**：
 
-- 现有 43 个资源：34 个 `.webp`、1 个 `.jpg`（`og-banner.jpg`，1200×406）、1 个 `.png`（favicon）、5 个 JS、2 个 CSS。
-- 全部上传 Sanity assets，保留原文件名作为 `_id`/`originalFilename`，导入脚本记录映射；迁移期 `public/assets` 保留同一份，便于像素对比。
+- 参考站 43 个资源：34 个 `.webp`、1 个 `.jpg`（`og-banner.jpg`，1200×406）、1 个 `.png`（favicon）、5 个 JS、2 个 CSS。
+- 全部上传 Sanity assets，保留原文件名作为 `_id`/`originalFilename`，导入脚本记录映射；构建期 `public/assets` 保留同一份，便于像素对比。
 - 字段用 `image` + `hotspot` + `alt` + `caption`；`alt` 必填。渲染用 `next/image` + Sanity loader，宽度/高度取自 `asset.metadata.dimensions`，保留现有 CSS 的 `object-fit` 与容器比例。
 - 首屏第一张轮播图 `priority`；其余 `loading="lazy"`；保留现有 `fetchpriority` 语义。
-- 六类应用图当前用 `data-image-slot` 指向已有通用图（`bakery-evaluation.webp`、`production.webp` 等），并非空占位。CMS 初始值应填这些现有图，客户拿到真实图片后直接替换；只有字段为空时才显示现有 SVG 占位。
-- 产品图存在重复/归属待确认（`客户审核清单` P03/P04：PGMS/DATEM、SSL/CSL、CITREM/GMS 源图重复，GML 文件名冲突，蔗糖酯为 AI 示意图）。CMS 必须保留图片说明字段（如 “Catalogue reference · Grade appearance varies”），不能把说明写死在组件里。
+- 六类应用图当前用 `data-image-slot` 指向已有通用图（`bakery-evaluation.webp`、`production.webp` 等），并非空占位。CMS 初始值填这些现有图，客户拿到真实图片后直接替换；只有字段为空时才显示现有 SVG 占位。
+- 产品图存在重复/归属待确认（`客户审核清单` P03/P04：PGMS/DATEM、SSL/CSL、CITREM/GMS 源图重复，GML 文件名冲突，蔗糖酯为 AI 示意图）。CMS 保留图片说明字段（如 “Catalogue reference · Grade appearance varies”），不把说明写死在组件里。
 
 **SEO**：
 
-- `generateMetadata` 输出现有完整 title（已含 `| FALAIYA Food Ingredients`），用 `title: {absolute: seo.title}`，避免 Next 的 `title.template` 二次拼接。
-- canonical：英文根路径不带 `/en`；`/ru`、`/ar` 带前缀。
-- `alternates.languages`：`en`、`ru`、`ar`、`x-default`（英文），与 `build.ps1` 的 `Get-SeoHead` 一致。
-- Open Graph：`og:type`（博客 `article`）、`og:site_name`、`og:locale`（`en_US`/`ru_RU`/`ar_AR`）、`og:image`（全局 1200×406）、`og:image:width/height`；Twitter `summary_large_image`。
+- `SITE_URL` 统一常量/环境变量，示例 `https://www.flaiafood.com`；品牌替换后 title 形如 `... | Flaia Food Ingredients`。
+- `generateMetadata` 输出 `seo.title` 的完整值，用 `title: {absolute: seo.title}`，避免 Next 的 `title.template` 二次拼接。
+- canonical：只使用新 URL；英文根路径不带 `/en`，`/ru`、`/ar` 带前缀；不做旧 URL canonical。
+- `alternates.languages`：`en`、`ru`、`ar`、`x-default`（英文），规则与参考站 `Get-SeoHead` 一致。
+- Open Graph：`og:type`（博客 `article`）、`og:site_name`（`Flaia`）、`og:locale`（`en_US`/`ru_RU`/`ar_AR`）、`og:image`（全局 1200×406）、`og:image:width/height`；Twitter `summary_large_image`。
 - 博客 `article:published_time` 用 ISO 日期。
-- JSON-LD：首页 `Organization` + `WebSite`；博客 `BlogPosting`；有面包屑的内容页 `BreadcrumbList`（`enquiry` 无面包屑）。字段值与现有 `Get-StructuredData` 保持一致（地址、电话、logo、inLanguage）。
-- `app/sitemap.ts`：输出 84 条（或 87 条若保留 enquiry），排除 `enquiry`；当前 sitemap 没有 `lastmod`，初期保持一致，后续可加。
+- JSON-LD：首页 `Organization` + `WebSite`；博客 `BlogPosting`；有面包屑的内容页 `BreadcrumbList`（`enquiry` 不存在）。Organization 使用 `Hainan Flaia Industry Co., Ltd.`、`sales@flaiafood.com`、参考站电话/地址、logo、inLanguage。
+- `app/sitemap.ts`：输出 84 条（28 × 3）；不包含 `enquiry`、不包含 404；初期不加 `lastmod`。
 - `app/robots.ts`：`indexable` 为 true 时 Allow + Sitemap；false 时 Disallow。额外 Disallow `/studio`、`/api`。
-- 301/308：所有旧 `.html` 与新路径映射；`permanent: true` 是 308，严格 301 用 `statusCode: 301`；避免重定向链（旧 `.html` → 新 `.html` → 干净路径）。
-- 发布前用 Screaming Frog/`curl` 全量检查 84 个 sitemap URL 的新目标、hreflang 互指、canonical 自指、sitemap 只含新 URL。
+- **不做 301/308、不写 redirects、不迁移 GSC 历史数据**。全新构建只有一套新 URL；上线前检查 sitemap 只含新 URL、hreflang 互指、canonical 自指。
+- 若最终主域不是 `flaiafood.com`，只改 `SITE_URL` 与 `ENQUIRY_FROM_EMAIL`，不要散落硬编码。
 
 ### 4.9 表单与前端交互
 
-- **本期保持现有行为**：`EnquiryForm` 仍是客户端组件，`preventDefault`、`reportValidity`、生成邮件正文、`mailto:`、下载 `.txt`、`role="status"` 提示。联系页隐私声明“不上传服务器”因此仍然成立。
+**表单改为 Serverless API + Resend/SMTP（Phase 0 P0-09 B）**：
+
+- 路由：`app/api/enquiry/route.ts`，`POST`，`runtime = 'nodejs'`。
+- 服务端校验：`zod` schema 覆盖 `name`、`email`、`company`、`country`、`product`、`request`、`application`、`quantity`、`message`、`consent`；`honeypot` 必须为空。
+- 发送：`resend.emails.send()` 或 SMTP transport；`to = ENQUIRY_TO_EMAIL`（默认 `sales@flaiafood.com`），`from = ENQUIRY_FROM_EMAIL`（需在 Resend 验证域名），`replyTo` 用访客邮箱。
+- 反垃圾：蜜罐字段 + 最短填写时间 + 简单 IP 限流（`@upstash/ratelimit` 可选）；本期不上验证码，若垃圾量上升再加 Cloudflare Turnstile。
+- 响应：`200 {ok:true}`；`400` 校验失败；`429` 限流；`502` 邮件服务失败。不要向前端泄露 Resend/SMTP 错误详情。
+- 客户端：`EnquiryForm` 用 `fetch('/api/enquiry')` 提交；提交中禁用按钮并显示 `aria-busy`；成功显示 success 面板；失败显示可访问的错误摘要（`role="alert"`），保留已填内容。
 - 产品选项从 `productFamily` 生成（11 项，带本地化全名），应用选项从 `applicationPage` 生成（6 项），Request 选项 4 项放 `messages`；URL 参数 `?product=`、`?request=`、`?application=` 的预填逻辑保留。
-- 表单字段名、必填、`maxlength`、`autocomplete` 全部不变；提交按钮初始 `disabled`，JS 就绪后启用，保持现有渐进增强。
-- 若后续确定改为 Serverless + Resend/SMTP，这是独立变更：需要新增 API、错误提示、反垃圾、隐私文案更新；不要与 Sanity 接入混在一个阶段。
-- 需要组件化的交互：
-  - `MobileMenu`（`aria-expanded`、Escape 关闭、断点 1001/1181）；
-  - `BannerCarousel`（5 张、7 秒、hover/focus 暂停、键盘左右、`prefers-reduced-motion`）；
-  - `ProductFilters`（搜索 + 应用筛选 + 重置 + 计数）；
-  - `BlogFilter`（分类 + 计数 + 空状态）；
-  - `ProductFamilyMenu`（一次只展开一个分组）；
-  - `TopButton`（滚动 500px 显示）；
-  - `ApplicationImage`（图片存在则替换占位，失败保留占位）；
-  - `SocialLinks`（空 URL 渲染为不可点击占位、外部链接 `rel="noopener noreferrer"`）。
-- App Router 下不能继续用全局 `site.js`：客户端导航不会重新执行脚本，必须改成 React 客户端组件；这是迁移阶段最容易漏的行为回归点。
+- 表单字段名、必填、`maxlength`、`autocomplete` 尽量与参考站一致；新增隐藏蜜罐字段，不影响视觉。提交按钮初始 `disabled`，JS 就绪后启用。
+- 隐私页必须改写为“表单提交到 Vercel Serverless API，并由 Resend/SMTP 发送邮件；不用于营销，不接第三方分析”；这是上线前必须完成的文案变更（法务复审可在上线后，但事实描述必须先准确）。
+- 测试：API 单测覆盖校验/限流/邮件失败；Playwright E2E 覆盖成功、校验失败、服务失败、移动端布局；Resend 测试模式或测试收件箱验证邮件。
+- 不再有 mailto 草稿、`.txt` 下载、`open in mail client` 按钮。
+
+需要组件化的交互（保持参考站行为与 ARIA）：
+
+- `MobileMenu`（`aria-expanded`、Escape 关闭、断点 1001/1181）；
+- `BannerCarousel`（5 张、7 秒、hover/focus 暂停、键盘左右、`prefers-reduced-motion`）；
+- `ProductFilters`（搜索 + 应用筛选 + 重置 + 计数）；
+- `BlogFilter`（分类 + 计数 + 空状态）；
+- `ProductFamilyMenu`（一次只展开一个分组）；
+- `TopButton`（滚动 500px 显示）；
+- `ApplicationImage`（图片存在则替换占位，失败保留占位）；
+- `SocialLinks`（空 URL 渲染为不可点击占位、外部链接 `rel="noopener noreferrer"`）。
+
+App Router 下不能继续用全局 `site.js`：客户端导航不会重新执行脚本，必须改成 React 客户端组件；这是全新构建最容易漏的行为回归点。
 
 ---
 
@@ -963,59 +988,60 @@ export async function POST(req: NextRequest) {
 
 | 阶段 | 改动范围 | 验收标准 | 视觉回归 | 主要风险 |
 |---|---|---|---|---|
-| P0 决策与基线 | 不改代码；冻结 URL/域名/联系方式/内容范围；建页面清单 | 88 页 URL 清单、301 规则、截图基线齐全；客户签字 | 旧站 88 页 × 视口截图 | 基线环境字体/轮播导致不可比 |
-| P1 Next.js 骨架 | 新 App Router 工程、布局、路由、404、sitemap/robots、301 | 88 页可访问；控制台无错误；交互全部可用 | 全量像素 + DOM 对比 | 迁移本身引入差异 |
-| P2 模板 1:1 移植 | 13 套模板（30 个英文页面）、现有 CSS、JS 组件化 | 全量视觉 0 意外差异；Lighthouse ≥90 | 全量 | Tailwind/preflight、JS 行为 |
+| P0 开工前提与基线 | 记录 Phase 0 决策；建页面清单；参考站截图 | 85 个新站路由清单、品牌替换清单、参考截图齐全 | 参考站 85 页 × 视口 | 基线环境字体/轮播导致不可比 |
+| P1 Next.js 骨架 | 新 App Router 工程、布局、路由、404、sitemap/robots；无 301 | 85 个路由可访问；控制台无错误；sitemap 84 条 | 全量像素 + DOM 对比 | CSS 顺序、路由/语言前缀 |
+| P2 模板 1:1 移植 | 12 套模板（28 个内容页 + 404）、参考站 CSS、JS 组件化 | 全量视觉 0 意外差异；Lighthouse ≥90 | 全量 | Tailwind/preflight、JS 行为 |
 | P3 Sanity 项目与 Studio | 项目、dataset、schema、Studio、角色 | `/studio` 可登录；三语种可建文档；类型生成通过 | 不影响前端 | schema 过于复杂 |
-| P4 内容抽取与导入 | HTML → JSON → Sanity；图片上传 | 87 页文档、11 家族、73 表/语种、图片/alt 完整 | 文本/结构 diff | 抽取选择器错、表格漏行 |
-| P5 全局 + 首页接入 | 设置、布局、首页 9 个区块 | 全站外壳/首页来自 CMS；改一条测试文案可刷新 | 外壳全页 + 首页 | 外壳影响所有页 |
+| P4 内容抽取与导入 | 参考 HTML → JSON → Sanity；图片上传 | 84 页文档、11 家族、73 表/语种、图片/alt 完整 | 文本/结构 diff | 抽取选择器错、表格漏行 |
+| P5 全局 + 首页接入 | 设置、布局、首页 9 个区块 | 全站外壳/首页来自 CMS；改测试文案可刷新 | 外壳全页 + 首页 | 外壳影响所有页 |
 | P6 产品域接入 | 产品列表、11 产品页、目录、筛选、相关、表单选项 | 33 页产品详情；6 表齐全；筛选计数一致 | 33 页 + 产品列表 + 首页产品区 | 表格/相关产品映射 |
 | P7 应用域接入 | 应用总览、6 应用页、图片占位、产品卡 | 18 页；卡片数量 5/4/3/4/4/5 一致 | 18 页 | 图片位/占位回退 |
-| P8 其余内容页 | 关于、质量、联系、隐私、询盘、404 | 全部页面来自 CMS 或按约定留代码 | 全量 | 联系信息冲突、法务文案 |
+| P8 其余内容页 + 询盘 | 关于、质量、联系、隐私、404；`/api/enquiry` + Resend；隐私改写 | 13 个路由；表单成功/失败/限流可用；邮件可达 | 13 页 | 邮件送达、垃圾提交、法务文案 |
 | P9 博客域接入 | 博客列表、3 文章、分类、日期、相关 | 分类计数 3/1/1/1/0；日期三语正确 | 9 页 | Portable Text 标记差异 |
-| P10 预览与发布 | Draft Mode、Presentation、webhook、tags、ISR | 草稿只在预览可见；发布 60 秒内生效；未发布不泄露 | 不改变视觉 | 缓存失效遗漏 |
-| P11 SEO/性能/上线 | 301、hreflang、sitemap、JSON-LD、Lighthouse、axe、DNS | 84 旧 URL 正确 301；无重定向链；指标达标 | 最终全量 | DNS/缓存/回滚 |
+| P10 预览与发布 | Draft Mode、Presentation、webhook、tags、ISR；无 Visual Editing | 草稿只在预览可见；发布 60 秒内生效；未发布不泄露 | 不改变视觉 | 缓存失效遗漏 |
+| P11 SEO/性能/上线 | hreflang、canonical、OG、JSON-LD、sitemap、robots、Lighthouse、axe、DNS、回滚 | 84 个 sitemap URL 200；指标达标；回滚演练通过 | 最终全量 | DNS/TLS、Resend 域名、回滚 |
 
 ### 5.2 各阶段详细说明
 
-#### P0 决策与基线（不改代码）
+#### P0 开工前提与基线（不改代码）
 
-- 产出 `pages.manifest.json`：`{key, locale, oldUrl, newUrl, template, viewports, masks}`，覆盖 88 页；这是截图、301、测试的共同索引。
-- 冻结：URL/域名方案、联系邮箱/电话/地址、公司英文名、产品牌号/规格、MOQ/样品/交期/包装/证书、六类应用图、RU/AR 审校人。
-- 用旧站启动静态服务器（`python3 -m http.server 4173 -d website`）抓基线；同时保存 DOM 快照和 `pages.json` 副本。
-- **验收**：清单 100% 覆盖；客户对内容冻结签字；基线可在 CI 复现（固定 Playwright Docker 镜像）。
+- Phase 0 已确认的决策直接作为输入：单域 + `/ru`、`/ar`；无历史 URL/301/GSC；品牌 `Flaia`；内容底稿；Serverless 表单；文档级 i18n；Presentation 预览。
+- 产出 `pages.manifest.json`：`{key, locale, referenceUrl, newUrl, template, viewports, masks}`，覆盖 85 个新站路由（84 个内容页 + 404）；参考站的 3 个 `enquiry` 页面不进入清单。
+- 产出品牌替换清单：`FALAIYA`→`Flaia`、`Hainan Falaiya Trading Co., Ltd.`→`Hainan Flaia Industry Co., Ltd.`、`sales@falaiya.com`→`sales@flaiafood.com`、`www.falaiya.com`→`www.flaiafood.com`；电话/地址不改；`bucent@toabes.com` 不进入页面。
+- 用参考站启动静态服务器（`python3 -m http.server 4173 -d website`）抓基线；保存 DOM 快照和 `pages.json` 副本。
+- **验收**：清单 100% 覆盖 85 个路由；品牌替换清单评审通过；基线可在 CI 复现（固定 Playwright Docker 镜像）。
 
 #### P1 Next.js 骨架
 
-- 新建工程，锁定版本；配置 `next-intl`、`[locale]` 路由、根布局、`html lang/dir`、Header/Footer/Closing、404、sitemap/robots、`next.config.ts` 的 301。
-- 把 `site.css`/`site-applications.css` 原样复制到 `styles/legacy/`，按现有顺序引入；Tailwind 暂不进入旧页面。
-- 实现 `localePath()` 与旧 `.html` → 新路径映射；所有内部链接先走 helper。
-- **验收**：88 页可访问；无 hydration/console 错误；旧 URL 301 到新 URL；sitemap 84 条；视觉全量对比 0 意外差异。
+- 新建工程，锁定版本；配置 `next-intl`、`[locale]` 路由、根布局、`html lang/dir`、Header/Footer/Closing、404、sitemap/robots；**不配置任何 redirects**。
+- 把 `site.css`/`site-applications.css` 原样复制到 `styles/`，按现有顺序引入；Tailwind 暂不进入页面。
+- 实现 `localePath()` 只处理 `/`、`/ru`、`/ar` 前缀；所有内部链接走 helper，不使用 `.html`。
+- **验收**：85 个路由可访问；无 hydration/console 错误；sitemap 84 条且只含新 URL；视觉全量对比 0 意外差异。
 - **风险**：Next 的 CSS 注入顺序、`<Script>` 执行时机、相对路径。
 
 #### P2 模板 1:1 移植
 
-- 按 13 套模板移植 `<main>`（覆盖 30 个英文页面）：首页、关于、产品列表、产品详情、应用总览、应用详情、质量、博客列表、博客文章、联系、隐私、询盘、404。
+- 按 12 套模板移植 `<main>`（覆盖 28 个英文内容页 + 404）：首页、关于、产品列表、产品详情、应用总览、应用详情、质量、博客列表、博客文章、联系、隐私、404。
 - HTML → JSX 映射：`class`→`className`、`for`→`htmlFor`、`stroke-width`→`strokeWidth`、`fetchpriority`→`fetchPriority`、`tabindex`→`tabIndex`、`maxlength`→`maxLength`、`autocomplete`→`autoComplete`；SVG、`<details open>`、内联 `style`、实体字符逐项核对。
 - 保持 `body` class：`client-preview`、`product-presentation`、`product-sidebar-grouped`、`localized-parity` 按页面类型/语言输出。
-- JS 全部组件化（见 4.9），保持 ARIA、断点、定时、`prefers-reduced-motion`。
+- JS 全部组件化（见 4.9），保持 ARIA、断点、定时、`prefers-reduced-motion`；联系页先渲染新表单 UI，提交接口在 P8 接通。
 - **验收**：全量视觉 0 意外差异；键盘/鼠标交互回归；Lighthouse ≥90；`axe` 无 critical。
 - **风险**：JSX 空白折叠、非法嵌套（已抽查无 `<p>` 内块级、无嵌套 `<a>`、无重复 `id`，但需全量 `html-validate`）、细节字符。
 
 #### P3 Sanity 项目与 Studio
 
-- 创建项目/dataset、CORS、环境变量；实现 schema、对象类型、desk structure、Presentation 配置、中文 UI。
+- 创建项目/dataset、CORS、环境变量；实现 schema、对象类型、desk structure、Presentation 配置、中文 UI；客户 Organization 持有，团队 Administrator。
 - 用 3 条示例文档验证翻译元数据、语言筛选、预览路径。
 - **验收**：`/studio` 可登录；三语种新建/翻译/发布流程走通；`sanity typegen` 通过；前端无回归。
 - **风险**：schema 字段过多、客户不理解分组；需要中文描述和字段级帮助。
 
 #### P4 内容抽取与导入
 
-- 写 `extract-html.ts`：用稳定 class/结构选择器解析 88 页 `<main>`，生成中间 JSON；不修改 `website/`。
+- 写 `extract-html.ts`：用稳定 class/结构选择器解析参考站 88 页 `<main>`，生成中间 JSON；不修改 `website/`；`enquiry` 不导入。
 - 写 `seed.ts`：固定 `_id`、`createOrReplace`；图片先上传再引用；保留原文件名映射。
-- 写 `verify-counts.ts`：87 页文档、11 家族、4 分类、73 表/语种、5 轮播、4 重点产品、6 应用、3 文章、图片 alt 非空、内部链接可解析。
-- 人工抽查每套模板 1 页 × 3 语种；重点核对阿拉伯文表格、俄文复数、长标题换行。
-- **验收**：计数与文本 diff 通过；无空必填字段；无重复 `_id`；图片全部可访问。
+- 写 `verify-counts.ts`：84 页文档、11 家族、4 分类、73 表/语种、5 轮播、4 重点产品、6 应用、3 文章、图片 alt 非空、内部链接可解析。
+- 人工抽查每套模板 1 页 × 3 语种；重点核对阿拉伯文表格、俄文复数、长标题换行、品牌替换是否漏改。
+- **验收**：计数与文本 diff 通过；无空必填字段；无重复 `_id`；图片全部可访问；`FALAIYA`/旧邮箱零残留。
 - **风险**：HTML 选择器脆弱；表格行顺序；标题 `<br>` 丢失。
 
 #### P5 全局 + 首页接入
@@ -1030,53 +1056,54 @@ export async function POST(req: NextRequest) {
 - 产品列表改为 `productFamily` + `productPage` 查询；保留 `data-search`/`data-apps` 的 DOM 属性（由数据派生）。
 - 11 个产品页接 6 张表、FAQ、相关产品、图片；侧栏移动/桌面两套结构保留。
 - 表单产品选项由 `productFamily` 生成。
-- **验收**：33 页产品详情；表格行数/文本与旧站一致；筛选结果与计数一致；相关产品正确；视觉 0 差异。
+- **验收**：33 页产品详情；表格行数/文本与参考站一致；筛选结果与计数一致；相关产品正确；视觉 0 差异。
 - **风险**：E 号/形态/应用标签漂移；表格 3 列映射；相关产品跨语种。
 
 #### P7 应用域接入
 
 - 6 个应用页 + 总览；产品卡由 `applicationKeys` 推导；图片字段为空时保留占位。
-- **验收**：18 页；产品卡数量与旧站一致；图片说明/占位文案一致；视觉 0 差异。
+- **验收**：18 页；产品卡数量与参考站一致；图片说明/占位文案一致；视觉 0 差异。
 - **风险**：图片位当前指向通用图而非空占位；客户替换图片后比例变化。
 
-#### P8 其余内容页
+#### P8 其余内容页 + 询盘 Serverless
 
-- 关于、质量、联系、隐私、询盘、404；联系信息统一来自 `siteSettings`，先解决邮箱冲突。
-- 询盘页按 301 方案处理；若客户坚持保留，再建 `enquiryPage`。
-- **验收**：页面文案/表格/图片一致；表单选项/预填/成功面板一致；隐私文案与表单行为一致；视觉 0 差异。
-- **风险**：法务文案、联系信息冲突、表单下拉顺序。
+- 关于、质量、联系、隐私、404；联系信息统一来自 `siteSettings`，品牌/邮箱使用 Phase 0 值。
+- 实现 `app/api/enquiry/route.ts`：`zod` 校验、蜜罐、限流、Resend/SMTP、错误码；`EnquiryForm` 改为 `fetch` 提交。
+- 改写隐私政策：表单提交到服务器、由邮件服务发送、不用于营销；保留参考站“无分析/Cookie”表述。
+- **验收**：13 个路由；表单成功邮件可达；校验失败/服务失败/限流都有可访问提示；无 mailto/下载残留；隐私文案与行为一致；视觉 0 差异。
+- **风险**：发件域名未验证、邮件进垃圾箱、法务文案、表单下拉顺序。
 
 #### P9 博客域接入
 
 - 博客列表、分类、3 篇文章、日期、相关产品/应用、更多文章。
-- Portable Text 只允许 `normal`、`h2`、`ul`；文章目录由 sections 自动生成；日期格式不能直接用 `Intl.DateTimeFormat` 的默认输出（en-US 会得到 `December 13, 2026`，俄文会带 `г.`），要用 `formatToParts` 固定 day/month/year 顺序，逐语种核对与现有 `13 December 2026` / `13 декабря 2026` / `13 ديسمبر 2026` 完全一致。
+- Portable Text 只允许 `normal`、`h2`、`ul`；文章目录由 sections 自动生成；日期格式不能直接用 `Intl.DateTimeFormat` 的默认输出（en-US 会得到 `December 13, 2026`，俄文会带 `г.`），要用 `formatToParts` 固定 day/month/year 顺序，逐语种核对与参考站 `13 December 2026` / `13 декабря 2026` / `13 ديسمبر 2026` 完全一致。
 - **验收**：分类计数 3/1/1/1/0；筛选/空状态；文章目录锚点；三语日期；视觉 0 差异。
 - **风险**：PT 生成多余 `<p>`；日期时区；未来英文先行文章的缺失翻译。
 
 #### P10 预览与发布
 
-- Draft Mode、Presentation、`VisualEditing`、webhook、tags、ISR、删除/取消发布。
+- Draft Mode、Presentation、webhook、tags、ISR、删除/取消发布；**不做 Visual Editing/Stega 覆盖层**。
 - **验收**：草稿只在预览可见；发布 60 秒内生产更新；取消发布后页面/列表/sitemap 正确；坏签名 401；草稿不触发生产刷新。
 - **风险**：Sanity CDN、webhook 过滤、tag 漏加、sitemap 缓存。
 
 #### P11 SEO/性能/上线
 
-- 全量 301、hreflang、canonical、OG、JSON-LD、sitemap、robots；Lighthouse 性能/SEO/可访问性 ≥90；axe；浏览器矩阵；DNS 切换与回滚。
-- **验收**：84 个 sitemap URL 全部返回 200（改路径的旧 URL 301 到新路径）；无链式重定向；GSC 验证；移动/桌面视觉 0 差异；旧静态站保留回滚包。
-- **风险**：DNS/TLS、Vercel 域名、缓存预热、旧外链。
+- hreflang、canonical、OG、JSON-LD、sitemap、robots；Lighthouse 性能/SEO/可访问性 ≥90；axe；浏览器矩阵；DNS/Vercel 切换与上一版部署回滚。
+- **验收**：84 个 sitemap URL 全部 200；无 redirects/重定向链；hreflang 互指、canonical 自指；移动/桌面视觉 0 差异；回滚演练通过。
+- **风险**：DNS/TLS、Vercel 域名、Resend 域名验证、缓存预热。
 
 ### 5.3 逐页截图比对方法（视觉回归）
 
 **基线环境**：
 
-- 旧站：`python3 -m http.server 4173 -d website`（无 Node 依赖，最接近交付物）。
+- 参考站：`python3 -m http.server 4173 -d website`（无 Node 依赖，作为视觉/内容底稿）。
 - 新站：`pnpm build && pnpm start`，本地 3000 或 Vercel Preview。
 - Playwright 固定 Docker 镜像（`mcr.microsoft.com/playwright`），固定 Chromium 版本；Linux 字体差异要先确认（Arial 可能回退到 Liberation Sans，需安装微软核心字体或接受 DOM 对比为主）。
 
 **页面清单**：
 
-- 用 P0 的 `pages.manifest.json` 驱动，不手写 URL；每个逻辑页面 `key` 同时有 `oldUrl`、`newUrl`、`locale`、`template`。
-- 88 页 × 3 个核心视口：`1440×900`（桌面）、`834×1112`（平板）、`390×844`（手机）；RU/AR 额外在 `1180` 与 `1182` 宽度各截一张（导航断点 1181）；EN 额外在 `1000` 与 `1002` 宽度各截一张（断点 1001）。
+- 用 P0 的 `pages.manifest.json` 驱动，不手写 URL；每个逻辑页面 `key` 同时有 `referenceUrl`、`newUrl`、`locale`、`template`。
+- 85 页 × 3 个核心视口：`1440×900`（桌面）、`834×1112`（平板）、`390×844`（手机）；RU/AR 额外在 `1180` 与 `1182` 宽度各截一张（导航断点 1181）；EN 额外在 `1000` 与 `1002` 宽度各截一张（断点 1001）。
 - 首屏与全页各一张：全页用于布局/间距，首屏用于 sticky header 与轮播。
 
 **稳定性处理**：
@@ -1092,48 +1119,48 @@ export async function POST(req: NextRequest) {
 
 - 像素：`threshold: 0.2`、`maxDiffPixelRatio: 0.001`；任何超过阈值的图都进人工复核；目标为 0 未解释差异。
 - DOM：每页保存 `{title, meta description, canonical, hreflang, h1/h2/h3 文本, 所有表格单元格文本, img alt/src, 主要链接文本}`；文本归一化空白后比较。
-- 允许的差异：URL/href 按映射表变化；`className` 在源码中不同但 DOM class 相同；Next 注入的 `data-*`/注释不算视觉差异。**不允许**：文案、字号、颜色、间距、图片裁切、表格列宽、RTL 方向变化。
+- 允许的差异：URL/href 按参考站→新路径映射变化（例如 `/product-gms.html` → `/products/gms`）；`className` 在源码中不同但 DOM class 相同；Next 注入的 `data-*`/注释不算视觉差异。**不允许**：文案、字号、颜色、间距、图片裁切、表格列宽、RTL 方向变化。
 - 差异报告：生成并排图 + 叠加图 + diff 图；按页面/视口汇总；修复后重跑。
 
 **基线与产物存储**：
 
-- 440+ 张全页 PNG 体积可能上百 MB，不建议全部进 Git；基线放 CI artifact 或对象存储，仓库只保留 12 个关键页面（首页、产品列表、产品详情、应用详情、博客文章、联系页 × 桌面/手机）的黄金图。
-- CI 在 PR 上跑新旧对比；失败阻断合并；`--update-snapshots` 只允许人工确认后执行。
+- 85 页 × 多视口的全页 PNG 体积可能上百 MB，不建议全部进 Git；基线放 CI artifact 或对象存储，仓库只保留 12 个关键页面（首页、产品列表、产品详情、应用详情、博客文章、联系页 × 桌面/手机）的黄金图。
+- CI 在 PR 上跑参考站 vs 新站对比；失败阻断合并；`--update-snapshots` 只允许人工确认后执行。
 
 **逐页验收节奏**：
 
-- P1/P2：全量 88 页 × 3 视口，作为迁移门槛。
+- P1/P2：全量 85 页 × 3 视口，作为全新构建门槛。
 - P5：全站外壳（每页 header/footer/closing）+ 首页；因为设置影响所有页。
 - P6：33 个产品页 + 产品列表 + 首页产品区。
 - P7：18 个应用页 + 应用总览。
-- P8：其余内容页。
+- P8：13 个其余页面 + 表单状态。
 - P9：9 个博客页。
-- P11：最终全量 + 关键交互录屏/手工验收。
+- P11：最终全量 + 表单成功/失败 + 关键交互录屏/手工验收。
 
 ### 5.4 风险清单
 
 | # | 风险 | 影响 | 缓解 |
 |---:|---|---|---|
-| 1 | 仓库不是 Next.js，迁移工作量被低估 | 工期/报价失真 | 把 P1/P2 作为独立前置阶段；本方案按“迁移 + 接入”估算 |
-| 2 | URL/域名冲突（路径前缀 vs 子域，`.html` vs 干净 URL） | SEO/301 返工 | P0 决策；以现有 hreflang 为准；301 全量检查 |
-| 3 | Tailwind preflight 重置旧样式 | 全站视觉崩 | 旧页面不引入 Tailwind；只引 theme/utilities；逐页 diff |
+| 1 | 参考站是静态 HTML，全新构建工作量大 | 工期/报价失真 | 把 P1/P2 作为独立前置；按 12 套模板拆分 |
+| 2 | 路由/语言前缀配置错误（`/ru`、`/ar`、无 `/en`） | 语言切换/hreflang 错 | P0 清单驱动；P1 全量路由测试；DOM 校验 |
+| 3 | Tailwind preflight 重置样式 | 全站视觉崩 | 页面不引入 Tailwind；只引 theme/utilities；逐页 diff |
 | 4 | 全局 `site.js` 在 App Router 导航后不执行 | 菜单/筛选/表单失效 | 全部改成客户端组件；交互回归清单 |
 | 5 | HTML → JSX 空白/属性/实体差异 | 细节视觉差异 | 全量 DOM+像素 diff；`html-validate` |
 | 6 | `site.css` 层叠顺序变化 | 样式覆盖错乱 | 原样复制、固定 import 顺序；applications 单独引入 |
 | 7 | 产品事实/E 号/应用标签漂移 | 内容错误 | `productFamily` 单一来源；导入后校验 |
 | 8 | 产品表格结构被客户改乱 | 布局塌陷 | 类型化行 schema + 行数校验 + 预览 |
 | 9 | 六类应用图未提供/AI 图归属 | 图片错误/合规 | 初始沿用现有通用图；保留说明；客户替换；P03/P04 核对 |
-| 10 | 联系邮箱冲突（sales@ vs bucent@） | 询盘丢失/信任问题 | 内容冻结；`siteSettings` 单一来源；上线前确认 |
-| 11 | 业务条款未核验（MOQ/样品/交期/证书） | 合规/纠纷 | 未确认字段用草稿；页面保留“以报价为准”；客户签字 |
-| 12 | 阿文 RTL 与现有“不镜像”规则冲突 | 布局翻转 | 只设 `dir`；不改布局逻辑属性；三语截图 |
+| 10 | 品牌替换漏改（旧品牌/旧邮箱残留） | 信任/合规问题 | 全局品牌替换清单；导入后 grep 校验 `FALAIYA`、`falaiya.com`、`bucent@` |
+| 11 | 参考站业务条款未重新核验 | 合规/纠纷 | 保留免责声明；法务上线后审阅；客户已知内容即定稿 |
+| 12 | 阿文 RTL 与参考站“不镜像”规则冲突 | 布局翻转 | 只设 `dir`；不改布局逻辑属性；三语截图 |
 | 13 | Sanity 草稿 webhook 触发生产刷新 | 频繁失效/性能 | 过滤 `drafts.**`；只处理发布态 |
 | 14 | Tag 漏加/少加 | 发布后页面不更新 | 统一 `sanityFetch` 包装；tag 表审查；1 小时兜底 |
 | 15 | Sanity CDN 与 Next 双层缓存 | 发布后短暂旧内容 | 服务端 `useCdn: false`；以 Next 缓存为准 |
 | 16 | Studio 公开可访问/被索引 | 安全/SEO | Sanity 登录 + `noindex` + robots disallow + Vercel 保护 |
-| 17 | 客户误改受控合规文案 | 法务风险 | 只读字段/代码常量；Editor 角色；预览审核 |
-| 18 | 翻译缺失被英文回退 | 语言/SEO 混乱 | 不回退；隐藏语言入口；审校状态 |
+| 17 | 客户误改受控合规文案 | 法务风险 | 受控字段 + 字段说明 + 预览审核；法务上线后复审 |
+| 18 | 缺失翻译被英文回退 | 语言/SEO 混乱 | 不回退；隐藏语言入口；直接 404 |
 | 19 | 视觉基线字体差异 | 大量假阳性 | 固定 Docker/字体；DOM 对比为主；人工复核 |
-| 20 | 上线后旧外链/旧 sitemap 未清 | 404/排名下降 | 全量 301；GSC 提交；保留旧站回滚 |
+| 20 | Resend 发件域名未验证/邮件进垃圾箱 | 询盘丢失 | 提前验证 SPF/DKIM/DMARC；测试收件箱；失败告警与兜底提示 |
 
 ---
 
@@ -1141,79 +1168,102 @@ export async function POST(req: NextRequest) {
 
 ### 6.1 粗估（1 人，单位：人日）
 
-> 粗估仅覆盖“把现有静态站迁到 Next.js 并接入 Sanity、完成逐页视觉回归”。不含客户等待、翻译审校、法务审核、Serverless 表单改造、额外营销页。
+> 粗估仅覆盖“按参考站全新构建 Next.js 站点并接入 Sanity、完成逐页视觉回归”。不含客户等待、翻译审校、法务审阅、额外营销页、历史 URL/GSC 迁移。
 
 | 阶段 | 工作 | 人日 |
 |---|---|---:|
-| P0 | 决策、URL/301 清单、截图基线 | 2–3 |
-| P1 | Next.js 工程、路由、布局、sitemap/robots、301 | 4–6 |
-| P2 | 13 套模板 / 30 个英文页面 1:1 移植 + 8 个交互组件 | 10–14 |
+| P0 | Phase 0 记录、页面清单、参考站截图基线 | 1–2 |
+| P1 | Next.js 工程、路由、布局、sitemap/robots；无 301 | 4–6 |
+| P2 | 12 套模板 / 28 个内容页 1:1 移植 + 8 个交互组件 | 9–13 |
 | P3 | Sanity 项目、schema、Studio、角色、类型 | 5–7 |
 | P4 | HTML 抽取、图片上传、导入、计数/文本校验 | 7–10 |
 | P5 | 设置 + 首页接入 | 3–4 |
 | P6 | 产品域（列表 + 33 页 + 目录/筛选/相关） | 5–7 |
 | P7 | 应用域（总览 + 18 页） | 3–4 |
-| P8 | 关于/质量/联系/隐私/询盘/404 | 3–4 |
+| P8 | 关于/质量/联系/隐私/404 + 询盘 API/Resend/隐私改写 | 5–8 |
 | P9 | 博客域（列表 + 9 页 + 分类/日期） | 2–3 |
-| P10 | Draft Mode、Presentation、webhook、tags、ISR | 3–4 |
-| P11 | SEO/性能/可访问性/全量回归/上线 | 6–9 |
-| **合计** |  | **53–75** |
+| P10 | Draft Mode、Presentation、webhook、tags、ISR | 2–3 |
+| P11 | SEO/性能/可访问性/全量回归/上线/回滚演练 | 5–8 |
+| **合计** |  | **51–75** |
 
 **压缩空间**：
-- 若 Next.js 版本已在别的仓库完成，只做 CMS：可减去 P1/P2 的 14–20 人日，约 **39–55 人日**（P0 + P3–P11）。
-- 若接受“先只接首页 + 产品 + 应用，博客/隐私暂留代码”，可先做 **35–45 人日** 的一期。
-- 若客户要求逐页 100% 像素级签字，P11 取上限；若接受 DOM+关键页截图，取下限。
+- 若复用已完成的 Next.js 骨架（P1），可减去 4–6 人日，约 **45–71 人日**。
+- 若一期只做首页 + 产品 + 应用（不做博客/隐私/询盘表单），约 **30–43 人日**。
+- 若客户要求逐页 100% 像素级签字，P11 取上限；若接受 DOM + 12 个关键页截图，取下限。
 
 ### 6.2 依赖顺序
 
 ```text
-P0 决策/基线
+P0 前提/基线
    ├─> P1 Next 骨架 ─> P2 模板移植 ─┐
    └─> P3 Schema/Studio ─> P4 导入 ─┴─> P5 设置+首页
                                           ├─> P6 产品域
                                           ├─> P7 应用域
-                                          ├─> P8 其余页
+                                          ├─> P8 其余页 + 询盘 API
                                           └─> P9 博客域
                                                    └─> P10 预览/发布
                                                             └─> P11 回归/上线
 ```
 
-- **关键路径**：URL 决策 → 基线 → Next 骨架 → 模板移植 → 内容导入 → 分域接入 → 全量回归。
+- **关键路径**：基线 → Next 骨架 → 模板移植 → 内容导入 → 分域接入 → 全量回归。
 - P3/P4 可在 P1/P2 进行时并行，但必须在 P5 之前完成。
 - P6/P7/P8/P9 可并行拆分给多人，但共用 `sanityFetch`/tag/组件规范，需先冻结接口。
+- P8 的 Resend 域名验证可与 P2/P3 并行提前做，避免上线前卡住。
 - P10 依赖至少一个域接入完成；P11 依赖全部域。
 
 ### 6.3 假设
 
-- 客户能在 P0/P4 阶段及时确认内容；否则导入后返工。
-- 以现有英文为内容母版，RU/AR 沿用现有译稿，只做审校，不重新翻译。
-- 不改变现有视觉设计；不新增页面/栏目；不做表单 Serverless 改造。
-- 图片沿用现有 43 个资源；六类应用图后续替换，不阻塞接入。
-- Sanity/Vercel 账号与域名可正常开通；客户接受 Sanity 登录维护。
+- 参考站内容即定稿底稿，只做品牌替换与事实纠错；不重写、不扩写。
+- 以参考站英文为母版，RU/AR 沿用现有译稿直接发布，上线后再修订。
+- 不改变参考站视觉设计；不新增页面/栏目；不建 `enquiry`。
+- 图片沿用参考站 43 个资源；六类应用图、社交链接后续在 CMS 替换。
+- 表单改为 Serverless + Resend/SMTP，发件域名可验证；隐私政策同步改写。
+- 客户 Organization 持有 Sanity 项目；团队有 Administrator；客户接受 Sanity 登录维护。
+- 无历史 URL、无 301/旧链接兼容、无 GSC 历史迁移；不需要旧站回滚包，只保留上一版 Vercel 部署回滚。
 
 ---
 
-## 7. 待确认问题（按影响排序）
+## 7. Phase 0 决策记录（已确认）
 
-1. **URL/域名**：保留 `/ru/`、`/ar/` 路径前缀，还是按 `migration/301-map.csv` 切到 `ru.falaiya.com`/`ar.falaiya.com`？建议保留路径前缀；否则 hreflang、canonical、301 全部重做。
-2. **干净 URL 还是 `.html`**：Next 建议 `/about`、`/products/gms`；`301-map.csv` 仍写 `.html`。建议干净 URL + 301。
-3. **联系邮箱以哪个为准**：站点配置是 `sales@falaiya.com`，客户审核清单 C02 写 `bucent@toabes.com`；上线前必须确认，且 CMS 只保留一个来源。
-4. **表单是否改 Serverless**：当前是 mailto 草稿，隐私页明确“不上传服务器”；团队既定路线提到 Serverless + Resend。若本期要改，需单独立项（API、反垃圾、错误提示、隐私文案）。
-5. **内容冻结**：公司英文名、地址、电话、11 个产品实际牌号/规格/形态/包装/保质期、MOQ、样品、交期、贸易条件、Halal/证书范围，均待客户确认（C01–C03、P01–P04、B01–B05、Q01）。
-6. **六类应用图**：目前用现有通用图作为 `data-image-slot`，真实图片未提供；是否接受先用通用图上线、后续替换？
-7. **RU/AR 审校流程**：谁审校、谁发布、是否需要“审校通过”状态；是否需要按语种独立发布。
-8. **未翻译内容策略**：未来英文先发的博客，RU/AR 是隐藏入口、404，还是显示英文？建议隐藏，不做正文回退。
-9. **预览范围**：客户是否需要在 Studio 内可视化编辑（Presentation/Visual Editing），还是只看预览即可。
-10. **Sanity 席位/所有权**：项目建在客户 Organization 还是团队 Organization；需要几个 Editor/Translator 席位；套餐是否支持自定义角色。
-11. **社交链接**：5 个平台 URL 全为空，何时提供；空 URL 期间继续显示不可点击占位是否可接受。
-12. **分析与 Cookie**：当前无第三方分析/字体/Cookie；迁移后是否新增（会影响隐私页与同意提示）。
-13. **旧站保留与回滚**：上线后保留 `website/` 静态包多久；DNS 回滚由谁执行。
-14. **图片版权/归属**：P03 的重复图、P04 的 AI 示意图，谁确认可用范围；OG 图是否需要更新。
-15. **法律文案**：隐私政策、合规免责声明是否需法务审阅；审阅前是否允许发布。
+> 决策日期：2026-12-16。以下为项目输入，不再作为待确认问题。
+
+| 编号 | 决策 | 落地影响 |
+|---|---|---|
+| P0-01 | **A**：单域 + `/ru/`、`/ar/` 路径前缀 | 英文在根；不使用子域；`next-intl` 用路径前缀 |
+| P0-02 | **取消**：无历史 URL，全部干净路径 | 不写 redirects、不做 301、不迁移 GSC 历史 |
+| P0-03 | 公司 `Hainan Flaia Industry Co., Ltd.`；品牌 `Flaia`；公开邮箱 `@flaiafood.com`，主邮箱 `sales@flaiafood.com`；电话地址沿用参考站；`bucent@toabes.com` 不公开 | `siteSettings`、页头/页脚/联系页/JSON-LD 全站统一 |
+| P0-04 | **A**：参考站文案为底稿，只替换品牌与事实纠错 | 导入以参考站为准，不重写、不扩写 |
+| P0-05 | **B**：全站一个确认人（姓名/邮箱待补） | 客户侧单一签字入口；补资料后写入项目记录 |
+| P0-06 | 参考站内容即定稿，产品字段照搬，保留免责声明，不单独收集产品资料 | 导入脚本按参考站抽取；免责声明进 CMS 受控字段 |
+| P0-07 | **B**：现有俄/阿译稿直接发布，上线后再改 | 不设发布前审校卡点；文档级 i18n 支持后续按语种修订 |
+| P0-08 | **A**：客户 Organization 持有 Sanity 项目，团队 Administrator | 项目所有权归客户；团队保留管理权限 |
+| P0-09 | **B**：Serverless API + Resend/SMTP | 新增 `/api/enquiry`、邮件模板、校验/限流、隐私改写 |
+| P0-10 | **A**：缺失译文隐藏入口，直接访问 404，不回退英文 | 语言切换按文档存在性隐藏；不做跨语言正文回退 |
+| P0-11 | **A**：先用现有通用图上线，真实图后续在 CMS 替换 | 导入时沿用 `data-image-slot` 现有图；图片字段留空才显示占位 |
+| P0-12 | **A**：Presentation + Draft Mode，不做 Visual Editing | 不引入 Stega/覆盖层/点击编辑 |
+| P0-13 | **A**：社交链接保留不可点击占位，后续在 CMS 填 | `socialLinks` 允许空 URL；空值渲染占位 |
+| P0-14 | **A**：本期不引入分析/Cookie | 保留隐私页“无分析/Cookie”表述；不新增同意横幅 |
+| P0-15 | **B**：先上线，之后做法务审阅 | 免责声明保留；隐私页按 Serverless 表单先改事实描述 |
+| P0-16 | **A**：全页 3 视口 + 断点 + DOM 对比，12 个关键页人工签字 | 自动化覆盖 85 页；客户只审 12 页 |
+| P0-17 | **A**：团队控制 DNS/Vercel，保留上一版部署可回滚 | 不保留旧静态站；Vercel 回滚上一版部署 |
+
+### 7.1 仍需补齐的执行资料（不阻塞设计，阻塞对应阶段）
+
+| 资料 | 阻塞阶段 | 说明 |
+|---|---|---|
+| P0-05 确认人姓名/邮箱 | P0 收尾、P11 签字 | 全站一个确认人；需补姓名、邮箱、确认渠道 |
+| 最终主域字符串 | P1、P11 | 本文示例 `www.flaiafood.com`；若不同，只改 `SITE_URL` 与邮件域名 |
+| DNS/Vercel 权限 | P11 | 团队控制；需要域名/DNS 登录与 Vercel 团队邀请 |
+| Sanity Organization 邀请、projectId、dataset | P3 | 客户 Organization 持有；团队 Administrator |
+| Resend/SMTP 账号、API Key、已验证发件域名 | P8、P11 | 发件域名需 SPF/DKIM/DMARC；收件邮箱 `sales@flaiafood.com` |
+| 12 个关键验收页名单 | P11 | 首页、产品列表、产品详情、应用详情、博客文章、联系页 × 桌面/手机 |
+| 法务审阅人/时间 | 上线后 | P0-15 B；上线后复审隐私与免责声明 |
+| 六类应用图、社交 URL | 上线后 | P0-11/P0-13；在 CMS 替换，不影响本次接入 |
+| 产品/业务事实纠错清单 | P4 | P0-06 已定照搬参考站；如发现事实错误，走单独变更清单 |
 
 ---
 
-## 附录 A：关键代码位置
+## 附录 A：关键参考位置
 
 | 位置 | 内容 |
 |---|---|
@@ -1236,30 +1286,30 @@ P0 决策/基线
 | `website/application-bakery.html` 第 55 行起 | 应用详情模板 |
 | `website/blog.html` 第 54–119 行 | 博客列表、分类、空状态 |
 | `website/blog-choosing-food-emulsifiers.html` 第 55 行起 | 博客文章模板 |
-| `website/contact.html` 第 54–145 行 | 联系页与 mailto 表单 |
+| `website/contact.html` 第 54–145 行 | 参考站联系页与 mailto 表单；新站改为 Serverless |
 | `website/quality.html` 第 55–214 行 | 质量与供应 |
 | `website/about.html` 第 54–127 行 | 关于我们 |
-| `website/privacy.html` 第 54–81 行 | 隐私政策 |
+| `website/privacy.html` 第 54–81 行 | 隐私政策；新站需按 Serverless 表单改写 |
 | `website/assets/site.js` 第 6–55 行 | 三语种 UI COPY |
 | `website/assets/site.js` 第 93–117 行 | 产品筛选 |
-| `website/assets/site.js` 第 119–180 行 | 询盘草稿/下载 |
+| `website/assets/site.js` 第 119–180 行 | 询盘草稿/下载；新站不复用 |
 | `website/assets/site.js` 第 183–195 行 | 应用图片位替换 |
 | `website/assets/site.js` 第 196–212 行 | 博客分类筛选 |
 | `website/assets/social-config.js` | 社交平台配置（URL 全空） |
-| `migration/301-map.csv` | 80 条 URL 迁移建议（含未确认的子域/`.html` 目标） |
-| `review/业务资料核对重点.md` | 待客户确认的业务资料 |
+| `review/业务资料核对重点.md` | 业务核对参考；Phase 0 已定参考站内容即定稿 |
 | `review/应用图片清单.md` | 六类应用图要求与替换方式 |
 | `review/语言审阅说明.md` | 三语种 29 页、73 表、阿文不整页镜像 |
-| `客户审核清单.html` | C01–C03、P01–P04、B01–B05、Q01、I01 待核验项 |
-| `README-先读我.txt` | 交付说明：纯静态、表单只准备邮件草稿、社媒/应用图待补 |
+| `客户审核清单.html` | 参考站待核验项记录；Phase 0 已定内容照搬，发现事实错误走单独纠错清单 |
+| `README-先读我.txt` | 参考站交付说明：纯静态、表单只准备邮件草稿、社媒/应用图待补 |
 
 ---
 
 ## 附录 B：页面统计口径
 
-- 页面数量：`website/*.html` 与 `website/ru|ar/*.html` 实测；404 仅在英文。
+- 参考站页面数量：`website/*.html` 与 `website/ru|ar/*.html` 实测 88 个；404 仅在英文；含 3 个 `enquiry`。
+- 新站页面数量：85 个路由 = 84 个内容页（28 × 3）+ 1 个 404；`enquiry` 不建路由。
 - 词数：解析 `<main>` 内文本节点，按空白分词；包含产品页移动/桌面两套侧栏，因此产品页词数偏高。
 - 表格：统计 `<table>` 数量；每语种 73 = 产品 66 + 应用详情 6 + 质量 1。
 - `pages.json`：87 条 = 29 × 3；`enquiry.html` 在其中但 `nav=none`、`closing=false`，且被排除在 sitemap 外。
-- `sitemap.xml`：84 条 = 87 − 3 个 `enquiry`。
+- 参考站 `sitemap.xml`：84 条 = 87 − 3 个 `enquiry`；新站 `sitemap.ts` 也是 84 条。
 - 资源：43 个 = 34 `.webp` + 1 `.jpg` + 1 `.png` + 5 `.js` + 2 `.css`。
