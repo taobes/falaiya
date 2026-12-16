@@ -1,6 +1,6 @@
 # Phase 1 visual baseline
 
-Generated: 2026-12-16T03:13:03.652Z
+Generated: 2026-12-16T05:22:03.812Z
 New site: http://127.0.0.1:3100
 
 | Locale | Case | Viewport | Ref height | New height | Δheight | Pixel diff | Diff ratio | DOM diffs |
@@ -15,8 +15,8 @@ New site: http://127.0.0.1:3100
 | ru | mobile | 390×844 | 10063 | 10063 | 0 | 0 | 0.000% | 0 |
 | ru | breakpoint-1179 | 1179×900 | 5306 | 5306 | 0 | 0 | 0.000% | 0 |
 | ru | breakpoint-1181 | 1181×900 | 5314 | 5314 | 0 | 0 | 0.000% | 0 |
-| ar | desktop | 1440×900 | 5333 | 5333 | 0 | 0 | 0.000% | 0 |
+| ar | desktop | 1440×900 | 5358 | 5358 | 0 | 0 | 0.000% | 0 |
 | ar | tablet | 768×1024 | 6314 | 6314 | 0 | 0 | 0.000% | 0 |
-| ar | mobile | 390×844 | 9590 | 9590 | 0 | 0 | 0.000% | 0 |
+| ar | mobile | 390×844 | 9489 | 9489 | 0 | 0 | 0.000% | 0 |
 | ar | breakpoint-1179 | 1179×900 | 5232 | 5232 | 0 | 0 | 0.000% | 0 |
 | ar | breakpoint-1181 | 1181×900 | 5239 | 5239 | 0 | 0 | 0.000% | 0 |

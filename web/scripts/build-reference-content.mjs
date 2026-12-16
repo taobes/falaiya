@@ -23,10 +23,11 @@ function replaceBrand(value) {
 }
 
 function replaceLinks(html, locale) {
-  const base = `/${locale}`;
+  const base = locale === 'en' ? '' : `/${locale}`;
+  const home = base || '/';
   const fixed = {
-    'index.html': base,
-    '../index.html': base,
+    'index.html': home,
+    '../index.html': home,
     'about.html': `${base}/about`,
     'products.html': `${base}/products`,
     'applications.html': `${base}/applications`,

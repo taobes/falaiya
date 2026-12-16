@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:13:03.651Z",
+  "generatedAt": "2026-12-16T05:22:03.811Z",
   "newBase": "http://127.0.0.1:3100",
   "results": [
     {
@@ -25,12 +25,12 @@
       "notFound": {
         "reference": [],
         "next": [
-          "http://127.0.0.1:3100/en/about?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/products?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/applications?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/quality?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/blog?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+          "http://127.0.0.1:3100/about?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/products?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/applications?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/quality?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/blog?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
         ]
       }
     },
@@ -57,7 +57,7 @@
       "notFound": {
         "reference": [],
         "next": [
-          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
         ]
       }
     },
@@ -109,7 +109,7 @@
       "notFound": {
         "reference": [],
         "next": [
-          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
         ]
       }
     },
@@ -136,12 +136,12 @@
       "notFound": {
         "reference": [],
         "next": [
-          "http://127.0.0.1:3100/en/about?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/products?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/applications?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/quality?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/blog?_rsc=ry-B8umWgNEV4JR9",
-          "http://127.0.0.1:3100/en/contact?_rsc=ry-B8umWgNEV4JR9"
+          "http://127.0.0.1:3100/about?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/products?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/applications?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/quality?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/blog?_rsc=ry-B8umWgNEV4JR9",
+          "http://127.0.0.1:3100/contact?_rsc=ry-B8umWgNEV4JR9"
         ]
       }
     },
@@ -295,8 +295,8 @@
         "width": 1440,
         "height": 900
       },
-      "referenceHeight": 5333,
-      "newHeight": 5333,
+      "referenceHeight": 5358,
+      "newHeight": 5358,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -354,8 +354,8 @@
         "width": 390,
         "height": 844
       },
-      "referenceHeight": 9590,
-      "newHeight": 9590,
+      "referenceHeight": 9489,
+      "newHeight": 9489,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,

@@ -1,6 +1,6 @@
 import {Fragment} from 'react';
 import {useTranslations} from 'next-intl';
-import {FOOTER_PRODUCTS, NAV_KEYS, navHref} from '@/lib/nav';
+import {FOOTER_PRODUCTS, NAV_KEYS, localeHref, navHref} from '@/lib/nav';
 
 const MARKS: Record<string, string> = {
   linkedin: 'in',
@@ -53,7 +53,7 @@ export function ClosingBand({locale}: {locale: string}) {
           <h2>{t('closing.title')}</h2>
           <p>{t('closing.text')}</p>
         </div>
-        <a className="button " href={`/${locale}/contact`}>
+        <a className="button " href={localeHref(locale, '/contact')}>
           {t('closing.button')}
         </a>
       </div>
@@ -71,7 +71,7 @@ export function Footer({locale}: {locale: string}) {
     <footer>
       <div className="wrap footer-grid">
         <div>
-          <a className="brand" href={`/${locale}`}>
+          <a className="brand" href={localeHref(locale)}>
             <img src="/assets/falaiya-logo.webp" alt={t('brand')} width="180" height="60" />
           </a>
           <p>{t('footer.about')}</p>
@@ -80,11 +80,11 @@ export function Footer({locale}: {locale: string}) {
         <div>
           <h3>{t('footer.productsHeading')}</h3>
           {FOOTER_PRODUCTS.map(([label, slug]) => (
-            <a key={slug} href={`/${locale}/products/${slug}`}>
+            <a key={slug} href={localeHref(locale, `/products/${slug}`)}>
               {label}
             </a>
           ))}
-          <a href={`/${locale}/products`}>{t('footer.allProducts')}</a>
+          <a href={localeHref(locale, '/products')}>{t('footer.allProducts')}</a>
         </div>
         <div>
           <h3>{t('footer.quickHeading')}</h3>
@@ -120,7 +120,7 @@ export function Footer({locale}: {locale: string}) {
       </div>
       <div className="wrap foot-bottom">
         <span>{t('copyright')}</span>
-        <a href={`/${locale}/privacy`}>{t('footer.privacy')}</a>
+        <a href={localeHref(locale, '/privacy')}>{t('footer.privacy')}</a>
       </div>
     </footer>
   );

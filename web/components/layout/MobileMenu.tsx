@@ -15,6 +15,7 @@ export function MobileMenu({locale}: Props) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const breakpoint = t.raw('navBreakpoint') as number;
+  const current = pathname.replace(/^\/(en|ru|ar)(?=\/|$)/, '') || '/';
 
   useEffect(() => {
     setOpen(false);
@@ -54,7 +55,8 @@ export function MobileMenu({locale}: Props) {
       <nav id="main-nav" className={open ? 'open' : undefined} aria-label={t('navAria')}>
         {NAV_KEYS.map((key) => {
           const href = navHref(locale, key);
-          const active = key === 'home' ? pathname === href : pathname.startsWith(href);
+          const active =
+            key === 'home' ? current === '/' : current === `/${key}` || current.startsWith(`/${key}/`);
           return (
             <Link key={key} href={href} aria-current={active ? 'page' : undefined}>
               {t(`nav.${key}`)}

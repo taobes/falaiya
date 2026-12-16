@@ -4,6 +4,7 @@ import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import {useTranslations} from 'next-intl';
 import {routing} from '@/i18n/routing';
+import {switchLocaleHref} from '@/lib/nav';
 
 type Props = {
   locale: string;
@@ -22,7 +23,7 @@ export function LanguageSwitch({locale}: Props) {
           {routing.locales
             .filter((item) => item !== locale)
             .map((item) => {
-              const target = pathname.replace(new RegExp(`^/${locale}(?=/|$)`), `/${item}`);
+              const target = switchLocaleHref(pathname, item);
               const label = labels[item]?.text ?? item.toUpperCase();
               const aria = labels[item]?.aria ?? undefined;
               return (

@@ -3,6 +3,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
 import {homeHtml, type HomeLocale} from '@/content/home';
 import {HomeCarousel} from '@/components/home/HomeCarousel';
+import {localeHref} from '@/lib/nav';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({locale}));
@@ -28,12 +29,12 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
     title: {absolute: t('meta.title')},
     description: t('meta.description'),
     alternates: {
-      canonical: `/${locale}`,
+      canonical: localeHref(locale),
       languages: {
-        en: '/en',
+        en: '/',
         ru: '/ru',
         ar: '/ar',
-        'x-default': '/en',
+        'x-default': '/',
       },
     },
     openGraph: {
@@ -42,7 +43,7 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
       locale: OG_LOCALE[locale],
       title: t('meta.title'),
       description: t('meta.description'),
-      url: `/${locale}`,
+      url: localeHref(locale),
       images: [{url: '/assets/og-banner.jpg', width: 1200, height: 406}],
     },
     twitter: {

@@ -107,11 +107,12 @@ function referencePath(locale) {
 }
 
 function newPath(locale) {
-  return `/${locale}`;
+  return locale === 'en' ? '/' : `/${locale}`;
 }
 
 function extractDom(kind, locale) {
   return ({kind, locale}) => {
+    const base = locale === 'en' ? '' : `/${locale}`;
     const skip = new Set(['script', 'style', 'noscript', 'template', 'link', 'meta', 'next-route-announcer']);
     const attrsToKeep = [
       'id', 'class', 'role', 'type', 'width', 'height', 'alt', 'title', 'hidden',
@@ -133,18 +134,18 @@ function extractDom(kind, locale) {
       if (kind === 'reference') {
         if (href.startsWith('../assets/')) href = href.replace('../assets/', '/assets/');
         else if (href.startsWith('assets/')) href = href.replace('assets/', '/assets/');
-        else if (href === '../index.html') href = '/en';
-        else if (href === 'index.html') href = `/${locale}`;
+        else if (href === '../index.html') href = '/';
+        else if (href === 'index.html') href = base || '/';
         else if (href === 'ru/index.html' || href === '../ru/index.html') href = '/ru';
         else if (href === 'ar/index.html' || href === '../ar/index.html') href = '/ar';
         else {
           const product = href.match(/^product-([a-z0-9-]+)\.html$/);
           const application = href.match(/^application-([a-z0-9-]+)\.html$/);
           const blog = href.match(/^blog-([a-z0-9-]+)\.html$/);
-          if (product) href = `/${locale}/products/${product[1]}`;
-          else if (application) href = `/${locale}/applications/${application[1]}`;
-          else if (blog) href = `/${locale}/blog/${blog[1]}`;
-          else if (/^[a-z-]+\.html$/.test(href)) href = `/${locale}/${href.replace(/\.html$/, '')}`;
+          if (product) href = `${base}/products/${product[1]}`;
+          else if (application) href = `${base}/applications/${application[1]}`;
+          else if (blog) href = `${base}/blog/${blog[1]}`;
+          else if (/^[a-z-]+\.html$/.test(href)) href = `${base}/${href.replace(/\.html$/, '')}`;
         }
       }
       return href.length > 1 ? href.replace(/\/+$/, '') : href;
@@ -304,7 +305,9 @@ async function main() {
   let browser;
   const results = [];
   try {
-    browser = await chromium.launch();
+    browser = await chromium.launch(
+      process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {},
+    );
     for (const locale of locales) {
       for (const viewport of casesFor(locale)) {
         const suffix = `${locale}-${viewport.name}-${viewport.width}x${viewport.height}`;
