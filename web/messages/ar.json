@@ -83,6 +83,28 @@
     "start": "تشغيل تبديل الشرائح تلقائياً",
     "pause": "إيقاف تبديل الشرائح تلقائياً"
   },
+  "enquiry": {
+    "submitting": "جارٍ الإرسال…",
+    "successTitle": "شكراً — تم استلام طلبك.",
+    "successBody": "نرد عادةً خلال يوم عمل واحد.",
+    "reference": "الرقم المرجعي",
+    "validationTitle": "يرجى مراجعة الحقول المحددة.",
+    "validationBody": "بعض التفاصيل تحتاج إلى مراجعة قبل إرسال طلبك.",
+    "originTitle": "هذه الاستمارة غير متاحة من هذا العنوان.",
+    "originBody": "يرجى المراسلة على sales@flaiafood.com أو المحاولة من الموقع الرئيسي.",
+    "tooLargeTitle": "رسالتك طويلة جداً.",
+    "tooLargeBody": "يرجى اختصار الرسالة والمحاولة مرة أخرى.",
+    "mediaTitle": "تعذر إرسال الاستمارة.",
+    "mediaBody": "يرجى تحديث الصفحة والمحاولة مرة أخرى.",
+    "rateTitle": "طلبات كثيرة جداً.",
+    "rateBody": "يرجى المحاولة بعد {seconds} ثانية.",
+    "mailTitle": "تعذر إرسال طلبك.",
+    "mailBody": "يرجى المراسلة على sales@flaiafood.com مع ذكر الرقم {reference}.",
+    "networkTitle": "مشكلة في الاتصال.",
+    "networkBody": "يرجى التحقق من اتصالك والمحاولة مرة أخرى.",
+    "genericTitle": "حدث خطأ ما.",
+    "genericBody": "يرجى المحاولة مرة أخرى أو المراسلة على sales@flaiafood.com."
+  },
   "navBreakpoint": 1181,
   "top": "العودة إلى الأعلى",
   "copyright": "© 2026 Flaia Food Ingredients"

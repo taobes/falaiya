@@ -10,13 +10,16 @@
     "content:build:inner": "node scripts/build-inner-content.mjs",
     "test:visual": "node scripts/visual/compare.mjs",
     "test:visual:inner": "node scripts/visual/compare-inner.mjs",
-    "test:routes": "node scripts/check-routes.mjs"
+    "test:routes": "node scripts/check-routes.mjs",
+    "test:enquiry": "node scripts/check-enquiry.mjs",
+    "test:contact": "node scripts/check-contact.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
     "next-intl": "4.17.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "1.66.0",

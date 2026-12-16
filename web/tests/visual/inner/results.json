@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:17:41.586Z",
+  "generatedAt": "2026-12-16T15:50:45.209Z",
   "newBase": "http://127.0.0.1:3100",
   "results": [
     {
@@ -1691,8 +1691,8 @@
         "width": 390,
         "height": 844
       },
-      "referenceHeight": 2467,
-      "newHeight": 2467,
+      "referenceHeight": 2562,
+      "newHeight": 2562,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -1715,8 +1715,8 @@
         "width": 768,
         "height": 1024
       },
-      "referenceHeight": 1866,
-      "newHeight": 1866,
+      "referenceHeight": 1937,
+      "newHeight": 1937,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -1739,8 +1739,8 @@
         "width": 999,
         "height": 900
       },
-      "referenceHeight": 1882,
-      "newHeight": 1882,
+      "referenceHeight": 1953,
+      "newHeight": 1953,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -1763,8 +1763,8 @@
         "width": 1001,
         "height": 900
       },
-      "referenceHeight": 1628,
-      "newHeight": 1628,
+      "referenceHeight": 1698,
+      "newHeight": 1698,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -1787,8 +1787,8 @@
         "width": 1440,
         "height": 900
       },
-      "referenceHeight": 1628,
-      "newHeight": 1628,
+      "referenceHeight": 1698,
+      "newHeight": 1698,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -5051,8 +5051,8 @@
         "width": 390,
         "height": 844
       },
-      "referenceHeight": 2598,
-      "newHeight": 2598,
+      "referenceHeight": 2669,
+      "newHeight": 2669,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -5075,8 +5075,8 @@
         "width": 768,
         "height": 1024
       },
-      "referenceHeight": 1923,
-      "newHeight": 1923,
+      "referenceHeight": 1993,
+      "newHeight": 1993,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -5099,8 +5099,8 @@
         "width": 1179,
         "height": 900
       },
-      "referenceHeight": 1627,
-      "newHeight": 1627,
+      "referenceHeight": 1697,
+      "newHeight": 1697,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -5123,8 +5123,8 @@
         "width": 1181,
         "height": 900
       },
-      "referenceHeight": 1633,
-      "newHeight": 1633,
+      "referenceHeight": 1703,
+      "newHeight": 1703,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -5147,8 +5147,8 @@
         "width": 1440,
         "height": 900
       },
-      "referenceHeight": 1633,
-      "newHeight": 1633,
+      "referenceHeight": 1703,
+      "newHeight": 1703,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -8411,8 +8411,8 @@
         "width": 390,
         "height": 844
       },
-      "referenceHeight": 2355,
-      "newHeight": 2355,
+      "referenceHeight": 2450,
+      "newHeight": 2450,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -8435,8 +8435,8 @@
         "width": 768,
         "height": 1024
       },
-      "referenceHeight": 1858,
-      "newHeight": 1858,
+      "referenceHeight": 1954,
+      "newHeight": 1954,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -8459,8 +8459,8 @@
         "width": 1179,
         "height": 900
       },
-      "referenceHeight": 1614,
-      "newHeight": 1614,
+      "referenceHeight": 1684,
+      "newHeight": 1684,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -8483,8 +8483,8 @@
         "width": 1181,
         "height": 900
       },
-      "referenceHeight": 1620,
-      "newHeight": 1620,
+      "referenceHeight": 1690,
+      "newHeight": 1690,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,
@@ -8507,8 +8507,8 @@
         "width": 1440,
         "height": 900
       },
-      "referenceHeight": 1620,
-      "newHeight": 1620,
+      "referenceHeight": 1690,
+      "newHeight": 1690,
       "heightDelta": 0,
       "diffPixels": 0,
       "diffRatio": 0,

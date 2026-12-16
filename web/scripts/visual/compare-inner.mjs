@@ -16,11 +16,13 @@ import {chromium} from '@playwright/test';
 import pixelmatch from 'pixelmatch';
 import {PNG} from 'pngjs';
 import {
+  prepareContactForm,
   replaceBrand,
   rewriteUrls,
   stripContactEnquiry,
   stripDisclaimers,
   templateForRefPath,
+  updatePrivacyFacts,
 } from '../lib/content-transform.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -66,6 +68,8 @@ function prepareReference() {
     source = stripDisclaimers(source, template);
     if (template === 'contact') source = stripContactEnquiry(source);
     source = rewriteUrls(source, locale, relative);
+    if (template === 'contact') source = prepareContactForm(source);
+    if (template === 'privacy') source = updatePrivacyFacts(source, locale);
     source = source.replace('</head>', '<link rel="stylesheet" href="/__url-compat.css"></head>');
     fs.writeFileSync(file, source);
   }

@@ -7,6 +7,7 @@ import {
   extractBodyClass,
   extractJsonLd,
   extractMain,
+  prepareContactForm,
   replaceBrand,
   rewriteUrls,
   routeFromRefPath,
@@ -15,6 +16,7 @@ import {
   stripContactEnquiry,
   templateForRefPath,
   transformJsonLd,
+  updatePrivacyFacts,
 } from './lib/content-transform.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -57,7 +59,9 @@ for (const locale of locales) {
 
     const main = stripDisclaimers(extractMain(html, refPath), template);
     const contactAdjusted = template === 'contact' ? stripContactEnquiry(main) : main;
-    const rewritten = rewriteUrls(replaceBrand(contactAdjusted), locale, refPath);
+    let rewritten = rewriteUrls(replaceBrand(contactAdjusted), locale, refPath);
+    if (template === 'contact') rewritten = prepareContactForm(rewritten);
+    if (template === 'privacy') rewritten = updatePrivacyFacts(rewritten, locale);
     const h1 = countH1(rewritten);
     if (h1 !== 1) throw new Error(`${refPath}: expected exactly one H1, found ${h1}`);
 

@@ -83,6 +83,28 @@
     "start": "Start automatic slide rotation",
     "pause": "Pause automatic slide rotation"
   },
+  "enquiry": {
+    "submitting": "Sending…",
+    "successTitle": "Thank you — your enquiry has been received.",
+    "successBody": "We usually reply within one business day.",
+    "reference": "Reference",
+    "validationTitle": "Please review the highlighted fields.",
+    "validationBody": "Some details need attention before we can send your enquiry.",
+    "originTitle": "This form is not available from this address.",
+    "originBody": "Please email sales@flaiafood.com or try again from the main website.",
+    "tooLargeTitle": "Your message is too long.",
+    "tooLargeBody": "Please shorten your message and try again.",
+    "mediaTitle": "The form could not be submitted.",
+    "mediaBody": "Please refresh the page and try again.",
+    "rateTitle": "Too many requests.",
+    "rateBody": "Please try again in {seconds} seconds.",
+    "mailTitle": "We could not send your enquiry.",
+    "mailBody": "Please email sales@flaiafood.com and quote reference {reference}.",
+    "networkTitle": "Connection problem.",
+    "networkBody": "Please check your connection and try again.",
+    "genericTitle": "Something went wrong.",
+    "genericBody": "Please try again or email sales@flaiafood.com."
+  },
   "navBreakpoint": 1001,
   "top": "Back to top",
   "copyright": "© 2026 Flaia Food Ingredients"

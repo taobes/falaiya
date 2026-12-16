@@ -240,6 +240,79 @@ export function stripContactEnquiry(html) {
   return output;
 }
 
+const REQUEST_VALUES = ['quotation', 'documents', 'sample', 'guidance'];
+
+const HONEYPOT = `
+              <div class="full" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
+                <label>Website<input name="website" tabindex="-1" autocomplete="off" maxlength="200"></label>
+              </div>`;
+
+const STATUS = `
+              <div class="full">
+                <div id="enquiry-status" class="form-feedback" role="status" aria-live="polite" hidden></div>
+              </div>`;
+
+// D14: wire the reference form to the JSON API without changing its visual DOM.
+export function prepareContactForm(html) {
+  let output = html.replace(
+    /(<form id="enquiry-form"[^>]*action=")[^"]*(")/,
+    '$1/api/enquiry$2',
+  );
+  output = output.replace(
+    /(<select name="request">)([\s\S]*?)(<\/select>)/,
+    (match, open, inner, close) => {
+      let index = 0;
+      const withValues = inner.replace(/<option(?:\s+value="[^"]*")?\s*>/g, () => {
+        const value = REQUEST_VALUES[index] ?? '';
+        index += 1;
+        return `<option value="${value}">`;
+      });
+      return open + withValues + close;
+    },
+  );
+  output = output.replace('</form>', `${HONEYPOT}${STATUS}\n          </form>`);
+  return output;
+}
+
+const PRIVACY_COPY = {
+  en: {
+    oldBody:
+      'The enquiry form prepares an email draft inside your browser. Form entries are not sent to a website server, stored in local storage or placed in an analytics service by this page. If you open the mail link and send the draft, the information is processed by your email provider and the recipient’s email service.',
+    newBody:
+      'The enquiry form sends your entries to this website’s server, which validates them and forwards the enquiry to our sales team by email. The site does not set cookies, store enquiry entries in your browser or send them to an analytics service. Delivery is handled by our email service provider.',
+    oldShare: 'may be included in the prepared email',
+    newShare: 'is submitted with the enquiry',
+    note: 'This notice describes the current enquiry flow and is pending legal review.',
+  },
+  ru: {
+    oldBody:
+      'Форма готовит черновик письма в браузере. Страница не отправляет введённые сведения на сервер сайта, не сохраняет их в локальном хранилище и не передаёт аналитической службе. Если вы откроете почтовую ссылку и отправите черновик, данные будут обработаны вашим почтовым провайдером и почтовой службой получателя.',
+    newBody:
+      'Форма отправляет введённые сведения на сервер сайта, где они проверяются и пересылаются нашей коммерческой команде по электронной почте. Сайт не устанавливает файлы cookie, не сохраняет данные запроса в браузере и не передаёт их аналитическим службам. Доставку выполняет поставщик услуг электронной почты.',
+    oldShare: 'В черновик могут попасть',
+    newShare: 'В запрос могут попасть',
+    note: 'Уведомление описывает текущий порядок обработки запросов и ожидает юридической проверки.',
+  },
+  ar: {
+    oldBody:
+      'تُعد الاستمارة مسودة بريد داخل متصفحك. لا ترسل الصفحة البيانات إلى خادم الموقع ولا تحفظها في التخزين المحلي أو تمررها إلى خدمة تحليلات. إذا فتحت رابط البريد وأرسلت المسودة، فسيعالج المعلومات مزود بريدك وخدمة بريد المستلم.',
+    newBody:
+      'ترسل الاستمارة بياناتك إلى خادم الموقع، حيث تُراجع وتُحال إلى فريق المبيعات عبر البريد الإلكتروني. لا يستخدم الموقع ملفات تعريف الارتباط ولا يحفظ بيانات الاستفسار في المتصفح ولا يمررها إلى خدمة تحليلات. يتولى مزود خدمة البريد الإلكتروني التسليم.',
+    oldShare: 'قد تتضمن المسودة',
+    newShare: 'قد يتضمن الطلب',
+    note: 'يصف هذا الإشعار آلية معالجة الاستفسارات الحالية وهو قيد المراجعة القانونية.',
+  },
+};
+
+// D14: the reference privacy notice still describes a browser mailto draft.
+export function updatePrivacyFacts(html, locale) {
+  const copy = PRIVACY_COPY[locale] ?? PRIVACY_COPY.en;
+  let output = html.split(copy.oldBody).join(copy.newBody);
+  output = output.split(copy.oldShare).join(copy.newShare);
+  output = output.replace('</article>', `  <p class="small-note">${copy.note}</p>\n      </article>`);
+  return output;
+}
+
 export function extractMain(html, refPath) {
   const match = html.match(/<main id="main">([\s\S]*?)<\/main>/);
   if (!match) throw new Error(`Missing <main id="main"> in ${refPath}`);

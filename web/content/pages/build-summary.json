@@ -100,7 +100,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5258,
+    "chars": 5764,
     "jsonLd": 1
   },
   {
@@ -108,7 +108,7 @@
     "key": "privacy",
     "path": "/privacy",
     "template": "privacy",
-    "chars": 1597,
+    "chars": 1679,
     "jsonLd": 1
   },
   {
@@ -316,7 +316,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5389,
+    "chars": 5802,
     "jsonLd": 1
   },
   {
@@ -324,7 +324,7 @@
     "key": "privacy",
     "path": "/privacy",
     "template": "privacy",
-    "chars": 1587,
+    "chars": 1702,
     "jsonLd": 1
   },
   {
@@ -532,7 +532,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5202,
+    "chars": 5615,
     "jsonLd": 1
   },
   {
@@ -540,7 +540,7 @@
     "key": "privacy",
     "path": "/privacy",
     "template": "privacy",
-    "chars": 1368,
+    "chars": 1500,
     "jsonLd": 1
   },
   {
