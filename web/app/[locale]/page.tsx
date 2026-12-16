@@ -19,6 +19,27 @@ const OG_LOCALE: Record<string, string> = {
   ar: 'ar_AR',
 };
 
+const STRUCTURED_DATA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.flaiafood.com/#organization',
+      name: 'Hainan Flaia Industry Co., Ltd.',
+      alternateName: 'Flaia',
+      url: 'https://www.flaiafood.com/',
+      email: 'sales@flaiafood.com',
+    },
+    {
+      '@type': 'WebSite',
+      '@id': 'https://www.flaiafood.com/#website',
+      name: 'Flaia Food Ingredients',
+      url: 'https://www.flaiafood.com/',
+      publisher: {'@id': 'https://www.flaiafood.com/#organization'},
+    },
+  ],
+};
+
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale} = await params;
   const t = await getTranslations({locale});
@@ -64,6 +85,10 @@ export default async function HomePage({params}: Props) {
     <>
       <main id="main" dangerouslySetInnerHTML={{__html: html}} />
       <HomeCarousel locale={locale} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{__html: JSON.stringify(STRUCTURED_DATA)}}
+      />
     </>
   );
 }
