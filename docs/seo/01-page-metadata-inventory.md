@@ -2,9 +2,9 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 版本 | v1.0 |
+| 版本 | v1.1 |
 | 日期 | 2026-12-16 |
-| 依据 | 决策基线 v1（D01/D02/D03/D05/D17/D18）+ 2026-12-16 SEO 决策 |
+| 依据 | 决策基线 v2（D01/D02/D03/D05/D07/D17/D18）+ 2026-12-16 SEO 决策 |
 | 数据源 | `website/`（参考站，只读）逐页 `<head>` 与 `<h1>` 解析；共 88 个 HTML |
 | 目标站 | `https://www.flaiafood.com` |
 | 范围 | 28 页 × 3 语种 = 84 个内容页；另 3 套本地化 404（EN/RU/AR） |
@@ -24,6 +24,7 @@
 - **canonical**：全部自引用、绝对地址、与 URL 列一致；语种根带尾斜杠（`/`、`/ru/`、`/ar/`），其余不带。
 - **hreflang 组**：每页 4 条（`en` / `ru` / `ar` / `x-default→en`）。为免 84×4 行重复，表中只写「组 key」，完整绝对地址见附录 A。84 页三语齐备，无缺译。
 - **`&`**：表中已解码为 `&`；输出 HTML 时由框架转义。
+- **D07 v2（2026-12-16）**：参考站产品与商务数据全部视为已核实，参考站「仅供参考 / 以报价为准」类免责说明全部去掉。已按 `indicative`、`subject to`、`to be confirmed`、`approximate`、`ориентировоч`、`справочн`、`уточня`、`استرشاد`、`تقريب` 等词扫描 88 页的 **title / description / H1 / JSON-LD**，命中 0 处，本清单无需删改（唯一含 `quotation` 的 3 篇博客是内容主题，非免责声明）。正文中的免责措辞见 §7 缺陷 8。
 
 ## 2. 英文内容页（根路径，28 页）
 
@@ -151,6 +152,7 @@
 | hreflang 齐备 | 84/84 均含 en、ru、ar、x-default |
 | 残留 `FALAIYA` 字样 | 0（title / description / H1 已全量替换） |
 | 缺译页面 | 0（上线时三语全量齐备） |
+| 免责声明残留（title / description / H1 / JSON-LD） | 0（D07 v2 扫描） |
 
 长度体检（品牌替换后字符数）：
 
@@ -171,6 +173,7 @@
 5. **品牌图形（D19）**：`og:image`、`logo`、favicon 现沿用参考站 FALAIYA 资产，交付前必须替换为 Flaia 资产；客户提供前用中性占位并在交付说明标注。
 6. **结构化数据缺口**：参考站有 Organization / WebSite / BreadcrumbList / BlogPosting，**无 Product、无 FAQPage**（首页与 11 个产品页存在 FAQ 区块）。补标方案见 02 §4。
 7. **`web/` 待校验**：当前工作区无 `web/`，本文档以 `website/` 为唯一事实源；`web/` 产出后按 §6 逐条回填，差异记入 `04-i18n-url-seo-rules.md` §7。
+8. **正文免责措辞（D07 v2）**：参考站正文有 40 页出现 `Indicative`、`subject to`、`to be confirmed`、`approximate`、`ориентировоч`、`справочн`、`уточня`、`استرشاد`、`تقريب` 等措辞（典型如产品页「Indicative packaging / Indicative shelf life … subject to confirmation」）。这些**不在 title / description / H1 / JSON-LD 中**，故本清单不改；按 D07 v2 应在正文移植阶段删除或改为确定表述，由内容实现方执行，改后需回填本清单的 description 复核。
 
 ## 8. D17 视觉回归取样：12 个关键页（每模板 1 页）
 

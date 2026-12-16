@@ -2,9 +2,9 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 版本 | v1.0 |
+| 版本 | v1.1 |
 | 日期 | 2026-12-16 |
-| 依据 | 决策基线 v1（D01/D02/D05/D09/D11/D15/D18/D19）+ 2026-12-16 SEO 决策 |
+| 依据 | 决策基线 v2（D01/D02/D05/D07/D09/D11/D15/D18/D19）+ 2026-12-16 SEO 决策 |
 | 站点 | `https://www.flaiafood.com`（单域：`/`、`/ru/`、`/ar/`） |
 | 适用 | Next.js App Router（D09），CMS 为 Sanity（D11） |
 | 配套 | `01-page-metadata-inventory.md` 提供 84 页逐页取值 |
@@ -56,8 +56,9 @@
 ### 1.4 Description 规则
 
 - 长度 70–160 字符，单段、两句话结构：**能做什么** + **下一步**（如 "Share your process before selecting a grade."）。
-- 不使用「click here」「learn more」开头，不写感叹号，不写未核实承诺（认证、产能、交期）。
-- 产品页描述不得出现具体规格数值、MOQ、价格（D07）。
+- 不使用「click here」「learn more」开头，不写感叹号；只写参考站已出现的承诺（认证、产能、交期），参考站没有的不新增（D05）。
+- 产品页描述可沿用参考站已发布的规格、MOQ、包装、储存等商务信息（D07 v2），不新增参考站没有的数字。
+- **不写免责声明**：「仅供参考」「以报价为准」「subject to confirmation」「indicative」「ориентировочный」「استرشادي」等一律不进入 title / description / H1（D07 v2）。
 - 每页唯一；不得跨语种复制英文原文（RU/AR 用各自译稿）。
 - 404 与隐私页描述按 `01` §5 / §7 处理，隐私页须在 D14 改写后重写。
 
@@ -201,7 +202,7 @@ Sitemap: https://www.flaiafood.com/sitemap.xml
 | `Organization` | 全站（建议根 layout 一次） | `name` = `Hainan Flaia Industry Co., Ltd.`、`brand` = `Flaia`、`url`、`logo`、`email` = `sales@flaiafood.com`、`telephone`、`address`（沿用参考站：Room 1804, Guanhai Building, Haijingwan Garden, Longhua District / Haikou / Hainan / CN） | `logo` 用 Flaia 资产占位（D19）；`sameAs` 在社媒链接提供前**不输出**（D08） |
 | `WebSite` | 首页 | `name` = `Flaia Food Ingredients`、`url`、`inLanguage` = `["en","ru","ar"]` | 本期**不做** `SearchAction`（站内无搜索） |
 | `BreadcrumbList` | 除首页、404 外全部 | `itemListElement` 至少 2 级 | 层级用当前语种路径；末项不带链接 |
-| `Product` | 11 个产品页 | `name`（牌号 + 本地化化学名）、`brand`、`description`、`category`、`image` | **禁止** `offers`、`price`、`priceCurrency`、`aggregateRating`（D07 未核实）；不写 CAS、纯度、认证 |
+| `Product` | 11 个产品页 | `name`（牌号 + 本地化化学名）、`brand`、`description`、`category`、`image` | 字段只取自参考站公开的产品事实（D07 v2）；参考站未公开单价，故不输出 `offers` / `price` / `priceCurrency`；无评价体系，不输出 `aggregateRating`；不写免责声明 |
 | `FAQPage` | 首页、11 个产品页（有可见 FAQ 的页面） | `mainEntity` 与页面可见问答**逐条一致** | 不得新增页面未展示的问题；不保证富结果（Google 已限制 FAQ 富结果展示） |
 | `BlogPosting` | 3 篇文章 | `headline`、`datePublished`、`dateModified`、`author`（Organization）、`inLanguage`、`mainEntityOfPage` | 日期取参考站 front matter（2026-12-13/14/15） |
 

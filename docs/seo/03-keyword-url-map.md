@@ -2,9 +2,9 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 版本 | v1.0 |
+| 版本 | v1.1 |
 | 日期 | 2026-12-16 |
-| 依据 | 决策基线 v1（D01/D02/D03/D05/D07/D15/D18）+ 2026-12-16 SEO 决策 |
+| 依据 | 决策基线 v2（D01/D02/D03/D05/D07/D15/D18）+ 2026-12-16 SEO 决策 |
 | 站点 | `https://www.flaiafood.com`，英文根路径 + `/ru/` + `/ar/` |
 | 关键词语言 | 英文（主站）；RU/AR 复用同一 URL 结构，关键词随译稿本地化，不另建 URL |
 
@@ -12,7 +12,7 @@
 
 - 本表为**意图地图**，不附搜索量：本期无付费关键词工具授权，GSC/GA4 也未接入（D15）。任何数字都需上线后用 GSC 查询数据校准，**不编造 volume / KD**。
 - 关键词只做白帽：每页 1 个主词 + 2–4 个自然变体，不在 title/description 堆砌，不造桥页。
-- 只使用已核实事实（D07）：**未确认**「自有工厂 / 产能 / 认证」前，不使用 `manufacturer`、`factory`、`halal`、`kosher`、`non-GMO`、`ISO`、`FSSC` 等词作为卖点或关键词。
+- 只使用参考站已发布的事实（D05、D07 v2）：参考站未出现的主体资质（自有工厂、认证）不新增为卖点或关键词；后续新增数据仍需核实后发布。不使用「仅供参考 / 以报价为准」类免责措辞作为页面文案或关键词。
 - RU/AR 不新增独立关键词页；同一 key 复用同一 slug（拉丁字母），避免三套 slug 维护与 hreflang 错配。
 
 ## 1. 产品线关键词地图（11 页）
@@ -50,7 +50,7 @@
 | 首页 | `/` | food emulsifiers | 品牌词 + 品类词；承载全站最强内链 | P0 |
 | 产品列表 | `/products` | food emulsifier product range | 聚合 11 个牌号，作为产品页枢纽 | P0 |
 | 关于 | `/about` | Flaia food ingredients | 品牌词；E-E-A-T 载体（公司、地址、角色） | P1 |
-| 质量与供应 | `/quality` | food emulsifier quality and supply | 只写可核实的流程（规格、文件申请、样品、包装） | P1 |
+| 质量与供应 | `/quality` | food emulsifier quality and supply | 只写参考站已发布的流程（规格、文件申请、样品、包装） | P1 |
 | 联系 | `/contact` | food emulsifier quotation | 询盘合并页（原 enquiry 并入）；含样品 / 文件 / 报价三类入口 | P0 |
 | 博客列表 | `/blog` | food emulsifier guide | 内容枢纽 | P1 |
 | 隐私 | `/privacy` | — | 法务页，不做关键词，`index,follow` 保持（D15 审阅后定） | P2 |
@@ -68,7 +68,7 @@
 | 规划 | 冰淇淋乳化剂怎么选 | 待定 | ice cream emulsifier selection | 问题 |
 | 规划 | 乳化剂询盘里供应商最想知道的 6 件事 | 待定 | emulsifier supplier enquiry | 采购 |
 
-规划文章**未上线**，不得提前写入 sitemap 或内链。上线前需单独过选题与事实核对（D07）。
+规划文章**未上线**，不得提前写入 sitemap 或内链。上线前需单独过选题；新增数据按 D07 v2 核实后发布。
 
 ## 5. 旧 URL → 新 URL 映射（84 条）
 
