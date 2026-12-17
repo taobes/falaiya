@@ -295,6 +295,7 @@ export function renderApplicationGrid(section: Section): string {
     .map((item: Dict) => {
       const placeholder = imageSlot({
         file: item.slotFile,
+        alt: item.slotAlt,
         ariaLabel: item.slotAriaLabel,
         title: item.slotTitle,
         description: item.slotDescription,

@@ -554,6 +554,7 @@ export const applicationHero = sectionV24(
       type: 'object',
       fields: [
         {name: 'file', title: 'Reference file name', type: 'string'},
+        {name: 'alt', title: 'Image alt text', type: 'string'},
         {name: 'ariaLabel', title: 'ARIA label', type: 'string'},
         {name: 'title', title: 'Title', type: 'string'},
         {name: 'description', title: 'Description', type: 'string'},

@@ -186,6 +186,7 @@ function extractApplications(page) {
               href: attr(card, 'href'),
               appClass: cls(card).find((name) => name.startsWith('app-')),
               slotFile: attr(slot, 'data-image-slot'),
+              slotAlt: attr(slot, 'data-alt'),
               slotAriaLabel: attr(placeholder, 'aria-label'),
               slotTitle: text(placeholder.querySelector('.scene-placeholder-title')),
               slotDescription: text(placeholder.querySelector('.scene-placeholder-description')),

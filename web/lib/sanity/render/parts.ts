@@ -79,6 +79,7 @@ export function figure(
 
 export type Placeholder = {
   file?: string;
+  alt?: string;
   ariaLabel?: string;
   title?: string;
   description?: string;
@@ -88,7 +89,12 @@ export type Placeholder = {
 export function imageSlot(placeholder: Placeholder | undefined): string {
   if (!placeholder) return '';
   const label = placeholder.ariaLabel ?? `${placeholder.title ?? ''} image placeholder; photograph to be supplied`;
-  return `<div class="application-image-slot" data-image-slot="${esc(placeholder.file ?? '')}"><div class="scene-placeholder" role="img" aria-label="${esc(
+  return `<div class="application-image-slot"${attrs({
+    'data-image-slot': placeholder.file,
+    // Verbatim alt from the reference slot markup; the client slot component
+    // swaps the placeholder for an <img> and needs it for accessible text.
+    'data-alt': placeholder.alt,
+  })}><div class="scene-placeholder" role="img" aria-label="${esc(
     label,
   )}"><svg viewBox="0 0 64 48" width="52" height="39" aria-hidden="true" focusable="false"><rect x="2" y="2" width="60" height="44" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"></rect><circle cx="45" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="1.5"></circle><path d="M3 37l16-17 15 16 8-8 19 16" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg><span class="scene-placeholder-title">${esc(
     placeholder.title ?? '',

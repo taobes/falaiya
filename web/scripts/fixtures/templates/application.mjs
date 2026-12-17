@@ -21,6 +21,7 @@ function slotOf(scope) {
   if (!slot) return undefined;
   return {
     file: attr(slot, 'data-image-slot'),
+    alt: attr(slot, 'data-alt'),
     ariaLabel: attr(placeholder, 'aria-label'),
     title: text(placeholder.querySelector('.scene-placeholder-title')),
     description: text(placeholder.querySelector('.scene-placeholder-description')),
