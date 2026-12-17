@@ -47,6 +47,7 @@ export const productRangeIndex = sectionV25(
             defineField({name: 'familyRef', title: 'Product family', type: 'reference', to: [{type: 'productFamily'}]}),
             defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
             defineField({name: 'badge', title: 'Badge', type: 'string'}),
+            defineField({name: 'href', title: 'URL', type: 'string'}),
           ],
           preview: {select: {title: 'label', subtitle: 'badge'}},
         },

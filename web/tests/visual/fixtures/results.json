@@ -1,1349 +1,761 @@
 {
-  "generatedAt": "2026-12-17T01:36:11.720Z",
+  "generatedAt": "2026-12-17T02:42:53.326Z",
   "results": [
     {
       "locale": "en",
       "key": "home",
       "path": "/",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 242,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
-        }
-      ],
-      "error": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "about",
       "path": "/about",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 46,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
-        }
-      ],
-      "error": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-bakery",
       "path": "/applications/bakery",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-beverages",
       "path": "/applications/beverages",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-chocolate",
       "path": "/applications/chocolate",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 128,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-dairy",
       "path": "/applications/dairy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-fats",
       "path": "/applications/fats",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "application-noodles",
       "path": "/applications/noodles",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "applications",
       "path": "/applications",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
-        }
-      ],
-      "error": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "blog",
       "path": "/blog",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 56,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
-        }
-      ],
-      "error": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "blog-bakery-emulsifier-evaluation",
       "path": "/blog/bakery-emulsifier-evaluation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 52,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "blog-choosing-food-emulsifiers",
       "path": "/blog/choosing-food-emulsifiers",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 49,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "blog-preparing-an-emulsifier-quotation",
       "path": "/blog/preparing-an-emulsifier-quotation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 47,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "contact",
       "path": "/contact",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 87,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
-        }
-      ],
-      "error": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "privacy",
       "path": "/privacy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 18,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
-        }
-      ],
-      "error": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-citrem",
       "path": "/products/citrem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-csl",
       "path": "/products/csl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-datem",
       "path": "/products/datem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-gml",
       "path": "/products/gml",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-gms",
       "path": "/products/gms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 323,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-lecithin",
       "path": "/products/lecithin",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-pge",
       "path": "/products/pge",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-pgms",
       "path": "/products/pgms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-pgpr",
       "path": "/products/pgpr",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "products",
       "path": "/products",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 308,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
-        }
-      ],
-      "error": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-ssl",
       "path": "/products/ssl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 331,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "product-sugar-esters",
       "path": "/products/sugar-esters",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 319,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "en",
       "key": "quality",
       "path": "/quality",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
-        }
-      ],
-      "error": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "home",
       "path": "/",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 242,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
-        }
-      ],
-      "error": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "about",
       "path": "/about",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 46,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
-        }
-      ],
-      "error": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-bakery",
       "path": "/applications/bakery",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-beverages",
       "path": "/applications/beverages",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-chocolate",
       "path": "/applications/chocolate",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 128,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-dairy",
       "path": "/applications/dairy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-fats",
       "path": "/applications/fats",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "application-noodles",
       "path": "/applications/noodles",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "applications",
       "path": "/applications",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
-        }
-      ],
-      "error": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "blog",
       "path": "/blog",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 56,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
-        }
-      ],
-      "error": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "blog-bakery-emulsifier-evaluation",
       "path": "/blog/bakery-emulsifier-evaluation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 52,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "blog-choosing-food-emulsifiers",
       "path": "/blog/choosing-food-emulsifiers",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 49,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "blog-preparing-an-emulsifier-quotation",
       "path": "/blog/preparing-an-emulsifier-quotation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 47,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "contact",
       "path": "/contact",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 87,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
-        }
-      ],
-      "error": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "privacy",
       "path": "/privacy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 18,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
-        }
-      ],
-      "error": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-citrem",
       "path": "/products/citrem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-csl",
       "path": "/products/csl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-datem",
       "path": "/products/datem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-gml",
       "path": "/products/gml",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-gms",
       "path": "/products/gms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 323,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-lecithin",
       "path": "/products/lecithin",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-pge",
       "path": "/products/pge",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-pgms",
       "path": "/products/pgms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-pgpr",
       "path": "/products/pgpr",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "products",
       "path": "/products",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 308,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
-        }
-      ],
-      "error": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-ssl",
       "path": "/products/ssl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 331,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "product-sugar-esters",
       "path": "/products/sugar-esters",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 319,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ru",
       "key": "quality",
       "path": "/quality",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
-        }
-      ],
-      "error": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "home",
       "path": "/",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 242,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
-        }
-      ],
-      "error": "Renderer blocked (page:home): no v2.5 field set can reproduce /"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "about",
       "path": "/about",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 46,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
-        }
-      ],
-      "error": "Renderer blocked (page:company): no v2.5 field set can reproduce /about"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-bakery",
       "path": "/applications/bakery",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/bakery"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-beverages",
       "path": "/applications/beverages",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/beverages"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-chocolate",
       "path": "/applications/chocolate",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 128,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/chocolate"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-dairy",
       "path": "/applications/dairy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/dairy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-fats",
       "path": "/applications/fats",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 145,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/fats"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "application-noodles",
       "path": "/applications/noodles",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 162,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
-        }
-      ],
-      "error": "Renderer blocked (page:application): no v2.5 field set can reproduce /applications/noodles"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "applications",
       "path": "/applications",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
-        }
-      ],
-      "error": "Renderer blocked (page:applicationIndex): no v2.5 field set can reproduce /applications"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "blog",
       "path": "/blog",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 56,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
-        }
-      ],
-      "error": "Renderer blocked (page:blogIndex): no v2.5 field set can reproduce /blog"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "blog-bakery-emulsifier-evaluation",
       "path": "/blog/bakery-emulsifier-evaluation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 52,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/bakery-emulsifier-evaluation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "blog-choosing-food-emulsifiers",
       "path": "/blog/choosing-food-emulsifiers",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 49,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/choosing-food-emulsifiers"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "blog-preparing-an-emulsifier-quotation",
       "path": "/blog/preparing-an-emulsifier-quotation",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 47,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
-        }
-      ],
-      "error": "Renderer blocked (blogPost): no v2.5 field set can reproduce /blog/preparing-an-emulsifier-quotation"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "contact",
       "path": "/contact",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 87,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
-        }
-      ],
-      "error": "Renderer blocked (page:contact): no v2.5 field set can reproduce /contact"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "privacy",
       "path": "/privacy",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 18,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
-        }
-      ],
-      "error": "Renderer blocked (page:legal): no v2.5 field set can reproduce /privacy"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-citrem",
       "path": "/products/citrem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/citrem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-csl",
       "path": "/products/csl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/csl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-datem",
       "path": "/products/datem",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/datem"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-gml",
       "path": "/products/gml",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gml"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-gms",
       "path": "/products/gms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 323,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/gms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-lecithin",
       "path": "/products/lecithin",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 317,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/lecithin"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-pge",
       "path": "/products/pge",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 329,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pge"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-pgms",
       "path": "/products/pgms",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 327,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgms"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-pgpr",
       "path": "/products/pgpr",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 313,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/pgpr"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "products",
       "path": "/products",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 308,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
-        }
-      ],
-      "error": "Renderer blocked (page:productIndex): no v2.5 field set can reproduce /products"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-ssl",
       "path": "/products/ssl",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 331,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/ssl"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "product-sugar-esters",
       "path": "/products/sugar-esters",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 319,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
-        }
-      ],
-      "error": "Renderer blocked (productCategory): no v2.5 field set can reproduce /products/sugar-esters"
+      "diffs": [],
+      "error": null
     },
     {
       "locale": "ar",
       "key": "quality",
       "path": "/quality",
-      "diffCount": 1,
+      "diffCount": 0,
       "nodeCount": 99,
-      "diffs": [
-        {
-          "path": "render",
-          "kind": "error",
-          "expected": "",
-          "actual": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
-        }
-      ],
-      "error": "Renderer blocked (page:quality): no v2.5 field set can reproduce /quality"
+      "diffs": [],
+      "error": null
     }
   ]
 }

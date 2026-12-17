@@ -47,21 +47,24 @@ export function imageUrl(image: SanityImage | undefined, width?: number, height?
 
 export function dimensions(image: SanityImage | undefined): {width?: number; height?: number} {
   const meta = image?.asset?.metadata?.dimensions;
-  return {width: meta?.width, height: meta?.height};
+  return {
+    width: image?.width ?? meta?.width,
+    height: image?.height ?? meta?.height,
+  };
 }
 
 export function renderImage(
   image: SanityImage | undefined,
-  options: {loading?: 'lazy' | 'eager'; className?: string; alt?: string} = {},
+  options: {loading?: 'lazy' | 'eager'; className?: string; alt?: string; width?: number; height?: number} = {},
 ): string {
   if (!image) return '';
-  const {width, height} = dimensions(image);
+  const size = dimensions(image);
   return `<img${attrs({
     src: imageUrl(image),
     class: options.className,
     loading: options.loading,
-    width,
-    height,
+    width: options.width ?? size.width,
+    height: options.height ?? size.height,
     alt: options.alt ?? image.alt ?? '',
   })}>`;
 }
@@ -128,7 +131,7 @@ function renderSpan(child: Dict, markDefs: Dict[]): string {
     else if (mark === 'em') html = `<em>${html}</em>`;
     else {
       const def = markDefs.find((candidate) => candidate._key === mark);
-      if (def?.href) html = `<a href="${esc(def.href)}">${html}</a>`;
+      if (def?.href) html = `<a${attrs({class: def.class, href: def.href})}>${html}</a>`;
     }
   }
   return html;
@@ -208,6 +211,8 @@ export function renderPortable(body: Dict[] | undefined, options: PortableOption
     paragraphIndex += 1;
     if (style === 'h2') output.push(`<h2>${renderInline(block)}</h2>`);
     else if (style === 'h3') output.push(`<h3>${renderInline(block)}</h3>`);
+    else if (style === 'bodyLarge') output.push(`<p class="body-large">${renderInline(block)}</p>`);
+    else if (style === 'smallNote') output.push(`<p class="small-note">${renderInline(block)}</p>`);
     else
       output.push(
         `<p${attrs({class: paragraphClass ?? options.paragraphClass})}>${renderInline(block)}</p>`,

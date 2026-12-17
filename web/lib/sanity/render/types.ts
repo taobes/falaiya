@@ -11,6 +11,8 @@ export type SanityImage = Dict & {
   asset?: {_ref?: string; metadata?: {dimensions?: {width?: number; height?: number}}};
   alt?: string;
   caption?: string;
+  width?: number;
+  height?: number;
 };
 
 export type RenderBundle = {

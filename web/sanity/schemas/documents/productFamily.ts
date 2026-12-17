@@ -33,6 +33,8 @@ export const productFamily = defineType({
       type: 'string',
       validation: (rule) => rule.required(),
     }),
+    // v2.6: the E-number/identity tag shown on catalog and summary cards.
+    defineField({name: 'identityTag', title: 'Identity tag', type: 'fact'}),
     defineField({
       name: 'media',
       title: 'Media',

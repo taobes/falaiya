@@ -14,6 +14,10 @@ function section(name: string, title: string, fields: ReturnType<typeof defineFi
 export {sectionItem};
 
 export const hero = section('hero', 'Hero', [
+  // v2.6: section-level label and second banner button.
+  defineField({name: 'ariaLabel', title: 'Section ARIA label', type: 'string'}),
+  defineField({name: 'bodyLines', title: 'Body lines', type: 'array', of: [{type: 'string'}]}),
+  defineField({name: 'secondaryCta', title: 'Secondary CTA', type: 'cta'}),
   // v2.5 (addendum 3.1)
   defineField({
     name: 'variant',
@@ -36,6 +40,7 @@ export const hero = section('hero', 'Hero', [
           defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'ariaLabel', title: 'Slide ARIA label', type: 'string'}),
+          defineField({name: 'dotAriaLabel', title: 'Dot ARIA label', type: 'string'}),
         ],
         preview: {select: {title: 'label', media: 'image'}},
       },
@@ -58,6 +63,31 @@ export const hero = section('hero', 'Hero', [
 ]);
 export const pageHeader = section('pageHeader', 'Page header', [
   defineField({name: 'breadcrumbAuto', title: 'Automatic breadcrumb', type: 'boolean', initialValue: true}),
+  // v2.6: three reference header shapes and explicit breadcrumb trail.
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['intro', 'innerBanner'], layout: 'radio'},
+    initialValue: 'intro',
+  }),
+  defineField({
+    name: 'breadcrumbs',
+    title: 'Breadcrumb items',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'pageBreadcrumbItem',
+        fields: [
+          {name: 'label', title: 'Label', type: 'string'},
+          {name: 'href', title: 'URL', type: 'string'},
+        ],
+        preview: {select: {title: 'label', subtitle: 'href'}},
+      },
+    ],
+  }),
+  defineField({name: 'showBreadcrumbs', title: 'Show breadcrumbs', type: 'boolean', initialValue: true}),
 ]);
 export const statsBar = section('statsBar', 'Stats bar', [items(3, 4)]);
 export const featureGrid = section('featureGrid', 'Feature grid', [
@@ -77,10 +107,15 @@ export const splitImageText = section('splitImageText', 'Split image + text', [
     name: 'variant',
     title: 'Variant',
     type: 'string',
-    options: {list: ['default', 'homeCompany'], layout: 'radio'},
+    options: {list: ['default', 'homeCompany', 'aboutSupply', 'qualitySupport'], layout: 'radio'},
     initialValue: 'default',
   }),
   imageWithAlt('secondaryImage', false),
+  // v2.6: reference paragraphs that are not portable-text body (body-large and
+  // the scope note beside a heading).
+  defineField({name: 'leadParagraph', title: 'Lead paragraph', type: 'text', rows: 3}),
+  defineField({name: 'paragraphs', title: 'Paragraphs', type: 'array', of: [{type: 'text'}]}),
+  defineField({name: 'scopeNote', title: 'Scope note', type: 'text', rows: 3}),
 ]);
 export const productGrid = section('productGrid', 'Product grid', [
   defineField({
@@ -99,9 +134,18 @@ export const productGrid = section('productGrid', 'Product grid', [
     name: 'variant',
     title: 'Variant',
     type: 'string',
-    options: {list: ['cards', 'catalog'], layout: 'radio'},
+    options: {list: ['cards', 'catalog', 'homeFeatured'], layout: 'radio'},
     initialValue: 'cards',
   }),
+  // v2.6: headings, card labels, and empty state for the three grid shapes.
+  defineField({name: 'title', title: 'Title', type: 'string'}),
+  defineField({name: 'summary', title: 'Summary', type: 'text', rows: 2}),
+  defineField({name: 'emptyTitle', title: 'Empty title', type: 'string'}),
+  defineField({name: 'emptyBody', title: 'Empty body', type: 'text', rows: 2}),
+  defineField({name: 'emptyCta', title: 'Empty CTA label', type: 'string'}),
+  defineField({name: 'viewLabel', title: 'Card view label', type: 'string'}),
+  defineField({name: 'cardCtaLabel', title: 'Card enquiry label', type: 'string'}),
+  defineField({name: 'metaLabel', title: 'Card meta label', type: 'string'}),
   defineField({
     name: 'directory',
     title: 'Directory',
@@ -122,6 +166,7 @@ export const productGrid = section('productGrid', 'Product grid', [
               {name: 'familyRef', title: 'Product family', type: 'reference', to: [{type: 'productFamily'}]},
               {name: 'label', title: 'Label', type: 'string'},
               {name: 'badge', title: 'Badge', type: 'string'},
+              {name: 'href', title: 'URL', type: 'string'},
             ],
           },
         ],
@@ -138,6 +183,21 @@ export const productGrid = section('productGrid', 'Product grid', [
       {name: 'applicationLabel', title: 'Application label', type: 'string'},
       {name: 'allApplicationsLabel', title: 'All applications label', type: 'string'},
       {name: 'resetLabel', title: 'Reset label', type: 'string'},
+      {
+        name: 'options',
+        title: 'Application options',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'catalogApplicationOption',
+            fields: [
+              {name: 'value', title: 'Value', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+            ],
+          },
+        ],
+      },
     ],
   }),
   defineField({name: 'resultCountLabel', title: 'Result count label', type: 'string'}),
@@ -178,9 +238,17 @@ export const gallery = section('gallery', 'Gallery', [
         ],
       },
     ],
-    validation: (rule) => rule.min(3).max(12),
+    validation: (rule) => rule.min(2).max(12),
   }),
   defineField({name: 'layout', title: 'Layout', type: 'string', options: {list: ['grid', 'carousel']}}),
+  // v2.6: the about/quality pages use a two-figure row.
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['grid', 'two'], layout: 'radio'},
+    initialValue: 'grid',
+  }),
 ]);
 export const processSteps = section('processSteps', 'Process steps', [items(3, 6)]);
 export const certBadges = section('certBadges', 'Certification badges', [items(1, 8)]);
@@ -189,7 +257,27 @@ export const logoWall = section('logoWall', 'Logo wall', [
   items(4, 12),
   defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [4, 5, 6]}}),
 ]);
-export const richText = section('richText', 'Rich text');
+export const richText = section('richText', 'Rich text', [
+  // v2.6: reference containers: editorial article, content-grid column.
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['default', 'editorial', 'contentGrid'], layout: 'radio'},
+    initialValue: 'default',
+  }),
+  defineField({name: 'scopeNote', title: 'Scope note', type: 'text', rows: 3}),
+  defineField({name: 'table', title: 'Table', type: 'richTable'}),
+  defineField({
+    name: 'listClass',
+    title: 'List style',
+    type: 'string',
+    options: {list: ['default', 'benefit'], layout: 'radio'},
+    initialValue: 'default',
+  }),
+  // v2.6: reference legal article removes the default section top padding.
+  defineField({name: 'flushTop', title: 'Remove top padding', type: 'boolean', initialValue: false}),
+]);
 export const faqAccordion = section('faqAccordion', 'FAQ accordion', [
   items(3, 12),
   // v2.5 (addendum 3.3)
@@ -212,6 +300,13 @@ export const blogTeaser = section('blogTeaser', 'Blog teaser', [
     type: 'string',
     options: {list: ['default', 'homeBand'], layout: 'radio'},
     initialValue: 'default',
+  }),
+  defineField({name: 'readMoreLabel', title: 'Read more label', type: 'string'}),
+  defineField({
+    name: 'posts',
+    title: 'Posts',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'blogPost'}]}],
   }),
 ]);
 export const enquiryForm = section('enquiryForm', 'Enquiry form', [

@@ -86,7 +86,7 @@ export const ALLOWED_SECTIONS: Record<string, string[]> = {
   ],
   company: ['pageHeader', 'richText', 'splitImageText', 'statsBar', 'ctaBanner', 'certBadges', 'gallery', 'applicationPoints'],
   productIndex: ['pageHeader', 'productGrid', 'categoryGrid', 'featureGrid', 'ctaBanner'],
-  applicationIndex: ['pageHeader', 'categoryGrid', 'featureGrid', 'ctaBanner'],
+  applicationIndex: ['pageHeader', 'categoryGrid', 'featureGrid', 'ctaBanner', 'applicationGrid'],
   application: [
     'applicationHero',
     'applicationIntroVisual',
@@ -98,7 +98,7 @@ export const ALLOWED_SECTIONS: Record<string, string[]> = {
     'productGrid',
     'ctaBanner',
   ],
-  quality: ['pageHeader', 'richText', 'certBadges', 'gallery', 'ctaBanner'],
+  quality: ['pageHeader', 'richText', 'certBadges', 'gallery', 'ctaBanner', 'documentList'],
   blogIndex: ['pageHeader', 'blogLayout', 'blogSidebar', 'blogCategories', 'blogList', 'richText'],
   contact: ['pageHeader', 'contactAside', 'contactGrid', 'enquiryForm', 'socialBlock', 'faqAccordion'],
   legal: ['pageHeader', 'richText', 'ctaBanner'],
@@ -120,6 +120,7 @@ export const PRODUCT_CATEGORY_SECTIONS = [
   'richText',
   'faqAccordion',
   'ctaBanner',
+  'anchorNav',
 ];
 
 export function validateSectionTypes(sections: unknown, pageType: string): true | string {

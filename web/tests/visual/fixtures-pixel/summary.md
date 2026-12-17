@@ -1,0 +1,93 @@
+# Sanity fixture render: pixel parity
+
+Generated: 2026-12-17T02:51:57.358Z
+Cases: 252 (28 pages x 3 locales x 3 viewports)
+Pages with pixel diff: 0
+Render errors: 0
+
+| Locale | Page | Max pixel diff | Max height delta |
+| --- | --- | ---: | ---: |
+| en | about | 0 | 0 |
+| en | application-bakery | 0 | 0 |
+| en | application-beverages | 0 | 0 |
+| en | application-chocolate | 0 | 0 |
+| en | application-dairy | 0 | 0 |
+| en | application-fats | 0 | 0 |
+| en | application-noodles | 0 | 0 |
+| en | applications | 0 | 0 |
+| en | blog | 0 | 0 |
+| en | blog-bakery-emulsifier-evaluation | 0 | 0 |
+| en | blog-choosing-food-emulsifiers | 0 | 0 |
+| en | blog-preparing-an-emulsifier-quotation | 0 | 0 |
+| en | contact | 0 | 0 |
+| en | home | 0 | 0 |
+| en | privacy | 0 | 0 |
+| en | product-citrem | 0 | 0 |
+| en | product-csl | 0 | 0 |
+| en | product-datem | 0 | 0 |
+| en | product-gml | 0 | 0 |
+| en | product-gms | 0 | 0 |
+| en | product-lecithin | 0 | 0 |
+| en | product-pge | 0 | 0 |
+| en | product-pgms | 0 | 0 |
+| en | product-pgpr | 0 | 0 |
+| en | product-ssl | 0 | 0 |
+| en | product-sugar-esters | 0 | 0 |
+| en | products | 0 | 0 |
+| en | quality | 0 | 0 |
+| ru | about | 0 | 0 |
+| ru | application-bakery | 0 | 0 |
+| ru | application-beverages | 0 | 0 |
+| ru | application-chocolate | 0 | 0 |
+| ru | application-dairy | 0 | 0 |
+| ru | application-fats | 0 | 0 |
+| ru | application-noodles | 0 | 0 |
+| ru | applications | 0 | 0 |
+| ru | blog | 0 | 0 |
+| ru | blog-bakery-emulsifier-evaluation | 0 | 0 |
+| ru | blog-choosing-food-emulsifiers | 0 | 0 |
+| ru | blog-preparing-an-emulsifier-quotation | 0 | 0 |
+| ru | contact | 0 | 0 |
+| ru | home | 0 | 0 |
+| ru | privacy | 0 | 0 |
+| ru | product-citrem | 0 | 0 |
+| ru | product-csl | 0 | 0 |
+| ru | product-datem | 0 | 0 |
+| ru | product-gml | 0 | 0 |
+| ru | product-gms | 0 | 0 |
+| ru | product-lecithin | 0 | 0 |
+| ru | product-pge | 0 | 0 |
+| ru | product-pgms | 0 | 0 |
+| ru | product-pgpr | 0 | 0 |
+| ru | product-ssl | 0 | 0 |
+| ru | product-sugar-esters | 0 | 0 |
+| ru | products | 0 | 0 |
+| ru | quality | 0 | 0 |
+| ar | about | 0 | 0 |
+| ar | application-bakery | 0 | 0 |
+| ar | application-beverages | 0 | 0 |
+| ar | application-chocolate | 0 | 0 |
+| ar | application-dairy | 0 | 0 |
+| ar | application-fats | 0 | 0 |
+| ar | application-noodles | 0 | 0 |
+| ar | applications | 0 | 0 |
+| ar | blog | 0 | 0 |
+| ar | blog-bakery-emulsifier-evaluation | 0 | 0 |
+| ar | blog-choosing-food-emulsifiers | 0 | 0 |
+| ar | blog-preparing-an-emulsifier-quotation | 0 | 0 |
+| ar | contact | 0 | 0 |
+| ar | home | 0 | 0 |
+| ar | privacy | 0 | 0 |
+| ar | product-citrem | 0 | 0 |
+| ar | product-csl | 0 | 0 |
+| ar | product-datem | 0 | 0 |
+| ar | product-gml | 0 | 0 |
+| ar | product-gms | 0 | 0 |
+| ar | product-lecithin | 0 | 0 |
+| ar | product-pge | 0 | 0 |
+| ar | product-pgms | 0 | 0 |
+| ar | product-pgpr | 0 | 0 |
+| ar | product-ssl | 0 | 0 |
+| ar | product-sugar-esters | 0 | 0 |
+| ar | products | 0 | 0 |
+| ar | quality | 0 | 0 |

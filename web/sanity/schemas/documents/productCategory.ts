@@ -32,6 +32,22 @@ export const productCategory = defineType({
       validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
     }),
     defineField({name: 'parentKey', title: 'Parent key', type: 'string'}),
+    // v2.6: explicit Home / Products / <name> trail.
+    defineField({
+      name: 'breadcrumbs',
+      title: 'Breadcrumb items',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          name: 'categoryBreadcrumbItem',
+          fields: [
+            {name: 'label', title: 'Label', type: 'string'},
+            {name: 'href', title: 'URL', type: 'string'},
+          ],
+        },
+      ],
+    }),
     defineField({name: 'intro', title: 'Intro', type: 'array', of: [{type: 'block'}]}),
     defineField({
       name: 'familyKeys',

@@ -45,6 +45,20 @@ export const familyMenu = sectionV24('familyMenu', 'Family menu', [
         fields: [
           familyRef(),
           defineField({name: 'labelOverride', title: 'Label override', type: 'string'}),
+          // v2.6: direct family links have no children and need their own ARIA label.
+          defineField({
+            name: 'display',
+            title: 'Display',
+            type: 'string',
+            options: {list: ['group', 'direct'], layout: 'radio'},
+            initialValue: 'group',
+          }),
+          defineField({name: 'ariaLabel', title: 'ARIA label', type: 'string'}),
+          defineField({name: 'href', title: 'URL (direct items)', type: 'string'}),
+          defineField({name: 'title', title: 'Direct link title', type: 'string'}),
+          defineField({name: 'countAriaLabel', title: 'Count ARIA label', type: 'string'}),
+          defineField({name: 'familyKey', title: 'Family key', type: 'string'}),
+          defineField({name: 'open', title: 'Open by default', type: 'boolean', initialValue: false}),
           defineField({
             name: 'children',
             title: 'Children (one level)',
@@ -69,6 +83,10 @@ export const familyMenu = sectionV24('familyMenu', 'Family menu', [
   }),
   defineField({name: 'activeKey', title: 'Active key', type: 'string'}),
   defineField({name: 'sticky', title: 'Sticky', type: 'boolean', initialValue: false}),
+  // v2.6: the same menu renders as a mobile <details> or a sidebar <nav>.
+  defineField({name: 'variant', title: 'Variant', type: 'string', options: {list: ['sidebar', 'mobile'], layout: 'radio'}, initialValue: 'sidebar'}),
+  defineField({name: 'summaryLabel', title: 'Mobile summary label', type: 'string'}),
+  defineField({name: 'ariaLabel', title: 'Navigation ARIA label', type: 'string'}),
 ]);
 
 export const rangeSidebar = sectionV24(
@@ -114,6 +132,9 @@ export const rangeSidebar = sectionV24(
 );
 
 export const sidebarContact = sectionV24('sidebarContact', 'Sidebar contact', [
+  // v2.6: catalog/product sidebars render a compact button-only variant.
+  defineField({name: 'variant', title: 'Variant', type: 'string', options: {list: ['full', 'compact'], layout: 'radio'}, initialValue: 'full'}),
+  defineField({name: 'body', title: 'Body', type: 'text', rows: 2}),
   defineField({name: 'personName', title: 'Person name', type: 'string'}),
   defineField({name: 'personRole', title: 'Person role', type: 'string'}),
   defineField({
@@ -168,6 +189,76 @@ export const productSummaryGrid = sectionV24('productSummaryGrid', 'Product summ
   }),
   defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
   defineField({name: 'emptyText', title: 'Empty text', type: 'string'}),
+  // v2.6: the product summary block on every product category page.
+  defineField({
+    name: 'media',
+    title: 'Main image',
+    type: 'image',
+    options: {hotspot: true},
+    fields: [
+      {name: 'alt', title: 'Alt text', type: 'string'},
+      {name: 'caption', title: 'Caption', type: 'string'},
+      {name: 'width', title: 'Width', type: 'number'},
+      {name: 'height', title: 'Height', type: 'number'},
+    ],
+  }),
+  defineField({name: 'brandLabel', title: 'Brand label', type: 'string'}),
+  defineField({name: 'fullName', title: 'Full product name', type: 'string'}),
+  defineField({name: 'identityTag', title: 'Identity tag', type: 'string'}),
+  defineField({name: 'focus', title: 'Selection focus', type: 'text', rows: 2}),
+  defineField({
+    name: 'facts',
+    title: 'Selection facts',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'summaryFact',
+        fields: [
+          {name: 'label', title: 'Label', type: 'string'},
+          {name: 'value', title: 'Value', type: 'string'},
+          {
+            name: 'links',
+            title: 'Links',
+            type: 'array',
+            of: [
+              {
+                type: 'object',
+                name: 'summaryFactLink',
+                fields: [
+                  {name: 'label', title: 'Label', type: 'string'},
+                  {name: 'href', title: 'URL', type: 'string'},
+                ],
+              },
+            ],
+          },
+        ],
+        preview: {select: {title: 'label', subtitle: 'value'}},
+      },
+    ],
+  }),
+  defineField({name: 'primaryCta', title: 'Primary CTA', type: 'cta'}),
+  defineField({name: 'secondaryCta', title: 'Secondary CTA', type: 'cta'}),
+  defineField({
+    name: 'shortcuts',
+    title: 'Gallery shortcuts',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'summaryShortcut',
+        fields: [
+          {name: 'href', title: 'URL', type: 'string'},
+          {name: 'ariaLabel', title: 'ARIA label', type: 'string'},
+          {name: 'image', title: 'Image', type: 'image', fields: [{name: 'alt', title: 'Alt text', type: 'string'}]},
+          {name: 'width', title: 'Width', type: 'number'},
+          {name: 'height', title: 'Height', type: 'number'},
+        ],
+        preview: {select: {title: 'ariaLabel'}},
+      },
+    ],
+  }),
+  defineField({name: 'galleryCta', title: 'Gallery link', type: 'cta'}),
 ]);
 
 export const productSelectionFacts = sectionV24('productSelectionFacts', 'Product selection facts', [
@@ -219,6 +310,9 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
         fields: [
           defineField({name: 'groupKey', title: 'Group key', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'groupLabel', title: 'Group label', type: 'string', validation: (rule) => rule.required()}),
+          // v2.6: per-group table label and note in the reference markup.
+          defineField({name: 'ariaLabel', title: 'Table ARIA label', type: 'string'}),
+          defineField({name: 'note', title: 'Note', type: 'text', rows: 2}),
           defineField({
             name: 'columns',
             title: 'Columns',
@@ -255,6 +349,7 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
   }),
   defineField({name: 'showUnit', title: 'Show unit', type: 'boolean', initialValue: true}),
   defineField({name: 'note', title: 'Note', type: 'text', rows: 2}),
+  defineField({name: 'headingLevel', title: 'Group heading level', type: 'string', options: {list: ['h2', 'h3']}, initialValue: 'h3'}),
   // v2.5 (addendum 5)
   defineField({
     name: 'variant',
@@ -296,6 +391,8 @@ export const applicationTable = sectionV24('applicationTable', 'Application tabl
     ],
   }),
   defineField({name: 'showDosageUnit', title: 'Show dosage unit', type: 'boolean', initialValue: true}),
+  // v2.6: the reference table has an h3 subheading and a region label.
+  defineField({name: 'ariaLabel', title: 'Table ARIA label', type: 'string'}),
   // v2.5 (addendum 5)
   defineField({name: 'intro', title: 'Intro', type: 'text', rows: 2}),
   defineField({
@@ -325,6 +422,19 @@ export const documentTable = sectionV24('documentTable', 'Document table', [
     options: {list: ['file', 'link'], layout: 'radio'},
     initialValue: 'file',
   }),
+  // v2.6: intro paragraph and region label around the document table.
+  defineField({name: 'intro', title: 'Intro', type: 'text', rows: 2}),
+  defineField({name: 'ariaLabel', title: 'Table ARIA label', type: 'string'}),
+  defineField({
+    name: 'columns',
+    title: 'Column labels',
+    type: 'object',
+    fields: [
+      {name: 'documentLabel', title: 'Document column', type: 'string'},
+      {name: 'purposeLabel', title: 'Purpose column', type: 'string'},
+      {name: 'enquiryLabel', title: 'Enquiry column', type: 'string'},
+    ],
+  }),
   defineField({
     name: 'rows',
     title: 'Rows',
@@ -343,6 +453,7 @@ export const documentTable = sectionV24('documentTable', 'Document table', [
             validation: (rule) => rule.required(),
           }),
           defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'purpose', title: 'Purpose', type: 'text', rows: 2}),
           defineField({
             name: 'file',
             title: 'File',
@@ -366,7 +477,7 @@ export const ingredientGallery = sectionV24('ingredientGallery', 'Ingredient gal
     name: 'images',
     title: 'Images',
     type: 'array',
-    validation: (rule) => rule.required().min(3).max(12),
+    validation: (rule) => rule.required().min(1).max(12),
     of: [
       {
         type: 'object',
@@ -390,6 +501,8 @@ export const ingredientGallery = sectionV24('ingredientGallery', 'Ingredient gal
     options: {list: ['grid', 'single'], layout: 'radio'},
     initialValue: 'grid',
   }),
+  // v2.6: gallery region label for the product Images section.
+  defineField({name: 'ariaLabel', title: 'Region ARIA label', type: 'string'}),
 ]);
 
 export const relatedProducts = sectionV24('relatedProducts', 'Related products', [
@@ -404,6 +517,9 @@ export const relatedProducts = sectionV24('relatedProducts', 'Related products',
   defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
   // v2.5 (addendum 5)
   defineField({name: 'intro', title: 'Intro', type: 'string'}),
+  // v2.6: the reference "Full product range" action and per-card label.
+  defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
+  defineField({name: 'viewLabel', title: 'Card view label', type: 'string'}),
 ]);
 
 /* ------------------------------------------------------------------ */
@@ -422,7 +538,19 @@ export const applicationHero = sectionV24(
       type: 'image',
       options: {hotspot: true},
       fields: [defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()})],
-      validation: (rule) => rule.required(),
+    }),
+    // v2.6: D08 placeholder keeps the reference scene slot when no photo exists.
+    defineField({
+      name: 'placeholder',
+      title: 'Image placeholder',
+      type: 'object',
+      fields: [
+        {name: 'file', title: 'Reference file name', type: 'string'},
+        {name: 'ariaLabel', title: 'ARIA label', type: 'string'},
+        {name: 'title', title: 'Title', type: 'string'},
+        {name: 'description', title: 'Description', type: 'string'},
+        {name: 'note', title: 'Note', type: 'string'},
+      ],
     }),
     defineField({name: 'overlayOpacity', title: 'Overlay opacity', type: 'number', validation: (rule) => rule.min(0).max(80)}),
     defineField({name: 'breadcrumbAuto', title: 'Automatic breadcrumb', type: 'boolean', initialValue: true}),
@@ -486,6 +614,9 @@ export const applicationImageSlot = sectionV24(
 );
 
 export const applicationPoints = sectionV24('applicationPoints', 'Application points', [
+  // v2.6: about uses numbered spans; application pages use a section wrapper.
+  defineField({name: 'numbered', title: 'Numbered', type: 'boolean', initialValue: false}),
+  defineField({name: 'showHeading', title: 'Show section heading', type: 'boolean', initialValue: false}),
   defineField({
     name: 'items',
     title: 'Points',
@@ -497,6 +628,7 @@ export const applicationPoints = sectionV24('applicationPoints', 'Application po
         name: 'applicationPoint',
         fields: [
           defineField({name: 'icon', title: 'Icon', type: 'string'}),
+          defineField({name: 'index', title: 'Index label', type: 'string'}),
           defineField({name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'description', title: 'Description', type: 'text', rows: 2, validation: (rule) => rule.required()}),
         ],
@@ -559,6 +691,7 @@ export const applicationPoints = sectionV24('applicationPoints', 'Application po
 ]);
 
 export const applicationSelection = sectionV24('applicationSelection', 'Application selection', [
+  defineField({name: 'headingLevel', title: 'Heading level', type: 'string', options: {list: ['h2', 'h3']}, initialValue: 'h3'}),
   defineField({name: 'intro', title: 'Intro', type: 'text', rows: 2}),
   defineField({
     name: 'families',
@@ -593,6 +726,8 @@ export const briefPanel = sectionV24(
   'briefPanel',
   'Brief panel',
   [
+    defineField({name: 'headingLevel', title: 'Heading level', type: 'string', options: {list: ['h2', 'h3']}, initialValue: 'h3'}),
+    defineField({name: 'ctaArrow', title: 'CTA arrow', type: 'boolean', initialValue: true}),
     defineField({name: 'body', title: 'Body', type: 'text', rows: 2}),
     defineField({name: 'ctaLabel', title: 'CTA label', type: 'string', validation: (rule) => rule.required()}),
     defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
@@ -606,6 +741,7 @@ export const briefPanel = sectionV24(
 );
 
 export const numberRow = sectionV24('numberRow', 'Number row', [
+  defineField({name: 'headingLevel', title: 'Heading level', type: 'string', options: {list: ['h2', 'h3']}, initialValue: 'h2'}),
   // v2.5 (addendum 6): `process` renders span + h3 + p steps.
   defineField({
     name: 'variant',
@@ -685,6 +821,7 @@ export const blogSidebar = sectionV24('blogSidebar', 'Blog sidebar', [
 ]);
 
 export const blogCategories = sectionV24('blogCategories', 'Blog categories', [
+  defineField({name: 'ariaLabel', title: 'Group ARIA label', type: 'string'}),
   defineField({
     name: 'items',
     title: 'Categories',
@@ -706,6 +843,10 @@ export const blogCategories = sectionV24('blogCategories', 'Blog categories', [
 ]);
 
 export const blogList = sectionV24('blogList', 'Blog list', [
+  // v2.6: list heading, result count text and per-item action label.
+  defineField({name: 'title', title: 'Title', type: 'string'}),
+  defineField({name: 'countLabel', title: 'Count label', type: 'string'}),
+  defineField({name: 'readMoreLabel', title: 'Read more label', type: 'string'}),
   defineField({name: 'pageSize', title: 'Page size', type: 'number', validation: (rule) => rule.min(6).max(12)}),
   defineField({name: 'sort', title: 'Sort', type: 'string', options: {list: ['newest', 'oldest']}}),
   defineField({name: 'showExcerpt', title: 'Show excerpt', type: 'boolean', initialValue: true}),
@@ -883,6 +1024,10 @@ export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
       },
       {name: 'smallNote', title: 'Small note', type: 'text', rows: 2},
       {name: 'mapEmbedUrl', title: 'Map embed URL', type: 'url'},
+      // v2.6: the reference address uses explicit <br> lines.
+      {name: 'addressLines', title: 'Address lines', type: 'array', of: [{type: 'string'}]},
+      {name: 'socialDataKey', title: 'Social block data key', type: 'string'},
+      {name: 'emailDisplay', title: 'Email link label', type: 'string'},
     ],
   }),
   defineField({
@@ -940,6 +1085,40 @@ export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
       {name: 'consentLabel', title: 'Consent label', type: 'text', rows: 3},
       {name: 'consentHref', title: 'Consent link URL', type: 'string'},
       {name: 'formNote', title: 'Form note', type: 'string'},
+      // v2.6: per-field labels/placeholders, submit label and consent sentence.
+      {
+        name: 'fieldDefinitions',
+        title: 'Field definitions',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'contactFieldDefinition',
+            fields: [
+              {name: 'key', title: 'Field key', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+              {name: 'placeholder', title: 'Placeholder', type: 'string'},
+              {name: 'type', title: 'Input type', type: 'string'},
+              {name: 'required', title: 'Required', type: 'boolean'},
+              {name: 'full', title: 'Full width', type: 'boolean'},
+              {name: 'rows', title: 'Textarea rows', type: 'number'},
+              {name: 'optionsKey', title: 'Options list', type: 'string'},
+              {name: 'emptyOption', title: 'Add empty option', type: 'boolean'},
+              {name: 'autocomplete', title: 'Autocomplete token', type: 'string'},
+              {name: 'maxlength', title: 'Max length', type: 'number'},
+              {name: 'tabindex', title: 'Tab index', type: 'number'},
+            ],
+          },
+        ],
+      },
+      {name: 'submitLabel', title: 'Submit label', type: 'string'},
+      {name: 'submitArrow', title: 'Submit arrow', type: 'boolean', initialValue: true},
+      {name: 'emptyOptionLabel', title: 'Empty option label', type: 'string'},
+      {name: 'consentBefore', title: 'Consent text before link', type: 'string'},
+      {name: 'consentLinkLabel', title: 'Consent link label', type: 'string'},
+      {name: 'consentAfter', title: 'Consent text after link', type: 'string'},
+      {name: 'honeypotLabel', title: 'Honeypot label', type: 'string'},
+      {name: 'statusId', title: 'Status element ID', type: 'string'},
       {name: 'responsePromise', title: 'Response promise', type: 'string'},
       {name: 'successInline', title: 'Inline success', type: 'boolean'},
     ],

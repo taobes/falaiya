@@ -1,6 +1,6 @@
 # Inner pages visual + DOM baseline
 
-Generated: 2026-12-17T01:45:13.427Z
+Generated: 2026-12-17T02:47:37.908Z
 New site: http://127.0.0.1:3100
 Cases: 420 (28 pages × 3 locales × 5 viewports)
 Pages with pixel diff: 0

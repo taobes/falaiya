@@ -27,6 +27,8 @@ export const portableBody = defineField({
       type: 'block',
       styles: [
         {title: 'Normal', value: 'normal'},
+        {title: 'Body large', value: 'bodyLarge'},
+        {title: 'Small note', value: 'smallNote'},
         {title: 'H2', value: 'h2'},
         {title: 'H3', value: 'h3'},
       ],
@@ -71,6 +73,24 @@ export function sectionBase(options: {headingRequired?: boolean; headingMax?: nu
       type: 'text',
       rows: 2,
       validation: (rule) => rule.max(240).warning(),
+    }),
+    // v2.6: optional line arrays preserve the reference <br> breaks without
+    // introducing raw HTML.
+    defineField({
+      name: 'headingLines',
+      title: 'Heading lines',
+      type: 'array',
+      of: [{type: 'string'}],
+      description: 'When set, each item renders on its own line (<br>) instead of the single-line heading.',
+      validation: (rule) => rule.max(4),
+    }),
+    defineField({
+      name: 'subheadingLines',
+      title: 'Subheading lines',
+      type: 'array',
+      of: [{type: 'string'}],
+      description: 'When set, each item renders on its own line (<br>) instead of the single-line subheading.',
+      validation: (rule) => rule.max(4),
     }),
     defineField({
       name: 'background',

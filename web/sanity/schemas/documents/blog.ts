@@ -31,6 +31,22 @@ export const blogPost = defineType({
       validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
     }),
     defineField({name: 'excerpt', title: 'Excerpt', type: 'text', rows: 3, validation: (rule) => rule.min(40).max(200).warning()}),
+    // v2.6: breadcrumb trail above the article (Home / Blog / Category).
+    defineField({
+      name: 'breadcrumbs',
+      title: 'Breadcrumb items',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          name: 'blogBreadcrumbItem',
+          fields: [
+            {name: 'label', title: 'Label', type: 'string'},
+            {name: 'href', title: 'URL', type: 'string'},
+          ],
+        },
+      ],
+    }),
     defineField({
       name: 'coverImage',
       title: 'Cover image',
@@ -94,6 +110,7 @@ export const blogPost = defineType({
       fields: [
         defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
         defineField({name: 'heading', title: 'Heading', type: 'string'}),
+        defineField({name: 'ariaLabel', title: 'Navigation ARIA label', type: 'string'}),
       ],
     }),
     defineField({
@@ -110,6 +127,7 @@ export const blogPost = defineType({
         }),
         defineField({name: 'relatedApplicationHeading', title: 'Related application heading', type: 'string'}),
         defineField({name: 'relatedApplication', title: 'Related application', type: 'string'}),
+        defineField({name: 'relatedApplicationHref', title: 'Related application URL', type: 'string'}),
         defineField({name: 'moreArticlesHeading', title: 'More articles heading', type: 'string'}),
         defineField({
           name: 'moreArticles',

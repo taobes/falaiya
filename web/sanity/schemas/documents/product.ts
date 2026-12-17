@@ -40,6 +40,22 @@ export const product = defineType({
       rows: 3,
       validation: (rule) => rule.required().min(20).max(200).warning('Aim for 20–200 characters.'),
     }),
+    // v2.6: localized card labels used by the catalog, home and application grids.
+    defineField({
+      name: 'catalog',
+      title: 'Catalog card',
+      type: 'object',
+      fields: [
+        {name: 'fullLabel', title: 'Full label', type: 'string'},
+        {name: 'form', title: 'Physical form', type: 'string'},
+        {name: 'focus', title: 'Selection focus', type: 'string'},
+        {name: 'imageCaption', title: 'Image caption', type: 'string'},
+        {name: 'metaLabel', title: 'Meta label', type: 'string'},
+        {name: 'searchText', title: 'Search text', type: 'string'},
+        {name: 'viewAriaLabel', title: 'View link ARIA label', type: 'string'},
+        {name: 'contactHref', title: 'Enquiry URL', type: 'string'},
+      ],
+    }),
     defineField({
       name: 'description',
       title: 'Description',
