@@ -1,6 +1,6 @@
 import {defineField, defineType} from 'sanity';
 import {LANGUAGE_OPTIONS, PAGE_TYPE_OPTIONS, validateSectionTypes, validateSlug} from '../lib/validation';
-import {sectionTypes} from '../objects/sections';
+import {allSectionTypes} from '../objects/section-registry';
 
 export const page = defineType({
   name: 'page',
@@ -68,7 +68,7 @@ export const page = defineType({
       name: 'sections',
       title: 'Sections',
       type: 'array',
-      of: sectionTypes.map((type) => ({type: type.name})),
+      of: allSectionTypes.map((type) => ({type: type.name})),
       validation: (rule) =>
         rule.required().min(1).custom((value, context) => validateSectionTypes(value, String(context.document?.pageType ?? ''))),
       group: 'content',

@@ -1,0 +1,730 @@
+import {defineField, defineType} from 'sanity';
+import {sectionBase} from './section-shared';
+
+/**
+ * v2.4 pageSection variants (spec 2.11). These are additional object types
+ * under the existing `pageSection` umbrella — no new top-level document types.
+ */
+function sectionV24(
+  name: string,
+  title: string,
+  fields: ReturnType<typeof defineField>[],
+  options: {headingRequired?: boolean; headingMax?: number} = {},
+) {
+  return defineType({
+    name,
+    title,
+    type: 'object',
+    fields: [...sectionBase(options), ...fields],
+    preview: {select: {title: 'heading', subtitle: 'eyebrow'}},
+  });
+}
+
+const familyRef = (name = 'familyRef', title = 'Product family') =>
+  defineField({name, title, type: 'reference', to: [{type: 'productFamily'}]});
+
+const linkChoice = [
+  defineField({name: 'familyRef', title: 'Product family', type: 'reference', to: [{type: 'productFamily'}]}),
+  defineField({name: 'href', title: 'URL', type: 'url'}),
+];
+
+/* ------------------------------------------------------------------ */
+/* 2.11.1 Product category blocks                                      */
+/* ------------------------------------------------------------------ */
+
+export const familyMenu = sectionV24('familyMenu', 'Family menu', [
+  defineField({
+    name: 'items',
+    title: 'Family groups',
+    type: 'array',
+    validation: (rule) => rule.required().min(1),
+    of: [
+      {
+        type: 'object',
+        name: 'familyMenuItem',
+        fields: [
+          familyRef(),
+          defineField({name: 'labelOverride', title: 'Label override', type: 'string'}),
+          defineField({
+            name: 'children',
+            title: 'Children (one level)',
+            type: 'array',
+            of: [
+              {
+                type: 'object',
+                name: 'familyMenuChild',
+                fields: [
+                  familyRef(),
+                  defineField({name: 'labelOverride', title: 'Label override', type: 'string'}),
+                  defineField({name: 'href', title: 'URL', type: 'url'}),
+                ],
+              },
+            ],
+            validation: (rule) => rule.max(12),
+          }),
+        ],
+        preview: {select: {title: 'labelOverride'}},
+      },
+    ],
+  }),
+  defineField({name: 'activeKey', title: 'Active key', type: 'string'}),
+  defineField({name: 'sticky', title: 'Sticky', type: 'boolean', initialValue: false}),
+]);
+
+export const rangeSidebar = sectionV24(
+  'rangeSidebar',
+  'Range sidebar',
+  [
+    defineField({
+      name: 'groups',
+      title: 'Groups',
+      type: 'array',
+      validation: (rule) => rule.required().min(1).max(8),
+      of: [
+        {
+          type: 'object',
+          name: 'rangeGroup',
+          fields: [
+            defineField({name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()}),
+            defineField({
+              name: 'links',
+              title: 'Links',
+              type: 'array',
+              validation: (rule) => rule.required().min(1).max(12),
+              of: [
+                {
+                  type: 'object',
+                  name: 'rangeLink',
+                  fields: [
+                    defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+                    ...linkChoice,
+                  ],
+                  preview: {select: {title: 'label'}},
+                },
+              ],
+            }),
+          ],
+          preview: {select: {title: 'title'}},
+        },
+      ],
+    }),
+    defineField({name: 'collapsible', title: 'Collapsible', type: 'boolean', initialValue: false}),
+    defineField({name: 'defaultOpenKeys', title: 'Default open keys', type: 'array', of: [{type: 'string'}]}),
+  ],
+);
+
+export const sidebarContact = sectionV24('sidebarContact', 'Sidebar contact', [
+  defineField({name: 'personName', title: 'Person name', type: 'string'}),
+  defineField({name: 'personRole', title: 'Person role', type: 'string'}),
+  defineField({
+    name: 'avatar',
+    title: 'Avatar',
+    type: 'image',
+    options: {hotspot: true},
+    fields: [{name: 'alt', type: 'string', title: 'Alt text'}],
+  }),
+  defineField({name: 'email', title: 'Email', type: 'string'}),
+  defineField({name: 'phone', title: 'Phone', type: 'string'}),
+  defineField({name: 'whatsapp', title: 'WhatsApp', type: 'string'}),
+  defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+  defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
+  defineField({
+    name: 'fallbackToSiteSettings',
+    title: 'Fallback to site settings',
+    type: 'boolean',
+    initialValue: true,
+  }),
+]);
+
+export const productSummaryGrid = sectionV24('productSummaryGrid', 'Product summary grid', [
+  defineField({
+    name: 'source',
+    title: 'Source',
+    type: 'string',
+    options: {list: ['auto', 'manual'], layout: 'radio'},
+    initialValue: 'auto',
+    validation: (rule) => rule.required(),
+  }),
+  defineField({
+    name: 'families',
+    title: 'Families',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+    validation: (rule) =>
+      rule.max(24).custom((value, context) => {
+        if (context.document?.source === 'manual' && (!Array.isArray(value) || value.length < 2)) {
+          return 'Select at least two families when the source is manual.';
+        }
+        return true;
+      }),
+  }),
+  defineField({
+    name: 'showFields',
+    title: 'Show fields',
+    type: 'array',
+    of: [{type: 'string'}],
+    options: {list: ['image', 'model', 'grade', 'moq', 'cert']},
+    initialValue: ['image', 'model', 'grade', 'moq', 'cert'],
+  }),
+  defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
+  defineField({name: 'emptyText', title: 'Empty text', type: 'string'}),
+]);
+
+export const productSelectionFacts = sectionV24('productSelectionFacts', 'Product selection facts', [
+  defineField({
+    name: 'items',
+    title: 'Facts',
+    type: 'array',
+    validation: (rule) => rule.required().min(3).max(8),
+    of: [
+      {
+        type: 'object',
+        name: 'selectionFact',
+        fields: [
+          defineField({name: 'factLabel', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'factValue', title: 'Value', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'note', title: 'Note', type: 'string'}),
+        ],
+        preview: {select: {title: 'factLabel', subtitle: 'factValue'}},
+      },
+    ],
+  }),
+  defineField({name: 'layout', title: 'Layout', type: 'string', options: {list: ['list', 'grid']}}),
+]);
+
+export const specGroups = sectionV24('specGroups', 'Spec groups', [
+  defineField({
+    name: 'source',
+    title: 'Source',
+    type: 'string',
+    options: {list: ['auto', 'manual'], layout: 'radio'},
+    initialValue: 'auto',
+    validation: (rule) => rule.required(),
+  }),
+  defineField({
+    name: 'familyRefs',
+    title: 'Product families',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+    validation: (rule) => rule.max(24),
+  }),
+  defineField({
+    name: 'groups',
+    title: 'Manual groups',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'specGroup',
+        fields: [
+          defineField({name: 'groupKey', title: 'Group key', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'groupLabel', title: 'Group label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({
+            name: 'columns',
+            title: 'Columns',
+            type: 'array',
+            validation: (rule) => rule.min(2).max(8),
+            of: [
+              {
+                type: 'object',
+                name: 'specColumn',
+                fields: [
+                  defineField({name: 'key', title: 'Key', type: 'string', validation: (rule) => rule.required()}),
+                  defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+                ],
+                preview: {select: {title: 'label'}},
+              },
+            ],
+          }),
+          defineField({
+            name: 'rows',
+            title: 'Rows',
+            type: 'array',
+            of: [
+              {
+                type: 'object',
+                name: 'specRow',
+                fields: [defineField({name: 'cells', title: 'Cells', type: 'array', of: [{type: 'string'}]})],
+              },
+            ],
+          }),
+        ],
+        preview: {select: {title: 'groupLabel'}},
+      },
+    ],
+  }),
+  defineField({name: 'showUnit', title: 'Show unit', type: 'boolean', initialValue: true}),
+  defineField({name: 'note', title: 'Note', type: 'text', rows: 2}),
+]);
+
+export const applicationTable = sectionV24('applicationTable', 'Application table', [
+  defineField({
+    name: 'columns',
+    title: 'Column labels',
+    type: 'object',
+    fields: [
+      defineField({name: 'industryLabel', title: 'Industry column', type: 'string', validation: (rule) => rule.required()}),
+      defineField({name: 'dosage', title: 'Dosage column', type: 'string'}),
+      defineField({name: 'functionLabel', title: 'Function column', type: 'string', validation: (rule) => rule.required()}),
+    ],
+  }),
+  defineField({
+    name: 'rows',
+    title: 'Rows',
+    type: 'array',
+    validation: (rule) => rule.min(1).max(20),
+    of: [
+      {
+        type: 'object',
+        name: 'applicationRow',
+        fields: [
+          defineField({name: 'industryKey', title: 'Industry key', type: 'string'}),
+          defineField({name: 'industryLabel', title: 'Industry label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'dosage', title: 'Dosage', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'functionLabel', title: 'Function label', type: 'string', validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'industryLabel', subtitle: 'functionLabel'}},
+      },
+    ],
+  }),
+  defineField({name: 'showDosageUnit', title: 'Show dosage unit', type: 'boolean', initialValue: true}),
+]);
+
+export const documentTable = sectionV24('documentTable', 'Document table', [
+  defineField({
+    name: 'rows',
+    title: 'Rows',
+    type: 'array',
+    validation: (rule) => rule.min(1).max(12),
+    of: [
+      {
+        type: 'object',
+        name: 'documentRow',
+        fields: [
+          defineField({
+            name: 'docType',
+            title: 'Document type',
+            type: 'string',
+            options: {list: ['TDS', 'MSDS', 'Spec', 'COA', 'Brochure']},
+            validation: (rule) => rule.required(),
+          }),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({
+            name: 'file',
+            title: 'File',
+            type: 'file',
+            options: {accept: 'application/pdf'},
+            validation: (rule) => rule.required(),
+          }),
+          defineField({name: 'fileMeta', title: 'File meta', type: 'string'}),
+          defineField({name: 'requiresLogin', title: 'Requires login', type: 'boolean', initialValue: false}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'docType'}},
+      },
+    ],
+  }),
+]);
+
+export const ingredientGallery = sectionV24('ingredientGallery', 'Ingredient gallery', [
+  defineField({
+    name: 'images',
+    title: 'Images',
+    type: 'array',
+    validation: (rule) => rule.required().min(3).max(12),
+    of: [
+      {
+        type: 'object',
+        name: 'galleryImage',
+        fields: [
+          defineField({name: 'image', title: 'Image', type: 'image', options: {hotspot: true}}),
+          defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'caption', title: 'Caption', type: 'string'}),
+        ],
+        preview: {select: {title: 'caption', media: 'image'}},
+      },
+    ],
+  }),
+  defineField({name: 'layout', title: 'Layout', type: 'string', options: {list: ['grid', 'masonry', 'slider']}}),
+  defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
+]);
+
+export const relatedProducts = sectionV24('relatedProducts', 'Related products', [
+  defineField({
+    name: 'families',
+    title: 'Families',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+    validation: (rule) => rule.required().min(2).max(8),
+  }),
+  defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
+  defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+]);
+
+/* ------------------------------------------------------------------ */
+/* 2.11.2 Application blocks                                           */
+/* ------------------------------------------------------------------ */
+
+export const applicationHero = sectionV24(
+  'applicationHero',
+  'Application hero',
+  [
+    defineField({name: 'kicker', title: 'Kicker', type: 'string'}),
+    defineField({name: 'subtitle', title: 'Subtitle', type: 'text', rows: 2}),
+    defineField({
+      name: 'image',
+      title: 'Image',
+      type: 'image',
+      options: {hotspot: true},
+      fields: [defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()})],
+      validation: (rule) => rule.required(),
+    }),
+    defineField({name: 'overlayOpacity', title: 'Overlay opacity', type: 'number', validation: (rule) => rule.min(0).max(80)}),
+    defineField({name: 'breadcrumbAuto', title: 'Automatic breadcrumb', type: 'boolean', initialValue: true}),
+  ],
+  {headingRequired: true},
+);
+
+export const applicationIntroVisual = sectionV24('applicationIntroVisual', 'Application intro visual', [
+  defineField({
+    name: 'body',
+    title: 'Body',
+    type: 'array',
+    of: [{type: 'block', styles: [{title: 'Normal', value: 'normal'}, {title: 'H2', value: 'h2'}, {title: 'H3', value: 'h3'}], lists: [{title: 'Bullet', value: 'bullet'}], marks: {decorators: [{title: 'Strong', value: 'strong'}, {title: 'Italic', value: 'em'}]}}],
+    validation: (rule) => rule.required(),
+  }),
+  defineField({
+    name: 'image',
+    title: 'Image',
+    type: 'image',
+    options: {hotspot: true},
+    fields: [{name: 'alt', type: 'string', title: 'Alt text'}],
+  }),
+  defineField({name: 'imagePosition', title: 'Image position', type: 'string', options: {list: ['left', 'right']}}),
+  defineField({name: 'caption', title: 'Caption', type: 'string'}),
+]);
+
+export const applicationImageSlot = sectionV24(
+  'applicationImageSlot',
+  'Application image slot',
+  [
+    defineField({
+      name: 'image',
+      title: 'Image',
+      type: 'image',
+      options: {hotspot: true},
+      validation: (rule) => rule.required(),
+    }),
+    defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
+    defineField({name: 'caption', title: 'Caption', type: 'string'}),
+    defineField({name: 'ratio', title: 'Ratio', type: 'string', options: {list: ['16:9', '4:3', '1:1']}}),
+    defineField({name: 'lazy', title: 'Lazy load', type: 'boolean', initialValue: true}),
+  ],
+);
+
+export const applicationPoints = sectionV24('applicationPoints', 'Application points', [
+  defineField({
+    name: 'items',
+    title: 'Points',
+    type: 'array',
+    validation: (rule) => rule.required().min(3).max(8),
+    of: [
+      {
+        type: 'object',
+        name: 'applicationPoint',
+        fields: [
+          defineField({name: 'icon', title: 'Icon', type: 'string'}),
+          defineField({name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'description', title: 'Description', type: 'text', rows: 2, validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'title'}},
+      },
+    ],
+  }),
+]);
+
+export const applicationSelection = sectionV24('applicationSelection', 'Application selection', [
+  defineField({name: 'intro', title: 'Intro', type: 'text', rows: 2}),
+  defineField({
+    name: 'families',
+    title: 'Families',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+    validation: (rule) => rule.max(6),
+  }),
+  defineField({
+    name: 'criteria',
+    title: 'Criteria',
+    type: 'array',
+    validation: (rule) => rule.min(1).max(5),
+    of: [
+      {
+        type: 'object',
+        name: 'selectionCriterion',
+        fields: [
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'description', title: 'Description', type: 'string'}),
+        ],
+        preview: {select: {title: 'label'}},
+      },
+    ],
+  }),
+  defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+]);
+
+export const briefPanel = sectionV24(
+  'briefPanel',
+  'Brief panel',
+  [
+    defineField({name: 'body', title: 'Body', type: 'text', rows: 2}),
+    defineField({name: 'ctaLabel', title: 'CTA label', type: 'string', validation: (rule) => rule.required()}),
+    defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
+    defineField({name: 'emailFallback', title: 'Email fallback', type: 'string'}),
+    defineField({name: 'showFormAnchor', title: 'Show form anchor', type: 'boolean', initialValue: true}),
+  ],
+  {headingRequired: true},
+);
+
+export const numberRow = sectionV24('numberRow', 'Number row', [
+  defineField({
+    name: 'items',
+    title: 'Items',
+    type: 'array',
+    validation: (rule) => rule.required().min(2).max(4),
+    of: [
+      {
+        type: 'object',
+        name: 'numberRowItem',
+        fields: [
+          defineField({name: 'value', title: 'Value', type: 'number', validation: (rule) => rule.required()}),
+          defineField({name: 'suffix', title: 'Suffix', type: 'string'}),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'value'}},
+      },
+    ],
+  }),
+  defineField({name: 'note', title: 'Note', type: 'string'}),
+]);
+
+/* ------------------------------------------------------------------ */
+/* 2.11.3 Blog blocks                                                  */
+/* ------------------------------------------------------------------ */
+
+export const blogLayout = sectionV24(
+  'blogLayout',
+  'Blog layout',
+  [
+    defineField({
+      name: 'layout',
+      title: 'Layout',
+      type: 'string',
+      options: {list: ['withSidebar', 'full'], layout: 'radio'},
+      initialValue: 'withSidebar',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({name: 'sidebarPosition', title: 'Sidebar position', type: 'string', options: {list: ['right', 'left']}, initialValue: 'right'}),
+    defineField({name: 'gap', title: 'Gap', type: 'string', options: {list: ['sm', 'md', 'lg']}}),
+  ],
+);
+
+export const blogSidebar = sectionV24('blogSidebar', 'Blog sidebar', [
+  defineField({name: 'sticky', title: 'Sticky', type: 'boolean', initialValue: true}),
+  defineField({
+    name: 'blocks',
+    title: 'Blocks',
+    type: 'array',
+    of: [{type: 'string'}],
+    options: {list: ['blogCategories', 'blogFilterList', 'ctaBanner', 'newsletter']},
+    validation: (rule) => rule.required().min(1).max(4),
+  }),
+]);
+
+export const blogCategories = sectionV24('blogCategories', 'Blog categories', [
+  defineField({
+    name: 'items',
+    title: 'Categories',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'blogCategoryItem',
+        fields: [
+          defineField({name: 'categoryKey', title: 'Category key', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'label'}},
+      },
+    ],
+  }),
+  defineField({name: 'showCounts', title: 'Show counts', type: 'boolean', initialValue: true}),
+  defineField({name: 'activeStyle', title: 'Active style', type: 'string', options: {list: ['underline', 'pill']}}),
+]);
+
+export const blogList = sectionV24('blogList', 'Blog list', [
+  defineField({name: 'pageSize', title: 'Page size', type: 'number', validation: (rule) => rule.min(6).max(12)}),
+  defineField({name: 'sort', title: 'Sort', type: 'string', options: {list: ['newest', 'oldest']}}),
+  defineField({name: 'showExcerpt', title: 'Show excerpt', type: 'boolean', initialValue: true}),
+  defineField({name: 'showMeta', title: 'Show meta', type: 'boolean', initialValue: true}),
+  defineField({name: 'emptyTitle', title: 'Empty title', type: 'string', validation: (rule) => rule.required()}),
+  defineField({name: 'emptyBody', title: 'Empty body', type: 'text', rows: 2}),
+  defineField({
+    name: 'emptyCta',
+    title: 'Empty CTA',
+    type: 'object',
+    fields: [
+      defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+      defineField({name: 'href', title: 'URL', type: 'string'}),
+    ],
+  }),
+  defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [1, 2, 3]}}),
+]);
+
+export const blogFilterList = sectionV24('blogFilterList', 'Blog filter list', [
+  defineField({
+    name: 'filters',
+    title: 'Filters',
+    type: 'array',
+    validation: (rule) => rule.max(3),
+    of: [
+      {
+        type: 'object',
+        name: 'blogFilter',
+        fields: [
+          defineField({name: 'type', title: 'Type', type: 'string', options: {list: ['category', 'year', 'tag']}}),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'type'}},
+      },
+    ],
+  }),
+  defineField({name: 'showSearch', title: 'Show search', type: 'boolean', initialValue: false}),
+  defineField({name: 'searchPlaceholder', title: 'Search placeholder', type: 'string'}),
+  defineField({name: 'resultCountTpl', title: 'Result count template', type: 'string'}),
+]);
+
+export const articleMeta = defineType({
+  name: 'articleMeta',
+  title: 'Article meta',
+  type: 'object',
+  fields: [
+    defineField({name: 'showAuthor', title: 'Show author', type: 'boolean', initialValue: true}),
+    defineField({name: 'showDate', title: 'Show date', type: 'boolean', initialValue: true}),
+    defineField({name: 'showReadingTime', title: 'Show reading time', type: 'boolean', initialValue: false}),
+    defineField({name: 'showCategory', title: 'Show category', type: 'boolean', initialValue: true}),
+    defineField({name: 'bylineOverride', title: 'Byline override', type: 'string'}),
+  ],
+});
+
+/* ------------------------------------------------------------------ */
+/* 2.11.4 Contact blocks                                               */
+/* ------------------------------------------------------------------ */
+
+export const contactAside = sectionV24('contactAside', 'Contact aside', [
+  defineField({name: 'body', title: 'Body', type: 'text', rows: 2}),
+  defineField({name: 'hours', title: 'Hours', type: 'string'}),
+  defineField({name: 'address', title: 'Address', type: 'text', rows: 3}),
+  defineField({name: 'mapEmbedUrl', title: 'Map embed URL', type: 'url'}),
+  defineField({
+    name: 'channels',
+    title: 'Channels',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'contactAsideChannel',
+        fields: [
+          defineField({name: 'type', title: 'Type', type: 'string', options: {list: ['email', 'phone', 'whatsapp', 'wechat']}}),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'value', title: 'Value', type: 'string'}),
+          defineField({name: 'href', title: 'URL', type: 'string'}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'value'}},
+      },
+    ],
+  }),
+]);
+
+export const socialBlock = sectionV24('socialBlock', 'Social block', [
+  defineField({
+    name: 'items',
+    title: 'Social links',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'socialItem',
+        fields: [
+          defineField({
+            name: 'platform',
+            title: 'Platform',
+            type: 'string',
+            options: {list: ['linkedin', 'facebook', 'instagram', 'youtube', 'x', 'wechat', 'whatsapp']},
+          }),
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'url', title: 'URL', type: 'url'}),
+          defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'platform'}},
+      },
+    ],
+  }),
+  defineField({name: 'iconStyle', title: 'Icon style', type: 'string', options: {list: ['outline', 'solid']}}),
+]);
+
+export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
+  defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [1, 2, 3]}}),
+  defineField({
+    name: 'items',
+    title: 'Items',
+    type: 'array',
+    validation: (rule) => rule.required().min(1).max(6),
+    of: [
+      {
+        type: 'object',
+        name: 'contactGridItem',
+        fields: [
+          defineField({name: 'icon', title: 'Icon', type: 'string'}),
+          defineField({name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()}),
+          defineField({
+            name: 'lines',
+            title: 'Lines',
+            type: 'array',
+            of: [{type: 'string'}],
+            validation: (rule) => rule.required().min(1).max(4),
+          }),
+          defineField({name: 'href', title: 'URL', type: 'string'}),
+        ],
+        preview: {select: {title: 'title'}},
+      },
+    ],
+  }),
+  defineField({name: 'showAddressBlock', title: 'Show address block', type: 'boolean', initialValue: true}),
+]);
+
+export const sectionTypesV24 = [
+  familyMenu,
+  rangeSidebar,
+  sidebarContact,
+  productSummaryGrid,
+  productSelectionFacts,
+  specGroups,
+  applicationTable,
+  documentTable,
+  ingredientGallery,
+  relatedProducts,
+  applicationHero,
+  applicationIntroVisual,
+  applicationImageSlot,
+  applicationPoints,
+  applicationSelection,
+  briefPanel,
+  numberRow,
+  blogLayout,
+  blogSidebar,
+  blogCategories,
+  blogList,
+  blogFilterList,
+  contactAside,
+  socialBlock,
+  contactGrid,
+];

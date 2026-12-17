@@ -84,11 +84,27 @@ export const ALLOWED_SECTIONS: Record<string, string[]> = {
   application: ['pageHeader', 'richText', 'splitImageText', 'productGrid', 'ctaBanner'],
   quality: ['pageHeader', 'richText', 'certBadges', 'gallery', 'ctaBanner'],
   blogIndex: ['pageHeader', 'blogTeaser', 'richText'],
-  contact: ['pageHeader', 'contactChannels', 'enquiryForm', 'faqAccordion'],
+  contact: ['pageHeader', 'contactAside', 'contactGrid', 'enquiryForm', 'socialBlock', 'faqAccordion'],
   legal: ['pageHeader', 'richText', 'ctaBanner'],
 };
 
-export const PRODUCT_CATEGORY_SECTIONS = ['productGrid', 'richText', 'ctaBanner', 'faqAccordion'];
+/** T04 whitelist: spec 2.11.1 — the 10 new blocks plus the 4 retained blocks. */
+export const PRODUCT_CATEGORY_SECTIONS = [
+  'familyMenu',
+  'rangeSidebar',
+  'sidebarContact',
+  'productSummaryGrid',
+  'productSelectionFacts',
+  'specGroups',
+  'applicationTable',
+  'documentTable',
+  'ingredientGallery',
+  'relatedProducts',
+  'productGrid',
+  'richText',
+  'faqAccordion',
+  'ctaBanner',
+];
 
 export function validateSectionTypes(sections: unknown, pageType: string): true | string {
   const allowed = ALLOWED_SECTIONS[pageType];

@@ -80,6 +80,89 @@ export const product = defineType({
     }),
     defineField({name: 'applications', title: 'Applications', type: 'array', of: [{type: 'string'}], validation: (rule) => rule.max(8)}),
     defineField({
+      name: 'specGroupLabels',
+      title: 'Spec group labels',
+      type: 'array',
+      description: 'Translations for family.specGroups (spec 2.12).',
+      of: [
+        {
+          type: 'object',
+          name: 'specGroupLabel',
+          fields: [
+            defineField({name: 'groupKey', title: 'Group key', type: 'string', validation: (rule) => rule.required()}),
+            defineField({name: 'groupLabel', title: 'Group label', type: 'string', validation: (rule) => rule.required()}),
+            defineField({
+              name: 'columns',
+              title: 'Columns',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  name: 'specGroupColumn',
+                  fields: [
+                    defineField({name: 'key', title: 'Key', type: 'string'}),
+                    defineField({name: 'label', title: 'Label', type: 'string'}),
+                  ],
+                },
+              ],
+            }),
+          ],
+          preview: {select: {title: 'groupLabel', subtitle: 'groupKey'}},
+        },
+      ],
+    }),
+    defineField({
+      name: 'applicationLabels',
+      title: 'Application labels',
+      type: 'array',
+      description: 'Translations for family.applicationUses (spec 2.12).',
+      of: [
+        {
+          type: 'object',
+          name: 'applicationLabel',
+          fields: [
+            defineField({name: 'industryKey', title: 'Industry key', type: 'string', validation: (rule) => rule.required()}),
+            defineField({name: 'industryLabel', title: 'Industry label', type: 'string'}),
+            defineField({name: 'functionLabel', title: 'Function label', type: 'string'}),
+          ],
+          preview: {select: {title: 'industryLabel', subtitle: 'industryKey'}},
+        },
+      ],
+    }),
+    defineField({
+      name: 'fileLabels',
+      title: 'File labels',
+      type: 'array',
+      description: 'Translations for family.files (spec 2.12).',
+      of: [
+        {
+          type: 'object',
+          name: 'fileLabel',
+          fields: [
+            defineField({name: 'docType', title: 'Document type', type: 'string'}),
+            defineField({name: 'label', title: 'Label', type: 'string'}),
+            defineField({name: 'fileMeta', title: 'File meta', type: 'string'}),
+          ],
+        },
+      ],
+    }),
+    defineField({
+      name: 'galleryCaptions',
+      title: 'Gallery captions',
+      type: 'array',
+      description: 'Translations for family.gallery (spec 2.12).',
+      of: [
+        {
+          type: 'object',
+          name: 'galleryCaption',
+          fields: [
+            defineField({name: 'imageIndex', title: 'Image index', type: 'number', validation: (rule) => rule.required().integer().min(0)}),
+            defineField({name: 'caption', title: 'Caption', type: 'string'}),
+          ],
+        },
+      ],
+    }),
+    defineField({
       name: 'mediaAlt',
       title: 'Media alt text',
       type: 'array',

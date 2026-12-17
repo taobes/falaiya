@@ -1,81 +1,5 @@
 import {defineField, defineType} from 'sanity';
-
-const imageWithAlt = (name = 'image') =>
-  defineField({
-    name,
-    title: 'Image',
-    type: 'image',
-    options: {hotspot: true},
-    fields: [
-      defineField({
-        name: 'alt',
-        title: 'Alt text',
-        type: 'string',
-        validation: (rule) => rule.required(),
-      }),
-    ],
-  });
-
-const portableBody = defineField({
-  name: 'body',
-  title: 'Body',
-  type: 'array',
-  of: [
-    {
-      type: 'block',
-      styles: [
-        {title: 'Normal', value: 'normal'},
-        {title: 'H2', value: 'h2'},
-        {title: 'H3', value: 'h3'},
-      ],
-      lists: [
-        {title: 'Bullet', value: 'bullet'},
-        {title: 'Numbered', value: 'number'},
-      ],
-      marks: {
-        decorators: [
-          {title: 'Strong', value: 'strong'},
-          {title: 'Italic', value: 'em'},
-        ],
-        annotations: [{type: 'link', name: 'link', title: 'Link'}],
-      },
-    },
-    {type: 'image', options: {hotspot: true}, fields: [{name: 'alt', type: 'string', title: 'Alt text'}]},
-  ],
-});
-
-const commonFields = [
-  defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
-  defineField({name: 'anchorId', title: 'Anchor ID', type: 'slug'}),
-  defineField({name: 'eyebrow', title: 'Eyebrow', type: 'string', validation: (rule) => rule.max(40).warning()}),
-  defineField({name: 'heading', title: 'Heading', type: 'string', validation: (rule) => rule.max(90).warning()}),
-  defineField({name: 'subheading', title: 'Subheading', type: 'text', rows: 2, validation: (rule) => rule.max(240).warning()}),
-  portableBody,
-  imageWithAlt(),
-  defineField({name: 'cta', title: 'CTA', type: 'cta'}),
-];
-
-export const sectionItem = defineType({
-  name: 'sectionItem',
-  title: 'Section item',
-  type: 'object',
-  fields: [
-    defineField({name: 'title', title: 'Title', type: 'string'}),
-    defineField({name: 'description', title: 'Description', type: 'text', rows: 2}),
-    defineField({name: 'value', title: 'Value', type: 'string'}),
-    defineField({name: 'suffix', title: 'Suffix', type: 'string'}),
-    defineField({name: 'label', title: 'Label', type: 'string'}),
-    defineField({name: 'quote', title: 'Quote', type: 'text', rows: 2}),
-    defineField({name: 'author', title: 'Author', type: 'string'}),
-    defineField({name: 'company', title: 'Company', type: 'string'}),
-    defineField({name: 'country', title: 'Country', type: 'string'}),
-    defineField({name: 'question', title: 'Question', type: 'string'}),
-    defineField({name: 'answer', title: 'Answer', type: 'text', rows: 2}),
-    defineField({name: 'name', title: 'Name', type: 'string'}),
-    defineField({name: 'image', title: 'Image', type: 'image', fields: [{name: 'alt', type: 'string', title: 'Alt text'}]}),
-    defineField({name: 'url', title: 'URL', type: 'url'}),
-  ],
-});
+import {commonFields, items, sectionItem} from './section-shared';
 
 function section(name: string, title: string, fields: ReturnType<typeof defineField>[] = []) {
   return defineType({
@@ -87,14 +11,7 @@ function section(name: string, title: string, fields: ReturnType<typeof defineFi
   });
 }
 
-const items = (min: number, max: number) =>
-  defineField({
-    name: 'items',
-    title: 'Items',
-    type: 'array',
-    of: [{type: 'sectionItem'}],
-    validation: (rule) => rule.min(min).max(max),
-  });
+export {sectionItem};
 
 export const hero = section('hero', 'Hero');
 export const pageHeader = section('pageHeader', 'Page header', [
@@ -160,8 +77,43 @@ export const blogTeaser = section('blogTeaser', 'Blog teaser', [
   defineField({name: 'categoryKey', title: 'Category key', type: 'string'}),
 ]);
 export const enquiryForm = section('enquiryForm', 'Enquiry form', [
-  defineField({name: 'consentText', title: 'Consent text', type: 'text', rows: 3, validation: (rule) => rule.required()}),
-  defineField({name: 'fields', title: 'Field configuration', type: 'object', fields: [{name: 'note', title: 'Note', type: 'text'}]}),
+  defineField({name: 'consentText', title: 'Consent text (v2.3)', type: 'text', rows: 3}),
+  defineField({
+    name: 'fields',
+    title: 'Fields',
+    type: 'array',
+    of: [{type: 'string'}],
+    options: {list: ['name', 'company', 'email', 'phone', 'country', 'productInterest', 'quantity', 'message']},
+    initialValue: ['name', 'company', 'email', 'phone', 'country', 'productInterest', 'quantity', 'message'],
+  }),
+  defineField({name: 'requireCompany', title: 'Require company', type: 'boolean', initialValue: false}),
+  defineField({
+    name: 'countrySource',
+    title: 'Country source',
+    type: 'string',
+    options: {list: ['select', 'text'], layout: 'radio'},
+    initialValue: 'text',
+  }),
+  defineField({
+    name: 'consentLabel',
+    title: 'Consent label',
+    type: 'text',
+    rows: 3,
+    validation: (rule) => rule.required(),
+  }),
+  defineField({name: 'formNote', title: 'Form note', type: 'text', rows: 2}),
+  defineField({name: 'responsePromise', title: 'Response promise', type: 'string'}),
+  defineField({name: 'successInline', title: 'Inline success', type: 'boolean', initialValue: true}),
+  defineField({
+    name: 'errorMessages',
+    title: 'Error messages',
+    type: 'object',
+    fields: [
+      {name: 'required', title: 'Required', type: 'localizedTextRequired'},
+      {name: 'email', title: 'Email', type: 'localizedTextRequired'},
+      {name: 'server', title: 'Server', type: 'localizedTextRequired'},
+    ],
+  }),
 ]);
 export const contactChannels = section('contactChannels', 'Contact channels', [
   defineField({name: 'channels', title: 'Channels', type: 'array', of: [{type: 'sectionItem'}], validation: (rule) => rule.min(1)}),

@@ -65,6 +65,98 @@ export const productFamily = defineType({
       ],
       validation: (rule) => rule.required().min(3),
     }),
+    defineField({name: 'gradeLabel', title: 'Grade label', type: 'string'}),
+    defineField({
+      name: 'specGroups',
+      title: 'Spec groups',
+      type: 'array',
+      description: 'Grade/specification groups (spec 2.12). Labels live on product.specGroupLabels.',
+      of: [
+        {
+          type: 'object',
+          name: 'familySpecGroup',
+          fields: [
+            defineField({name: 'groupKey', title: 'Group key', type: 'string', validation: (rule) => rule.required()}),
+            defineField({
+              name: 'specs',
+              title: 'Specs',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  name: 'familySpec',
+                  fields: [
+                    defineField({name: 'specKey', title: 'Spec key', type: 'string', validation: (rule) => rule.required()}),
+                    defineField({name: 'value', title: 'Value', type: 'fact', validation: (rule) => rule.required()}),
+                    defineField({name: 'unit', title: 'Unit', type: 'string'}),
+                  ],
+                },
+              ],
+            }),
+          ],
+          preview: {select: {title: 'groupKey'}},
+        },
+      ],
+    }),
+    defineField({
+      name: 'applicationUses',
+      title: 'Application uses',
+      type: 'array',
+      description: 'Numeric source for the application table (spec 2.12). Labels live on product.applicationLabels.',
+      of: [
+        {
+          type: 'object',
+          name: 'applicationUse',
+          fields: [
+            defineField({name: 'industryKey', title: 'Industry key', type: 'string', validation: (rule) => rule.required()}),
+            defineField({name: 'dosage', title: 'Dosage', type: 'fact'}),
+            defineField({name: 'functionKey', title: 'Function key', type: 'string'}),
+          ],
+          preview: {select: {title: 'industryKey', subtitle: 'functionKey'}},
+        },
+      ],
+    }),
+    defineField({
+      name: 'files',
+      title: 'Files',
+      type: 'array',
+      description: 'TDS/MSDS/spec assets (spec 2.12). File names are not translated.',
+      of: [
+        {
+          type: 'object',
+          name: 'familyFile',
+          fields: [
+            defineField({
+              name: 'docType',
+              title: 'Document type',
+              type: 'string',
+              options: {list: ['TDS', 'MSDS', 'Spec', 'COA', 'Brochure']},
+              validation: (rule) => rule.required(),
+            }),
+            defineField({name: 'file', title: 'File', type: 'file', options: {accept: 'application/pdf'}}),
+            defineField({name: 'version', title: 'Version', type: 'string'}),
+            defineField({name: 'language', title: 'Language', type: 'string'}),
+          ],
+        },
+      ],
+    }),
+    defineField({
+      name: 'gallery',
+      title: 'Gallery',
+      type: 'array',
+      description: 'Ingredient/factory image assets (spec 2.12). Captions live on product.galleryCaptions.',
+      of: [
+        {
+          type: 'object',
+          name: 'familyGalleryImage',
+          fields: [
+            defineField({name: 'image', title: 'Image', type: 'image', options: {hotspot: true}}),
+            defineField({name: 'captionKey', title: 'Caption key', type: 'string'}),
+          ],
+          preview: {select: {media: 'image', title: 'captionKey'}},
+        },
+      ],
+    }),
     defineField({name: 'moq', title: 'MOQ', type: 'fact'}),
     defineField({name: 'leadTime', title: 'Lead time', type: 'fact'}),
     defineField({name: 'hsCode', title: 'HS code', type: 'fact'}),

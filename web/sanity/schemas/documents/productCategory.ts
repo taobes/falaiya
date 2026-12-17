@@ -1,6 +1,6 @@
 import {defineField, defineType} from 'sanity';
 import {LANGUAGE_OPTIONS, PRODUCT_CATEGORY_SECTIONS, validateSlug} from '../lib/validation';
-import {ctaBanner, faqAccordion, productGrid, richText} from '../objects/sections';
+import {allSectionTypes} from '../objects/section-registry';
 
 export const productCategory = defineType({
   name: 'productCategory',
@@ -34,14 +34,31 @@ export const productCategory = defineType({
     defineField({name: 'parentKey', title: 'Parent key', type: 'string'}),
     defineField({name: 'intro', title: 'Intro', type: 'array', of: [{type: 'block'}]}),
     defineField({
+      name: 'familyKeys',
+      title: 'Family keys',
+      type: 'array',
+      of: [{type: 'string'}],
+      description: 'Language-neutral keys covered by this category (spec 2.12).',
+    }),
+    defineField({
+      name: 'gradeOrder',
+      title: 'Grade order',
+      type: 'array',
+      of: [{type: 'string'}],
+      description: 'Display order for grades such as 40, 90 (spec 2.12).',
+    }),
+    defineField({
       name: 'sections',
       title: 'Sections',
       type: 'array',
-      of: [productGrid, richText, faqAccordion, ctaBanner].map((type) => ({type: type.name})),      validation: (rule) =>
+      of: allSectionTypes.map((type) => ({type: type.name})),
+      validation: (rule) =>
         rule.custom((value) => {
           if (!Array.isArray(value) || value.length === 0) return true;
           const first = (value[0] as {_type?: string})?._type;
-          if (first !== 'productGrid') return 'The first product category section must be productGrid.';
+          if (first !== 'familyMenu' && first !== 'pageHeader') {
+            return 'The first product category section must be familyMenu (or pageHeader).';
+          }
           for (const section of value) {
             const type = (section as {_type?: string})?._type;
             if (type && !PRODUCT_CATEGORY_SECTIONS.includes(type)) {

@@ -66,6 +66,23 @@ export const blogPost = defineType({
     defineField({name: 'categoryKey', title: 'Category key', type: 'string'}),
     defineField({name: 'authorName', title: 'Author name', type: 'string'}),
     defineField({name: 'authorRole', title: 'Author role', type: 'string'}),
+    defineField({
+      name: 'articleMeta',
+      title: 'Article meta',
+      type: 'articleMeta',
+      description: 'Detail page byline (spec 2.12). Reading time is computed from the body.',
+    }),
+    defineField({
+      name: 'listingMeta',
+      title: 'Listing meta',
+      type: 'object',
+      description: 'Listing card display switches (spec 2.12).',
+      fields: [
+        defineField({name: 'showExcerpt', title: 'Show excerpt', type: 'boolean', initialValue: true}),
+        defineField({name: 'showCover', title: 'Show cover', type: 'boolean', initialValue: true}),
+        defineField({name: 'showCategory', title: 'Show category', type: 'boolean', initialValue: true}),
+      ],
+    }),
     defineField({name: 'featured', title: 'Featured', type: 'boolean', initialValue: false}),
     defineField({name: 'seo', title: 'SEO', type: 'seo', validation: (rule) => rule.required()}),
     defineField({

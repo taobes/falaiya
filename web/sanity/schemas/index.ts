@@ -14,7 +14,9 @@ import {
 import {localizedLink} from './objects/localizedLink';
 import {link} from './objects/link';
 import {pageSection} from './objects/pageSection';
-import {sectionItem, sectionTypes} from './objects/sections';
+import {allSectionTypes} from './objects/section-registry';
+import {sectionItem} from './objects/section-shared';
+import {articleMeta} from './objects/sections-v24';
 
 export const schemaTypes = [
   page,
@@ -35,5 +37,6 @@ export const schemaTypes = [
   link,
   pageSection,
   sectionItem,
-  ...sectionTypes,
+  articleMeta,
+  ...allSectionTypes,
 ];

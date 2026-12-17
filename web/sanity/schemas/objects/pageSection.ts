@@ -1,5 +1,5 @@
 import {defineField, defineType} from 'sanity';
-import {sectionTypes} from './sections';
+import {sectionTypeOptions} from './section-registry';
 
 /**
  * Generic section wrapper kept alongside the concrete block types so the
@@ -15,7 +15,7 @@ export const pageSection = defineType({
       name: 'sectionType',
       title: 'Section type',
       type: 'string',
-      options: {list: sectionTypes.map((type) => ({title: type.title ?? type.name, value: type.name}))},
+      options: {list: sectionTypeOptions()},
     }),
     defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
     defineField({name: 'referenceId', title: 'Reference ID', type: 'string'}),

@@ -43,6 +43,55 @@ export const siteSettings = defineType({
     defineField({name: 'address', title: 'Address', type: 'localizedTextRequired', validation: (rule) => rule.required()}),
     defineField({name: 'businessHours', title: 'Business hours', type: 'localizedString'}),
     defineField({
+      name: 'socialLinks',
+      title: 'Social links',
+      type: 'array',
+      description: 'D08: an empty URL renders a non-clickable placeholder instead of hiding the item.',
+      of: [
+        {
+          type: 'object',
+          name: 'siteSocialLink',
+          fields: [
+            defineField({
+              name: 'platform',
+              title: 'Platform',
+              type: 'string',
+              options: {list: ['linkedin', 'facebook', 'instagram', 'youtube', 'x', 'wechat', 'whatsapp']},
+            }),
+            defineField({name: 'label', title: 'Label', type: 'localizedStringRequired'}),
+            defineField({name: 'url', title: 'URL', type: 'url'}),
+            defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
+            defineField({name: 'order', title: 'Order', type: 'number'}),
+          ],
+          preview: {select: {title: 'platform', subtitle: 'url'}},
+        },
+      ],
+    }),
+    defineField({
+      name: 'contactChannels',
+      title: 'Contact channels',
+      type: 'array',
+      description: 'Fallback source for contactAside and contactGrid (spec 2.12).',
+      of: [
+        {
+          type: 'object',
+          name: 'siteContactChannel',
+          fields: [
+            defineField({
+              name: 'type',
+              title: 'Type',
+              type: 'string',
+              options: {list: ['email', 'phone', 'whatsapp', 'wechat']},
+            }),
+            defineField({name: 'label', title: 'Label', type: 'localizedStringRequired'}),
+            defineField({name: 'value', title: 'Value', type: 'string'}),
+            defineField({name: 'href', title: 'URL', type: 'string'}),
+          ],
+          preview: {select: {title: 'type', subtitle: 'value'}},
+        },
+      ],
+    }),
+    defineField({
       name: 'inquiryRecipients',
       title: 'Inquiry recipients',
       type: 'array',
