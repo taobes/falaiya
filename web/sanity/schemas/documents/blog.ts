@@ -1,5 +1,5 @@
 import {defineField, defineType} from 'sanity';
-import {LANGUAGE_OPTIONS, validateSlug} from '../lib/validation';
+import {LANGUAGE_OPTIONS, uniquePerLanguage, validateCategorySlug, validateSlug} from '../lib/validation';
 
 export const blogPost = defineType({
   name: 'blogPost',
@@ -27,7 +27,7 @@ export const blogPost = defineType({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 80},
+      options: {source: 'title', maxLength: 80, isUnique: uniquePerLanguage},
       validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
     }),
     defineField({name: 'excerpt', title: 'Excerpt', type: 'text', rows: 3, validation: (rule) => rule.min(40).max(200).warning()}),
@@ -187,8 +187,8 @@ export const blogCategory = defineType({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 80},
-      validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
+      options: {source: 'title', maxLength: 80, isUnique: uniquePerLanguage},
+      validation: (rule) => rule.required().custom((value) => validateCategorySlug(value?.current)),
     }),
     defineField({name: 'description', title: 'Description', type: 'text', rows: 2, validation: (rule) => rule.max(160)}),
   ],

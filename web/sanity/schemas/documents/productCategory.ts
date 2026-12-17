@@ -1,5 +1,5 @@
 import {defineField, defineType} from 'sanity';
-import {LANGUAGE_OPTIONS, PRODUCT_CATEGORY_SECTIONS, validateSlug} from '../lib/validation';
+import {LANGUAGE_OPTIONS, PRODUCT_CATEGORY_SECTIONS, uniquePerLanguage, validateSlug} from '../lib/validation';
 import {allSectionTypes} from '../objects/section-registry';
 
 export const productCategory = defineType({
@@ -28,7 +28,7 @@ export const productCategory = defineType({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 80},
+      options: {source: 'title', maxLength: 80, isUnique: uniquePerLanguage},
       validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
     }),
     defineField({name: 'parentKey', title: 'Parent key', type: 'string'}),

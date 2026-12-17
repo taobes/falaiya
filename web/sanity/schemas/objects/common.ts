@@ -25,8 +25,8 @@ export const seo = defineType({
         rule
           .max(160)
           .error('Meta descriptions longer than 160 characters are truncated.')
-          .min(70)
-          .warning('Shorter than 70 characters is usually too short.'),
+          .min(54)
+          .warning('Shorter than 54 characters (the shortest reference description) is usually too short.'),
     }),
     defineField({
       name: 'ogImage',

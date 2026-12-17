@@ -1,5 +1,5 @@
 import {defineField, defineType} from 'sanity';
-import {LANGUAGE_OPTIONS, PAGE_TYPE_OPTIONS, validateSectionTypes, validateSlug} from '../lib/validation';
+import {LANGUAGE_OPTIONS, PAGE_TYPE_OPTIONS, uniquePerLanguage, validateSectionTypes, validateSlug} from '../lib/validation';
 import {allSectionTypes} from '../objects/section-registry';
 
 export const page = defineType({
@@ -51,7 +51,7 @@ export const page = defineType({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 80},
+      options: {source: 'title', maxLength: 80, isUnique: uniquePerLanguage},
       hidden: ({document}) => document?.pageType === 'home',
       validation: (rule) =>
         rule.custom((value, context) => {

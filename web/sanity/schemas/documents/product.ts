@@ -1,5 +1,5 @@
 import {defineField, defineType} from 'sanity';
-import {LANGUAGE_OPTIONS, validateSlug} from '../lib/validation';
+import {LANGUAGE_OPTIONS, uniquePerLanguage, validateSlug} from '../lib/validation';
 
 export const product = defineType({
   name: 'product',
@@ -30,7 +30,7 @@ export const product = defineType({
       name: 'slug',
       title: 'Slug',
       type: 'slug',
-      options: {source: 'title', maxLength: 80},
+      options: {source: 'title', maxLength: 80, isUnique: uniquePerLanguage},
       validation: (rule) => rule.required().custom((value) => validateSlug(value?.current)),
     }),
     defineField({
