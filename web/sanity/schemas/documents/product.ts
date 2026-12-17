@@ -51,6 +51,8 @@ export const product = defineType({
         {name: 'focus', title: 'Selection focus', type: 'string'},
         {name: 'imageCaption', title: 'Image caption', type: 'string'},
         {name: 'metaLabel', title: 'Meta label', type: 'string'},
+        {name: 'formLabel', title: 'Form attribute label', type: 'string'},
+        {name: 'applicationsLabel', title: 'Applications attribute label', type: 'string'},
         {name: 'searchText', title: 'Search text', type: 'string'},
         {name: 'viewAriaLabel', title: 'View link ARIA label', type: 'string'},
         {name: 'contactHref', title: 'Enquiry URL', type: 'string'},

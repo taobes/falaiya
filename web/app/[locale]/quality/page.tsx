@@ -28,3 +28,5 @@ export default async function QualityPage({params}: Props) {
   if (!page) notFound();
   return <QualityTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

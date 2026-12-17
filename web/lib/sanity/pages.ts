@@ -1,53 +1,14 @@
-import {draftMode} from 'next/headers';
 import {getPage, hasPage} from '@/content/pages';
 import {homeHtml, type HomeLocale} from '@/content/home';
 import {isSanityConfigured} from './client';
-import {sanityFetch} from './fetch';
-import {
-  BLOG_POST_BY_KEY_QUERY,
-  PAGE_BY_KEY_QUERY,
-  PRODUCT_CATEGORY_BY_KEY_QUERY,
-} from './queries';
+import {loadSanityBundle} from './documents';
 import type {LocaleCode, PageContent} from '@/content/pages/types';
-
-type SanityPageDocument = {
-  title?: string;
-  seo?: {metaDescription?: string};
-};
-
-function documentQuery(key: string) {
-  if (key.startsWith('product-')) {
-    return {
-      query: PRODUCT_CATEGORY_BY_KEY_QUERY,
-      field: 'categoryKey',
-      value: key.slice('product-'.length),
-      type: 'productCategory',
-    };
-  }
-  if (key.startsWith('blog-')) {
-    return {
-      query: BLOG_POST_BY_KEY_QUERY,
-      field: 'postKey',
-      value: key.slice('blog-'.length),
-      type: 'blogPost',
-    };
-  }
-  return {query: PAGE_BY_KEY_QUERY, field: 'translationKey', value: key, type: 'page'};
-}
-
-async function isDraftPreview() {
-  if (!isSanityConfigured) return false;
-  try {
-    return (await draftMode()).isEnabled;
-  } catch {
-    return false;
-  }
-}
+import type {Locale} from './render/types';
 
 /**
- * Reads page data from Sanity when a project is configured, otherwise from the
- * checked-in JSON snapshot. Bodies still come from the snapshot until the
- * section renderer is wired to the schema blocks.
+ * Reads and renders page data from Sanity when a project is configured.
+ * Missing documents, empty datasets and read failures keep the checked-in
+ * fallback; the renderer only replaces `<main>` when a document exists.
  */
 export async function loadPage(locale: LocaleCode, key: string): Promise<PageContent | null> {
   if (!hasPage(locale, key)) return null;
@@ -55,28 +16,22 @@ export async function loadPage(locale: LocaleCode, key: string): Promise<PageCon
   const fallback = getPage(locale, key);
   if (!isSanityConfigured) return fallback;
 
-  const source = documentQuery(key);
-  const draft = await isDraftPreview();
+  const result = await loadSanityBundle(locale as Locale, key);
+  if (!result) return fallback;
 
-  try {
-    const document = await sanityFetch<SanityPageDocument | null>({
-      query: source.query,
-      params: {language: locale, key: source.value},
-      tags: [`${source.type}:${locale}:${source.value}`, `${source.type}:${locale}`],
-      draft,
-    });
-    if (!document) return fallback;
-
-    return {
-      ...fallback,
-      title: document.title?.trim() || fallback.title,
-      description: document.seo?.metaDescription?.trim() || fallback.description,
-    };
-  } catch {
-    return fallback;
-  }
+  return {
+    ...fallback,
+    title: result.doc.title?.trim() || fallback.title,
+    description:
+      result.doc.seo?.metaDescription?.trim() || result.doc.excerpt?.trim() || fallback.description,
+    html: result.html,
+  };
 }
 
-export async function loadHome(locale: HomeLocale) {
-  return homeHtml[locale];
+export async function loadHome(locale: HomeLocale): Promise<string> {
+  const fallback = homeHtml[locale];
+  if (!isSanityConfigured) return fallback;
+
+  const result = await loadSanityBundle(locale as Locale, 'home');
+  return result?.html ?? fallback;
 }

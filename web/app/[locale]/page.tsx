@@ -95,3 +95,5 @@ export default async function HomePage({params}: Props) {
     </>
   );
 }
+
+export const revalidate = 300;

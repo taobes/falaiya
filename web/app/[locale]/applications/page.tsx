@@ -28,3 +28,5 @@ export default async function ApplicationsPage({params}: Props) {
   if (!page) notFound();
   return <ApplicationsIndexTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

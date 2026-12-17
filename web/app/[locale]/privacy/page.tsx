@@ -28,3 +28,5 @@ export default async function PrivacyPage({params}: Props) {
   if (!page) notFound();
   return <PrivacyTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

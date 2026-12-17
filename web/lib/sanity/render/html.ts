@@ -47,9 +47,12 @@ export function imageUrl(image: SanityImage | undefined, width?: number, height?
 
 export function dimensions(image: SanityImage | undefined): {width?: number; height?: number} {
   const meta = image?.asset?.metadata?.dimensions;
+  // Sanity image refs encode the intrinsic size: image-<hash>-<w>x<h>-<fmt>.
+  const ref = image?.asset?._ref ?? '';
+  const match = /^image-[^-]+-(\d+)x(\d+)-/.exec(ref);
   return {
-    width: image?.width ?? meta?.width,
-    height: image?.height ?? meta?.height,
+    width: image?.width ?? meta?.width ?? (match ? Number(match[1]) : undefined),
+    height: image?.height ?? meta?.height ?? (match ? Number(match[2]) : undefined),
   };
 }
 

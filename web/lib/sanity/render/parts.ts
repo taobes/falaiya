@@ -160,9 +160,9 @@ export function catalogCard(product: ProductView, locale: string, labels: {view?
     product.title ?? '',
   )}</a></h2><span class="product-identity-tag">${esc(product.identityTag ?? '')}</span></div><p class="product-full-label">${esc(
     product.fullLabel ?? '',
-  )}</p></div><div class="product-catalog-attributes"><p><strong>${esc(product.formLabel ?? 'Form')}</strong>${esc(
+  )}</p></div><div class="product-catalog-attributes"><p><strong>${esc(product.formLabel ?? product.catalog?.formLabel ?? 'Form')}</strong>${esc(
     product.form ?? '',
-  )}</p><p><strong>${esc(product.applicationsLabel ?? 'Applications')}</strong>${esc(
+  )}</p><p><strong>${esc(product.applicationsLabel ?? product.catalog?.applicationsLabel ?? 'Applications')}</strong>${esc(
     product.applicationText ?? '',
   )}</p><p class="product-catalog-focus">${esc(product.focus ?? '')}</p></div><div class="product-catalog-actions"><a class="text-link" href="${esc(
     href,

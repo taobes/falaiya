@@ -12,7 +12,9 @@
     "test:visual:inner": "node scripts/visual/compare-inner.mjs",
     "test:routes": "node scripts/check-routes.mjs",
     "test:enquiry": "node scripts/check-enquiry.mjs",
-    "test:contact": "node scripts/check-contact.mjs"
+    "test:contact": "node scripts/check-contact.mjs",
+    "sanity:import:build": "node scripts/sanity/build-import.mjs",
+    "sanity:import": "bash scripts/sanity/import.sh"
   },
   "dependencies": {
     "@sanity/document-internationalization": "^5.1.3",

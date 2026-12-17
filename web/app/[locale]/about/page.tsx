@@ -28,3 +28,5 @@ export default async function AboutPage({params}: Props) {
   if (!page) notFound();
   return <AboutTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

@@ -28,3 +28,5 @@ export default async function ContactPage({params}: Props) {
   if (!page) notFound();
   return <ContactTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

@@ -35,3 +35,5 @@ export default async function BlogPostPage({params}: Props) {
   if (!page) notFound();
   return <BlogPostTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

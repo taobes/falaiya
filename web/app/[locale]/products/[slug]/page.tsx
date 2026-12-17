@@ -35,3 +35,5 @@ export default async function ProductPage({params}: Props) {
   if (!page) notFound();
   return <ProductDetailTemplate locale={locale} page={page} />;
 }
+
+export const revalidate = 300;

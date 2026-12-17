@@ -48,6 +48,8 @@ export function catalogProducts(pages) {
           focus: text(article.querySelector('.product-catalog-focus')),
           imageCaption: text(article.querySelector('figcaption')),
           metaLabel: 'FOOD EMULSIFIER',
+          formLabel: text(attributes[0]?.querySelector('strong')),
+          applicationsLabel: text(attributes[1]?.querySelector('strong')),
           searchText: attr(article, 'data-search'),
           viewAriaLabel: attr(article.querySelector('.catalog-thumb'), 'aria-label'),
           contactHref: attr(article.querySelector('.product-catalog-actions .button'), 'href'),
