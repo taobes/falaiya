@@ -355,6 +355,10 @@ function siteSettingsDocument() {
     _id: 'siteSettings',
     _type: 'siteSettings',
     brandName: brand,
+    // D19: header/footer use the supplied FALAIYA lockup; favicon is the
+    // cropped left mark. Page copy still reads Flaia (known brand mismatch).
+    logo: {_sanityAsset: assetUrl('/assets/falaiya-logo.webp')},
+    favicon: {_sanityAsset: assetUrl('/assets/favicon-512.png')},
     legalName: 'Hainan Flaia Industry Co., Ltd.',
     email: 'sales@flaiafood.com',
     phone: '+86 898 6868 6868',

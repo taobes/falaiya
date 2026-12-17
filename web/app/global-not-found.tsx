@@ -34,7 +34,7 @@ export default async function GlobalNotFound() {
       <head>
         <title>{TITLES[locale]}</title>
         <meta name="robots" content="noindex,nofollow" />
-        <link rel="icon" href="/assets/favicon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
       </head>
       <body className={locale === 'en' ? 'client-preview' : 'client-preview localized-parity'}>
         <NextIntlClientProvider locale={locale} messages={MESSAGES[locale]}>

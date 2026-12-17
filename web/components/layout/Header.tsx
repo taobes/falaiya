@@ -28,7 +28,7 @@ export function Header({locale}: Props) {
       <header>
         <div className="wrap header-row">
           <Link className="brand" href={localeHref(locale)} aria-label={t('brandAria')}>
-            <img src="/assets/flaia-logo.webp" alt={t('brand')} width="180" height="60" />
+            <img src="/assets/falaiya-logo.webp" alt="FALAIYA" width="180" height="60" />
           </Link>
           <MobileMenu locale={locale} />
           <Link className="header-quote" href={localeHref(locale, '/contact')}>

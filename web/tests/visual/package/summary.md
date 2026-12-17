@@ -1,6 +1,6 @@
 # Sanity fixture render: DOM parity
 
-Generated: 2026-12-17T07:37:59.153Z
+Generated: 2026-12-17T13:36:21.942Z
 Source: sanity/import/documents.ndjson
 Cases: 84 (28 pages x 3 locales)
 Pages with DOM diff: 0
