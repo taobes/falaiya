@@ -1,4 +1,5 @@
 import {defineField, defineType} from 'sanity';
+import {hrefField} from '../lib/links';
 import {sectionBase} from './section-shared';
 
 /**
@@ -25,7 +26,7 @@ const familyRef = (name = 'familyRef', title = 'Product family') =>
 
 const linkChoice = [
   defineField({name: 'familyRef', title: 'Product family', type: 'reference', to: [{type: 'productFamily'}]}),
-  defineField({name: 'href', title: 'URL', type: 'url'}),
+  hrefField({title: 'Site path or URL'}),
 ];
 
 /* ------------------------------------------------------------------ */
@@ -70,7 +71,7 @@ export const familyMenu = sectionV24('familyMenu', 'Family menu', [
                 fields: [
                   familyRef(),
                   defineField({name: 'labelOverride', title: 'Label override', type: 'string'}),
-                  defineField({name: 'href', title: 'URL', type: 'url'}),
+                  hrefField({title: 'Site path or URL'}),
                 ],
               },
             ],
@@ -164,7 +165,7 @@ export const productSummaryGrid = sectionV24('productSummaryGrid', 'Product summ
     type: 'string',
     options: {list: ['auto', 'manual'], layout: 'radio'},
     initialValue: 'auto',
-    validation: (rule) => rule.required(),
+    description: 'Render mode hint; the reference markup does not print a source line.',
   }),
   defineField({
     name: 'families',
@@ -250,7 +251,11 @@ export const productSummaryGrid = sectionV24('productSummaryGrid', 'Product summ
         fields: [
           {name: 'href', title: 'URL', type: 'string'},
           {name: 'ariaLabel', title: 'ARIA label', type: 'string'},
-          {name: 'image', title: 'Image', type: 'image', fields: [{name: 'alt', title: 'Alt text', type: 'string'}]},
+          {name: 'image', title: 'Image', type: 'image', fields: [
+            {name: 'alt', title: 'Alt text', type: 'string'},
+            {name: 'width', title: 'Width', type: 'number'},
+            {name: 'height', title: 'Height', type: 'number'},
+          ]},
           {name: 'width', title: 'Width', type: 'number'},
           {name: 'height', title: 'Height', type: 'number'},
         ],
@@ -290,7 +295,7 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
     type: 'string',
     options: {list: ['auto', 'manual'], layout: 'radio'},
     initialValue: 'auto',
-    validation: (rule) => rule.required(),
+    description: 'Render mode hint; the reference markup does not print a source line.',
   }),
   defineField({
     name: 'familyRefs',
@@ -308,8 +313,10 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
         type: 'object',
         name: 'specGroup',
         fields: [
-          defineField({name: 'groupKey', title: 'Group key', type: 'string', validation: (rule) => rule.required()}),
-          defineField({name: 'groupLabel', title: 'Group label', type: 'string', validation: (rule) => rule.required()}),
+          // v2.7: the first reference group is unlabelled and groups are not
+          // keyed in the markup; keys stay for locale pairing when present.
+          defineField({name: 'groupKey', title: 'Group key', type: 'string'}),
+          defineField({name: 'groupLabel', title: 'Group label', type: 'string'}),
           // v2.6: per-group table label and note in the reference markup.
           defineField({name: 'ariaLabel', title: 'Table ARIA label', type: 'string'}),
           defineField({name: 'note', title: 'Note', type: 'text', rows: 2}),
@@ -323,7 +330,7 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
                 type: 'object',
                 name: 'specColumn',
                 fields: [
-                  defineField({name: 'key', title: 'Key', type: 'string', validation: (rule) => rule.required()}),
+                  defineField({name: 'key', title: 'Key', type: 'string'}),
                   defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
                 ],
                 preview: {select: {title: 'label'}},
@@ -450,7 +457,7 @@ export const documentTable = sectionV24('documentTable', 'Document table', [
             title: 'Document type',
             type: 'string',
             options: {list: ['TDS', 'MSDS', 'Spec', 'COA', 'Brochure']},
-            validation: (rule) => rule.required(),
+            description: 'Optional grouping label; the reference table lists the document by label.',
           }),
           defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'purpose', title: 'Purpose', type: 'text', rows: 2}),
@@ -483,7 +490,20 @@ export const ingredientGallery = sectionV24('ingredientGallery', 'Ingredient gal
         type: 'object',
         name: 'galleryImage',
         fields: [
-          defineField({name: 'image', title: 'Image', type: 'image', options: {hotspot: true}}),
+          defineField({
+            name: 'image',
+            title: 'Image',
+            type: 'image',
+            options: {hotspot: true},
+            fields: [
+              {name: 'alt', type: 'string', title: 'Alt text'},
+              {name: 'caption', type: 'string', title: 'Caption'},
+              {name: 'width', type: 'number', title: 'Width'},
+              {name: 'height', type: 'number', title: 'Height'},
+            ],
+          }),
+          // v2.7: reference gallery figures carry a stable DOM id.
+          defineField({name: 'id', title: 'Anchor id', type: 'string'}),
           defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'caption', title: 'Caption', type: 'string'}),
         ],
@@ -769,12 +789,14 @@ export const numberRow = sectionV24('numberRow', 'Number row', [
         type: 'object',
         name: 'numberRowItem',
         fields: [
-          defineField({name: 'value', title: 'Value', type: 'number', validation: (rule) => rule.required()}),
+          // v2.7: `process` steps use index/title/description; `stats` keeps
+          // value/suffix/label. `title` is the required field in both variants.
+          defineField({name: 'value', title: 'Value', type: 'number'}),
           defineField({name: 'suffix', title: 'Suffix', type: 'string'}),
-          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'label', title: 'Label', type: 'string'}),
           // v2.5 (addendum 6)
           {name: 'index', title: 'Index label', type: 'string'},
-          {name: 'title', title: 'Title', type: 'string'},
+          {name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()},
           {name: 'description', title: 'Description', type: 'text', rows: 2},
         ],
         preview: {select: {title: 'label', subtitle: 'value'}},
@@ -974,7 +996,9 @@ export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
     name: 'items',
     title: 'Items',
     type: 'array',
-    validation: (rule) => rule.required().min(1).max(6),
+    // v2.7: the contact page renders the aside + enquiry form variant and has
+    // no item tiles, so items are optional there.
+    validation: (rule) => rule.max(6),
     of: [
       {
         type: 'object',
@@ -1026,6 +1050,7 @@ export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
               {name: 'label', title: 'Label', type: 'string'},
               {name: 'value', title: 'Value', type: 'string'},
               {name: 'href', title: 'URL', type: 'string'},
+              {name: 'emailDisplay', title: 'Email link label', type: 'string'},
               {name: 'lines', title: 'Lines', type: 'array', of: [{type: 'string'}]},
             ],
           },

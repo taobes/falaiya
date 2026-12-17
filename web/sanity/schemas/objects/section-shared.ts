@@ -15,6 +15,9 @@ export const imageWithAlt = (name = 'image', required = true) =>
       }),
       // v2.5 (addendum 2.1): optional figcaption. Never substitute for alt.
       defineField({name: 'caption', title: 'Caption', type: 'string'}),
+      // v2.7: reference markup carries the declared image box size.
+      defineField({name: 'width', title: 'Width', type: 'number'}),
+      defineField({name: 'height', title: 'Height', type: 'number'}),
     ],
   });
 
@@ -64,8 +67,17 @@ export function sectionBase(options: {headingRequired?: boolean; headingMax?: nu
       name: 'heading',
       title: 'Heading',
       type: 'string',
-      validation: (rule) =>
-        options.headingRequired ? rule.required().max(headingMax) : rule.max(headingMax).warning(),
+      // v2.7: the reference markup wraps long headings into `headingLines`
+      // (one line per <br>), so a section is complete with either field.
+      validation: (rule) => {
+        const required = rule.custom((value, context) => {
+          if (value) return true;
+          const parent = context.parent as {headingLines?: unknown[]} | undefined;
+          if (Array.isArray(parent?.headingLines) && parent.headingLines.length > 0) return true;
+          return options.headingRequired ? 'Required' : true;
+        });
+        return options.headingRequired ? required.max(headingMax) : required.max(headingMax).warning();
+      },
     }),
     defineField({
       name: 'subheading',

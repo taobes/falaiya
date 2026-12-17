@@ -36,7 +36,20 @@ export const hero = section('hero', 'Hero', [
         type: 'object',
         name: 'heroSlide',
         fields: [
-          defineField({name: 'image', title: 'Image', type: 'image', options: {hotspot: true}, validation: (rule) => rule.required()}),
+          defineField({
+            name: 'image',
+            title: 'Image',
+            type: 'image',
+            options: {hotspot: true},
+            validation: (rule) => rule.required(),
+            fields: [
+              // v2.7: reference hero markup carries alt and explicit box size
+              // on the image itself.
+              {name: 'alt', type: 'string', title: 'Alt text'},
+              {name: 'width', type: 'number', title: 'Width'},
+              {name: 'height', type: 'number', title: 'Height'},
+            ],
+          }),
           defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
           defineField({name: 'ariaLabel', title: 'Slide ARIA label', type: 'string'}),
@@ -284,7 +297,8 @@ export const richText = section('richText', 'Rich text', [
   defineField({name: 'flushTop', title: 'Remove top padding', type: 'boolean', initialValue: false}),
 ]);
 export const faqAccordion = section('faqAccordion', 'FAQ accordion', [
-  items(3, 12),
+  // v2.7: reference product pages ship two questions; 3 was never a site rule.
+  items(2, 12),
   // v2.5 (addendum 3.3)
   defineField({
     name: 'variant',

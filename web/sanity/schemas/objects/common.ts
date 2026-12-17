@@ -1,4 +1,5 @@
 import {defineField, defineType} from 'sanity';
+import {hrefField} from '../lib/links';
 import {localizedString} from './localized';
 
 export const seo = defineType({
@@ -71,7 +72,7 @@ export const cta = defineType({
       initialValue: 'internal',
     }),
     defineField({name: 'internalPage', title: 'Internal page', type: 'reference', to: [{type: 'page'}]}),
-    defineField({name: 'href', title: 'External URL', type: 'url'}),
+    hrefField({description: 'External URL or site path; empty when an internal page is selected.'}),
     defineField({
       name: 'style',
       title: 'Style',

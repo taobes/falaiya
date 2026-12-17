@@ -103,7 +103,18 @@ export const technicalPanel = sectionV25(
           type: 'object',
           name: 'technicalImage',
           fields: [
-            defineField({name: 'image', title: 'Image', type: 'image', options: {hotspot: true}}),
+            defineField({
+              name: 'image',
+              title: 'Image',
+              type: 'image',
+              options: {hotspot: true},
+              fields: [
+                {name: 'alt', title: 'Alt text', type: 'string'},
+                {name: 'caption', title: 'Caption', type: 'string'},
+                {name: 'width', title: 'Width', type: 'number'},
+                {name: 'height', title: 'Height', type: 'number'},
+              ],
+            }),
             defineField({name: 'alt', title: 'Alt text', type: 'string', validation: (rule) => rule.required()}),
             defineField({name: 'caption', title: 'Caption', type: 'string'}),
           ],
@@ -131,6 +142,8 @@ export const applicationShowcase = sectionV25(
       ],
     }),
     defineField({name: 'cta', title: 'CTA', type: 'cta'}),
+    // v2.7: reference showcase prints a short summary before the CTA.
+    defineField({name: 'summary', title: 'Summary', type: 'text', rows: 2}),
     defineField({
       name: 'items',
       title: 'Applications',
@@ -143,6 +156,8 @@ export const applicationShowcase = sectionV25(
           fields: [
             defineField({name: 'title', title: 'Title', type: 'string', validation: (rule) => rule.required()}),
             defineField({name: 'description', title: 'Description', type: 'text', rows: 2}),
+            // v2.7: reference cards carry a short summary line before the link.
+            defineField({name: 'summary', title: 'Summary', type: 'string'}),
             defineField({name: 'href', title: 'URL', type: 'string', validation: (rule) => rule.required()}),
           ],
           preview: {select: {title: 'title', subtitle: 'href'}},

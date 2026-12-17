@@ -98,7 +98,7 @@ export const ALLOWED_SECTIONS: Record<string, string[]> = {
     'productGrid',
     'ctaBanner',
   ],
-  quality: ['pageHeader', 'richText', 'certBadges', 'gallery', 'ctaBanner', 'documentList'],
+  quality: ['pageHeader', 'richText', 'splitImageText', 'certBadges', 'gallery', 'ctaBanner', 'documentList'],
   blogIndex: ['pageHeader', 'blogLayout', 'blogSidebar', 'blogCategories', 'blogList', 'richText'],
   contact: ['pageHeader', 'contactAside', 'contactGrid', 'enquiryForm', 'socialBlock', 'faqAccordion'],
   legal: ['pageHeader', 'richText', 'ctaBanner'],

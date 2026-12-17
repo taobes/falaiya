@@ -26,7 +26,9 @@ export const richTable = defineType({
           type: 'object',
           name: 'richTableColumn',
           fields: [
-            defineField({name: 'key', title: 'Key', type: 'string', validation: (rule) => rule.required()}),
+            // v2.7: reference tables carry a visible label only; the key stays
+            // optional for locale pairing.
+            defineField({name: 'key', title: 'Key', type: 'string'}),
             defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
           ],
           preview: {select: {title: 'label'}},

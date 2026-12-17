@@ -1,4 +1,5 @@
 import {defineField, defineType} from 'sanity';
+import {hrefField} from '../lib/links';
 
 export const localizedLink = defineType({
   name: 'localizedLink',
@@ -7,6 +8,6 @@ export const localizedLink = defineType({
   fields: [
     defineField({name: 'label', title: 'Label', type: 'localizedStringRequired', validation: (rule) => rule.required()}),
     defineField({name: 'pageRef', title: 'Page', type: 'reference', to: [{type: 'page'}]}),
-    defineField({name: 'href', title: 'External URL', type: 'url'}),
+    hrefField({description: 'Site path (/ru/products) or external URL; empty when a page is selected.'}),
   ],
 });

@@ -43,7 +43,14 @@ export const productFamily = defineType({
         {
           type: 'image',
           options: {hotspot: true},
-          fields: [{name: 'internalNote', type: 'string', title: 'Internal note'}],
+          fields: [
+            {name: 'internalNote', type: 'string', title: 'Internal note'},
+            // v2.7: reference media carries alt/caption and declared box size.
+            {name: 'alt', type: 'string', title: 'Alt text'},
+            {name: 'caption', type: 'string', title: 'Caption'},
+            {name: 'width', type: 'number', title: 'Width'},
+            {name: 'height', type: 'number', title: 'Height'},
+          ],
         },
       ],
       validation: (rule) => rule.required().min(1).max(10),
