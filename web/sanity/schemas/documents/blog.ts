@@ -81,6 +81,8 @@ export const blogPost = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({name: 'publishedAt', title: 'Published at', type: 'datetime', validation: (rule) => rule.required()}),
+    // v2.6: listing date copy is taken verbatim from the reference page.
+    defineField({name: 'dateLabel', title: 'Date label', type: 'string'}),
     defineField({name: 'categoryKey', title: 'Category key', type: 'string'}),
     defineField({name: 'authorName', title: 'Author name', type: 'string'}),
     defineField({name: 'authorRole', title: 'Author role', type: 'string'}),
@@ -123,7 +125,7 @@ export const blogPost = defineType({
           name: 'relatedProducts',
           title: 'Related products',
           type: 'array',
-          of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+          of: [{type: 'reference', to: [{type: 'productFamily'}]}, {type: 'productCard'}],
         }),
         defineField({name: 'relatedApplicationHeading', title: 'Related application heading', type: 'string'}),
         defineField({name: 'relatedApplication', title: 'Related application', type: 'string'}),

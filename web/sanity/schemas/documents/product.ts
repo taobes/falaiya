@@ -40,6 +40,10 @@ export const product = defineType({
       rows: 3,
       validation: (rule) => rule.required().min(20).max(200).warning('Aim for 20–200 characters.'),
     }),
+    // v2.6: translated card labels. The reference translates these per locale,
+    // so they cannot live on the language-neutral family.
+    defineField({name: 'identityTag', title: 'Identity tag', type: 'string'}),
+    defineField({name: 'applicationKeys', title: 'Application filter keys', type: 'array', of: [{type: 'string'}]}),
     // v2.6: localized card labels used by the catalog, home and application grids.
     defineField({
       name: 'catalog',

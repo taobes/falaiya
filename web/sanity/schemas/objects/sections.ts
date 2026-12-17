@@ -125,7 +125,12 @@ export const productGrid = section('productGrid', 'Product grid', [
     options: {list: ['manual', 'category', 'featured'], layout: 'radio'},
     initialValue: 'category',
   }),
-  defineField({name: 'products', title: 'Products', type: 'array', of: [{type: 'reference', to: [{type: 'product'}]}]}),
+  defineField({
+    name: 'products',
+    title: 'Products',
+    type: 'array',
+    of: [{type: 'reference', to: [{type: 'product'}]}, {type: 'productCard'}],
+  }),
   defineField({name: 'categoryKey', title: 'Category key', type: 'string'}),
   defineField({name: 'limit', title: 'Limit', type: 'number', validation: (rule) => rule.min(3).max(12)}),
   defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [3, 4]}}),

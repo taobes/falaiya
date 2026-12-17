@@ -1,6 +1,7 @@
 # Sanity fixture render: DOM parity
 
-Generated: 2026-12-17T02:42:53.340Z
+Generated: 2026-12-17T06:47:48.001Z
+Source: fixture bundles
 Cases: 84 (28 pages x 3 locales)
 Pages with DOM diff: 0
 Pages with no diff: 84

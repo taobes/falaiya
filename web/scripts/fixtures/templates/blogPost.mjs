@@ -17,6 +17,7 @@ function blogPosts(pages) {
       categoryLabel: label,
       categoryKey: label.toLowerCase().replace(/&/g, '').replace(/\s+/g, '-'),
       dateLabel: text(meta.querySelector('time')),
+      publishedAt: attr(meta.querySelector('time'), 'datetime'),
       excerpt: text(item.querySelector('p:not(.article-meta)')),
     };
   });
@@ -104,6 +105,7 @@ export async function extract({page, pages}) {
       categoryLabel: text(meta).split('·')[0].trim(),
       categoryKey: text(meta).split('·')[0].trim().toLowerCase().replace(/&/g, '').replace(/\s+/g, '-'),
       dateLabel: text(meta.querySelector('time')),
+      publishedAt: attr(meta.querySelector('time'), 'datetime'),
       body,
       articleContents: {
         enabled: true,

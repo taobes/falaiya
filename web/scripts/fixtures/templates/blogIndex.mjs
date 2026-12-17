@@ -43,6 +43,7 @@ export async function extract({page}) {
       categoryLabel: label,
       categoryKey: label.toLowerCase().replace(/&/g, '').replace(/\s+/g, '-'),
       dateLabel: text(meta.querySelector('time')),
+      publishedAt: attr(meta.querySelector('time'), 'datetime'),
       excerpt: text(item.querySelector('p:not(.article-meta)')),
     };
   });

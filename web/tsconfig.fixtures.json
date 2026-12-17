@@ -7,9 +7,9 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "types": ["node"],
-    "rootDir": "lib/sanity/render",
+    "rootDir": "lib/sanity",
     "outDir": "/tmp/flaia-sanity-render",
     "noEmit": false
   },
-  "include": ["lib/sanity/render/**/*.ts"]
+  "include": ["lib/sanity/render/**/*.ts", "lib/sanity/bundle.ts"]
 }

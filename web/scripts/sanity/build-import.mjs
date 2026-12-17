@@ -19,12 +19,6 @@ const webRoot = path.resolve(__dirname, '../..');
 const outDir = path.join(webRoot, 'sanity', 'import');
 const outFile = path.join(outDir, 'documents.ndjson');
 
-const BLOG_DATES = {
-  'choosing-food-emulsifiers': '2026-12-15T09:00:00Z',
-  'bakery-emulsifier-evaluation': '2026-12-08T09:00:00Z',
-  'preparing-an-emulsifier-quotation': '2026-12-01T09:00:00Z',
-};
-
 const documents = new Map();
 const usedAssets = new Set();
 
@@ -99,15 +93,32 @@ function familyId(slug) {
   return `productFamily-${idPart(slug)}`;
 }
 
+/**
+ * Product grids keep the page's own display copy next to the relation.
+ *
+ * The reference site labels the same family differently per template (home
+ * caption "GMS · Supplied catalogue photograph", application card "Catalogue
+ * reference", related card "Sugar Esters"). Importing a bare reference forced
+ * every card to read the shared catalog copy, so captions, alts and card titles
+ * drifted from the reference page. Each item now carries its verbatim display
+ * fields (D05) and still points at the product document for relations.
+ */
+function productCardItem(item, locale) {
+  const slug = item?.slug?.current ?? slugOf(item?.href ?? '');
+  const {_id, _type, ...display} = item ?? {};
+  return {
+    ...display,
+    _type: 'productCard',
+    ...(slug ? {product: reference(productId(locale, slug))} : {}),
+  };
+}
+
 function convertSection(section, locale) {
   const output = {...section};
 
   if (output._type === 'productGrid' || output._type === 'relatedProducts') {
-    if (Array.isArray(output.products) && output.products.length && output.products[0]?._id) {
-      output.products = output.products
-        .map((product) => product?.slug?.current)
-        .filter(Boolean)
-        .map((slug) => reference(productId(locale, slug)));
+    if (Array.isArray(output.products) && output.products.length) {
+      output.products = output.products.map((product) => productCardItem(product, locale));
     }
   }
 
@@ -230,9 +241,19 @@ function blogPostBody(bundle, locale, key) {
     ? {
         ...doc.articleSidebar,
         relatedProducts: (doc.articleSidebar.relatedProducts ?? [])
-          .map((product) => product?.slug?.current)
-          .filter(Boolean)
-          .map((productSlug) => reference(familyId(productSlug))),
+          .map((product) => {
+            const productSlug = product?.slug?.current ?? slugOf(product?.href ?? '');
+            if (!productSlug) return undefined;
+            return {
+              _type: 'productCard',
+              family: reference(familyId(productSlug)),
+              title: product.title,
+              fullLabel: product.fullLabel,
+              identityTag: product.identityTag,
+              href: product.href,
+            };
+          })
+          .filter(Boolean),
         moreArticles: (doc.articleSidebar.moreArticles ?? [])
           .map((value) =>
             typeof value === 'string'
@@ -253,7 +274,11 @@ function blogPostBody(bundle, locale, key) {
     excerpt: doc.excerpt ?? '',
     breadcrumbs: doc.breadcrumbs ?? [],
     body: convertImages(doc.body ?? []),
-    publishedAt: BLOG_DATES[slug] ?? '2026-12-01T09:00:00Z',
+    // D05: dates come straight from the reference markup (datetime attribute),
+    // never from a hand-written table. The listing order is publishedAt desc,
+    // which reproduces the reference /blog order exactly.
+    publishedAt: doc.publishedAt,
+    dateLabel: doc.dateLabel,
     categoryKey: doc.categoryKey,
     articleContents: doc.articleContents,
     articleSidebar,
@@ -275,6 +300,13 @@ function productDocuments(locale, products) {
       family: reference(familyId(slug)),
       title,
       slug: {_type: 'slug', current: slug},
+      // Per-language card label; the reference translates it on each catalog
+      // page ("Grade-specific" / "حسب الصنف"), so it cannot come from the
+      // language-neutral family.
+      identityTag: product.identityTag,
+      // Catalog filter keys (`data-apps`); the family document has no
+      // applicationUses, so they are stored per language with the product.
+      applicationKeys: product.applicationKeys ?? [],
       shortDescription: (fullLabel.length >= 20 ? fullLabel : `${fullLabel} — Flaia food emulsifier`).slice(0, 200),
       catalog: {
         ...product.catalog,

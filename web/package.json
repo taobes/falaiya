@@ -14,6 +14,9 @@
     "test:enquiry": "node scripts/check-enquiry.mjs",
     "test:contact": "node scripts/check-contact.mjs",
     "sanity:import:build": "node scripts/sanity/build-import.mjs",
+    "sanity:import:check": "node scripts/sanity/check-package.mjs",
+    "test:visual:fixtures": "node scripts/visual/compare-fixtures.mjs",
+    "test:visual:package": "node scripts/visual/compare-fixtures.mjs --from-ndjson",
     "sanity:import": "bash scripts/sanity/import.sh"
   },
   "dependencies": {

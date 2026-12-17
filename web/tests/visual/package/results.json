@@ -1,0 +1,761 @@
+{
+  "generatedAt": "2026-12-17T06:47:49.916Z",
+  "results": [
+    {
+      "locale": "en",
+      "key": "home",
+      "path": "/",
+      "diffCount": 0,
+      "nodeCount": 242,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "path": "/about",
+      "diffCount": 0,
+      "nodeCount": 46,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-bakery",
+      "path": "/applications/bakery",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-beverages",
+      "path": "/applications/beverages",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-chocolate",
+      "path": "/applications/chocolate",
+      "diffCount": 0,
+      "nodeCount": 128,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-dairy",
+      "path": "/applications/dairy",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-fats",
+      "path": "/applications/fats",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "application-noodles",
+      "path": "/applications/noodles",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "applications",
+      "path": "/applications",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "blog",
+      "path": "/blog",
+      "diffCount": 0,
+      "nodeCount": 56,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "path": "/blog/bakery-emulsifier-evaluation",
+      "diffCount": 0,
+      "nodeCount": 52,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "blog-choosing-food-emulsifiers",
+      "path": "/blog/choosing-food-emulsifiers",
+      "diffCount": 0,
+      "nodeCount": 49,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "path": "/blog/preparing-an-emulsifier-quotation",
+      "diffCount": 0,
+      "nodeCount": 47,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "contact",
+      "path": "/contact",
+      "diffCount": 0,
+      "nodeCount": 87,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "privacy",
+      "path": "/privacy",
+      "diffCount": 0,
+      "nodeCount": 18,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-citrem",
+      "path": "/products/citrem",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-csl",
+      "path": "/products/csl",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-datem",
+      "path": "/products/datem",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-gml",
+      "path": "/products/gml",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-gms",
+      "path": "/products/gms",
+      "diffCount": 0,
+      "nodeCount": 323,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-lecithin",
+      "path": "/products/lecithin",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-pge",
+      "path": "/products/pge",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-pgms",
+      "path": "/products/pgms",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-pgpr",
+      "path": "/products/pgpr",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "products",
+      "path": "/products",
+      "diffCount": 0,
+      "nodeCount": 308,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-ssl",
+      "path": "/products/ssl",
+      "diffCount": 0,
+      "nodeCount": 331,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "product-sugar-esters",
+      "path": "/products/sugar-esters",
+      "diffCount": 0,
+      "nodeCount": 319,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "path": "/quality",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "home",
+      "path": "/",
+      "diffCount": 0,
+      "nodeCount": 242,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "path": "/about",
+      "diffCount": 0,
+      "nodeCount": 46,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-bakery",
+      "path": "/applications/bakery",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-beverages",
+      "path": "/applications/beverages",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-chocolate",
+      "path": "/applications/chocolate",
+      "diffCount": 0,
+      "nodeCount": 128,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-dairy",
+      "path": "/applications/dairy",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-fats",
+      "path": "/applications/fats",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "application-noodles",
+      "path": "/applications/noodles",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "applications",
+      "path": "/applications",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "blog",
+      "path": "/blog",
+      "diffCount": 0,
+      "nodeCount": 56,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "path": "/blog/bakery-emulsifier-evaluation",
+      "diffCount": 0,
+      "nodeCount": 52,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "blog-choosing-food-emulsifiers",
+      "path": "/blog/choosing-food-emulsifiers",
+      "diffCount": 0,
+      "nodeCount": 49,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "path": "/blog/preparing-an-emulsifier-quotation",
+      "diffCount": 0,
+      "nodeCount": 47,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "contact",
+      "path": "/contact",
+      "diffCount": 0,
+      "nodeCount": 87,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "privacy",
+      "path": "/privacy",
+      "diffCount": 0,
+      "nodeCount": 18,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-citrem",
+      "path": "/products/citrem",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-csl",
+      "path": "/products/csl",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-datem",
+      "path": "/products/datem",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-gml",
+      "path": "/products/gml",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-gms",
+      "path": "/products/gms",
+      "diffCount": 0,
+      "nodeCount": 323,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-lecithin",
+      "path": "/products/lecithin",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-pge",
+      "path": "/products/pge",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-pgms",
+      "path": "/products/pgms",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-pgpr",
+      "path": "/products/pgpr",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "products",
+      "path": "/products",
+      "diffCount": 0,
+      "nodeCount": 308,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-ssl",
+      "path": "/products/ssl",
+      "diffCount": 0,
+      "nodeCount": 331,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "product-sugar-esters",
+      "path": "/products/sugar-esters",
+      "diffCount": 0,
+      "nodeCount": 319,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "path": "/quality",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "home",
+      "path": "/",
+      "diffCount": 0,
+      "nodeCount": 242,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "path": "/about",
+      "diffCount": 0,
+      "nodeCount": 46,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-bakery",
+      "path": "/applications/bakery",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-beverages",
+      "path": "/applications/beverages",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-chocolate",
+      "path": "/applications/chocolate",
+      "diffCount": 0,
+      "nodeCount": 128,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-dairy",
+      "path": "/applications/dairy",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-fats",
+      "path": "/applications/fats",
+      "diffCount": 0,
+      "nodeCount": 145,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "application-noodles",
+      "path": "/applications/noodles",
+      "diffCount": 0,
+      "nodeCount": 162,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "applications",
+      "path": "/applications",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "blog",
+      "path": "/blog",
+      "diffCount": 0,
+      "nodeCount": 56,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "path": "/blog/bakery-emulsifier-evaluation",
+      "diffCount": 0,
+      "nodeCount": 52,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "blog-choosing-food-emulsifiers",
+      "path": "/blog/choosing-food-emulsifiers",
+      "diffCount": 0,
+      "nodeCount": 49,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "path": "/blog/preparing-an-emulsifier-quotation",
+      "diffCount": 0,
+      "nodeCount": 47,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "contact",
+      "path": "/contact",
+      "diffCount": 0,
+      "nodeCount": 87,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "privacy",
+      "path": "/privacy",
+      "diffCount": 0,
+      "nodeCount": 18,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-citrem",
+      "path": "/products/citrem",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-csl",
+      "path": "/products/csl",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-datem",
+      "path": "/products/datem",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-gml",
+      "path": "/products/gml",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-gms",
+      "path": "/products/gms",
+      "diffCount": 0,
+      "nodeCount": 323,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-lecithin",
+      "path": "/products/lecithin",
+      "diffCount": 0,
+      "nodeCount": 317,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-pge",
+      "path": "/products/pge",
+      "diffCount": 0,
+      "nodeCount": 329,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-pgms",
+      "path": "/products/pgms",
+      "diffCount": 0,
+      "nodeCount": 327,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-pgpr",
+      "path": "/products/pgpr",
+      "diffCount": 0,
+      "nodeCount": 313,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "products",
+      "path": "/products",
+      "diffCount": 0,
+      "nodeCount": 308,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-ssl",
+      "path": "/products/ssl",
+      "diffCount": 0,
+      "nodeCount": 331,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "product-sugar-esters",
+      "path": "/products/sugar-esters",
+      "diffCount": 0,
+      "nodeCount": 319,
+      "diffs": [],
+      "error": null
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "path": "/quality",
+      "diffCount": 0,
+      "nodeCount": 99,
+      "diffs": [],
+      "error": null
+    }
+  ]
+}
