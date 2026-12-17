@@ -40,9 +40,12 @@ export function imageUrl(image: SanityImage | undefined, width?: number, height?
   if (!ref) return '';
   const projectId = process.env.SANITY_PROJECT_ID || 'placeholder';
   const dataset = process.env.SANITY_DATASET || 'production';
-  const [, , dimensions, format] = ref.split('-');
+  // Real refs look like image-<sha1>-<width>x<height>-<format>; the CDN path
+  // keeps the hash, so the URL is /images/<project>/<dataset>/<hash>-<size>.<format>.
+  const match = /^image-([A-Za-z0-9]+)-(\d+)x(\d+)-([A-Za-z0-9]+)$/.exec(ref);
+  const assetPath = match ? `${match[1]}-${match[2]}x${match[3]}.${match[4]}` : ref;
   const size = width || height ? `?w=${width ?? ''}&h=${height ?? ''}&fit=crop&auto=format` : '';
-  return `https://cdn.sanity.io/images/${projectId}/${dataset}/${dimensions}.${format}${size}`;
+  return `https://cdn.sanity.io/images/${projectId}/${dataset}/${assetPath}${size}`;
 }
 
 export function dimensions(image: SanityImage | undefined): {width?: number; height?: number} {

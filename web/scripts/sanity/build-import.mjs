@@ -7,6 +7,7 @@
  * Usage:
  *   node scripts/sanity/build-import.mjs
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -35,10 +36,20 @@ function fact(value) {
   return {_type: 'fact', value: String(value ?? '').slice(0, 80), status: 'verified'};
 }
 
+const assetByHash = new Map();
+
+/**
+ * Convert a public image path into a `_sanityAsset` upload. Byte-identical
+ * files are collapsed onto the first file so the importer uploads each image
+ * once (Sanity stores assets by content hash).
+ */
 function assetUrl(source) {
   const absolute = path.join(webRoot, 'public', source.replace(/^\//, ''));
-  usedAssets.add(absolute);
-  return `image@${pathToFileURL(absolute).href}`;
+  const hash = crypto.createHash('sha256').update(fs.readFileSync(absolute)).digest('hex');
+  const canonical = assetByHash.get(hash) ?? absolute;
+  if (!assetByHash.has(hash)) assetByHash.set(hash, absolute);
+  usedAssets.add(canonical);
+  return `image@${pathToFileURL(canonical).href}`;
 }
 
 /** Convert local fixture image refs into `_sanityAsset` uploads. */
@@ -59,16 +70,33 @@ function reference(id) {
   return {_type: 'reference', _ref: id};
 }
 
+/**
+ * Sanity document IDs only allow [A-Za-z0-9._-]. Russian and Arabic slugs and
+ * category keys are not ASCII, so non-ASCII IDs get a short hash suffix to stay
+ * readable and collision-free. ASCII input is returned unchanged, keeping
+ * references stable.
+ */
+function idPart(value) {
+  const raw = String(value ?? '');
+  const ascii = raw
+    .replace(/[^A-Za-z0-9._-]+/g, '-')
+    .replace(/-{2,}/g, '-')
+    .replace(/^-+|-+$/g, '');
+  if (ascii === raw && ascii) return ascii;
+  const hash = crypto.createHash('sha1').update(raw).digest('hex').slice(0, 6);
+  return `${ascii || 'x'}-${hash}`;
+}
+
 function productId(locale, slug) {
-  return `product-${locale}-${slug}`;
+  return `product-${idPart(locale)}-${idPart(slug)}`;
 }
 
 function postId(locale, slug) {
-  return `blogPost-${locale}-${slug}`;
+  return `blogPost-${idPart(locale)}-${idPart(slug)}`;
 }
 
 function familyId(slug) {
-  return `productFamily-${slug}`;
+  return `productFamily-${idPart(slug)}`;
 }
 
 function convertSection(section, locale) {
@@ -152,7 +180,7 @@ function pageBody(bundle, locale, key) {
     doc.excerpt?.trim() ||
     `${title} — Flaia food emulsifiers and application support.`;
   const base = {
-    _id: `page-${locale}-${key}`,
+    _id: `page-${idPart(locale)}-${idPart(key)}`,
     _type: 'page',
     language: locale,
     translationKey: key,
@@ -179,7 +207,7 @@ function productCategoryBody(bundle, locale, key) {
     }
   }
   return {
-    _id: `productCategory-${locale}-${key}`,
+    _id: `productCategory-${idPart(locale)}-${idPart(key)}`,
     _type: 'productCategory',
     language: locale,
     categoryKey: slug,
@@ -360,8 +388,9 @@ async function main() {
         const categoriesSection = (doc.sections ?? []).find((section) => section._type === 'blogCategories');
         for (const item of categoriesSection?.items ?? []) {
           if (!item.categoryKey || item.categoryKey === 'all') continue;
-          categories.set(`blogCategory-${locale}-${item.categoryKey}`, {
-            _id: `blogCategory-${locale}-${item.categoryKey}`,
+          const categoryId = `blogCategory-${idPart(locale)}-${idPart(item.categoryKey)}`;
+          categories.set(categoryId, {
+            _id: categoryId,
             _type: 'blogCategory',
             language: locale,
             categoryKey: item.categoryKey,

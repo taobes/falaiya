@@ -176,6 +176,11 @@ export async function loadSanityBundle(locale: Locale, key: string): Promise<San
       (error as {status?: number})?.status;
     if (status === 401 || status === 403) {
       console.warn(`Sanity read returned ${status}; a read token is required.`);
+    } else {
+      console.warn(
+        `Sanity bundle ${source.type}:${locale}:${source.value} failed; using fallback.`,
+        error instanceof Error ? `${error.name}: ${error.message}` : error,
+      );
     }
     return null;
   }

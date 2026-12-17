@@ -345,9 +345,13 @@ async function main() {
   let browser;
   const results = [];
   try {
-    browser = await chromium.launch(
-      process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {},
-    );
+    browser = await chromium.launch({
+      ...(process.env.CHROME_PATH ? {executablePath: process.env.CHROME_PATH} : {}),
+      // Optional proxy so CDN-hosted CMS images load in restricted networks.
+      ...(process.env.CHROME_PROXY
+        ? {proxy: {server: process.env.CHROME_PROXY, bypass: '127.0.0.1,localhost'}}
+        : {}),
+    });
     const jobs = [];
     for (const locale of locales) {
       for (const page of pages) {

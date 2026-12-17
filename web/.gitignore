@@ -5,3 +5,6 @@ out/
 .env*
 !.env.example
 .DS_Store
+
+# visual diff artifacts
+web/tests/visual/inner/diffs/
