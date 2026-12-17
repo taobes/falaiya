@@ -255,6 +255,14 @@ export const specGroups = sectionV24('specGroups', 'Spec groups', [
   }),
   defineField({name: 'showUnit', title: 'Show unit', type: 'boolean', initialValue: true}),
   defineField({name: 'note', title: 'Note', type: 'text', rows: 2}),
+  // v2.5 (addendum 5)
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['default', 'contentGrid'], layout: 'radio'},
+    initialValue: 'default',
+  }),
 ]);
 
 export const applicationTable = sectionV24('applicationTable', 'Application table', [
@@ -288,9 +296,35 @@ export const applicationTable = sectionV24('applicationTable', 'Application tabl
     ],
   }),
   defineField({name: 'showDosageUnit', title: 'Show dosage unit', type: 'boolean', initialValue: true}),
+  // v2.5 (addendum 5)
+  defineField({name: 'intro', title: 'Intro', type: 'text', rows: 2}),
+  defineField({
+    name: 'links',
+    title: 'Application links',
+    type: 'array',
+    of: [
+      {
+        type: 'object',
+        name: 'applicationLink',
+        fields: [
+          defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          defineField({name: 'href', title: 'URL', type: 'string', validation: (rule) => rule.required()}),
+        ],
+        preview: {select: {title: 'label', subtitle: 'href'}},
+      },
+    ],
+  }),
 ]);
 
 export const documentTable = sectionV24('documentTable', 'Document table', [
+  // v2.5 (addendum 5): `link` mode renders the reference enquiry links.
+  defineField({
+    name: 'mode',
+    title: 'Mode',
+    type: 'string',
+    options: {list: ['file', 'link'], layout: 'radio'},
+    initialValue: 'file',
+  }),
   defineField({
     name: 'rows',
     title: 'Rows',
@@ -313,11 +347,13 @@ export const documentTable = sectionV24('documentTable', 'Document table', [
             name: 'file',
             title: 'File',
             type: 'file',
+            description: 'Required in file mode; link mode uses href instead.',
             options: {accept: 'application/pdf'},
-            validation: (rule) => rule.required(),
           }),
           defineField({name: 'fileMeta', title: 'File meta', type: 'string'}),
           defineField({name: 'requiresLogin', title: 'Requires login', type: 'boolean', initialValue: false}),
+          defineField({name: 'href', title: 'Link URL', type: 'string'}),
+          defineField({name: 'linkLabel', title: 'Link label', type: 'string'}),
         ],
         preview: {select: {title: 'label', subtitle: 'docType'}},
       },
@@ -346,6 +382,14 @@ export const ingredientGallery = sectionV24('ingredientGallery', 'Ingredient gal
   }),
   defineField({name: 'layout', title: 'Layout', type: 'string', options: {list: ['grid', 'masonry', 'slider']}}),
   defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
+  // v2.5 (addendum 5)
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['grid', 'single'], layout: 'radio'},
+    initialValue: 'grid',
+  }),
 ]);
 
 export const relatedProducts = sectionV24('relatedProducts', 'Related products', [
@@ -358,6 +402,8 @@ export const relatedProducts = sectionV24('relatedProducts', 'Related products',
   }),
   defineField({name: 'columns', title: 'Columns', type: 'number', options: {list: [2, 3, 4]}}),
   defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+  // v2.5 (addendum 5)
+  defineField({name: 'intro', title: 'Intro', type: 'string'}),
 ]);
 
 /* ------------------------------------------------------------------ */
@@ -380,6 +426,24 @@ export const applicationHero = sectionV24(
     }),
     defineField({name: 'overlayOpacity', title: 'Overlay opacity', type: 'number', validation: (rule) => rule.min(0).max(80)}),
     defineField({name: 'breadcrumbAuto', title: 'Automatic breadcrumb', type: 'boolean', initialValue: true}),
+    // v2.5 (addendum 6)
+    defineField({
+      name: 'breadcrumbItems',
+      title: 'Breadcrumb items',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          name: 'breadcrumbItem',
+          fields: [
+            defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+            defineField({name: 'href', title: 'URL', type: 'string'}),
+          ],
+          preview: {select: {title: 'label', subtitle: 'href'}},
+        },
+      ],
+    }),
+    defineField({name: 'introBody', title: 'Intro body', type: 'text', rows: 3}),
   ],
   {headingRequired: true},
 );
@@ -440,6 +504,58 @@ export const applicationPoints = sectionV24('applicationPoints', 'Application po
       },
     ],
   }),
+  // v2.5 (addendum 6): selection block rendered inside the points section.
+  defineField({
+    name: 'selection',
+    title: 'Selection',
+    type: 'object',
+    fields: [
+      {name: 'title', title: 'Title', type: 'string'},
+      {name: 'intro', title: 'Intro', type: 'text', rows: 2},
+      {
+        name: 'columns',
+        title: 'Columns',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'applicationSelectionColumn',
+            fields: [
+              {name: 'key', title: 'Key', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+            ],
+          },
+        ],
+      },
+      {
+        name: 'rows',
+        title: 'Rows',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'applicationSelectionRow',
+            fields: [{name: 'cells', title: 'Cells', type: 'array', of: [{type: 'string'}]}],
+          },
+        ],
+      },
+      {
+        name: 'links',
+        title: 'Links',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'applicationSelectionLink',
+            fields: [
+              {name: 'label', title: 'Label', type: 'string'},
+              {name: 'href', title: 'URL', type: 'string'},
+            ],
+          },
+        ],
+      },
+    ],
+  }),
 ]);
 
 export const applicationSelection = sectionV24('applicationSelection', 'Application selection', [
@@ -469,6 +585,8 @@ export const applicationSelection = sectionV24('applicationSelection', 'Applicat
     ],
   }),
   defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+  // v2.5 (addendum 6)
+  defineField({name: 'table', title: 'Selection table', type: 'richTable'}),
 ]);
 
 export const briefPanel = sectionV24(
@@ -480,11 +598,22 @@ export const briefPanel = sectionV24(
     defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
     defineField({name: 'emailFallback', title: 'Email fallback', type: 'string'}),
     defineField({name: 'showFormAnchor', title: 'Show form anchor', type: 'boolean', initialValue: true}),
+    // v2.5 (addendum 6)
+    defineField({name: 'note', title: 'Note', type: 'string'}),
+    defineField({name: 'href', title: 'CTA URL', type: 'string', description: 'Defaults to /contact?application={slug}.'}),
   ],
   {headingRequired: true},
 );
 
 export const numberRow = sectionV24('numberRow', 'Number row', [
+  // v2.5 (addendum 6): `process` renders span + h3 + p steps.
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['stats', 'process'], layout: 'radio'},
+    initialValue: 'stats',
+  }),
   defineField({
     name: 'items',
     title: 'Items',
@@ -498,6 +627,10 @@ export const numberRow = sectionV24('numberRow', 'Number row', [
           defineField({name: 'value', title: 'Value', type: 'number', validation: (rule) => rule.required()}),
           defineField({name: 'suffix', title: 'Suffix', type: 'string'}),
           defineField({name: 'label', title: 'Label', type: 'string', validation: (rule) => rule.required()}),
+          // v2.5 (addendum 6)
+          {name: 'index', title: 'Index label', type: 'string'},
+          {name: 'title', title: 'Title', type: 'string'},
+          {name: 'description', title: 'Description', type: 'text', rows: 2},
         ],
         preview: {select: {title: 'label', subtitle: 'value'}},
       },
@@ -534,8 +667,20 @@ export const blogSidebar = sectionV24('blogSidebar', 'Blog sidebar', [
     title: 'Blocks',
     type: 'array',
     of: [{type: 'string'}],
-    options: {list: ['blogCategories', 'blogFilterList', 'ctaBanner', 'newsletter']},
+    options: {list: ['blogCategories', 'blogFilterList', 'sidebarContact', 'ctaBanner', 'newsletter']},
     validation: (rule) => rule.required().min(1).max(4),
+  }),
+  // v2.5 (addendum 7)
+  defineField({
+    name: 'sidebarContact',
+    title: 'Sidebar contact',
+    type: 'object',
+    fields: [
+      {name: 'heading', title: 'Heading', type: 'string'},
+      {name: 'body', title: 'Body', type: 'text', rows: 2},
+      {name: 'ctaLabel', title: 'CTA label', type: 'string'},
+      {name: 'ctaHref', title: 'CTA URL', type: 'string'},
+    ],
   }),
 ]);
 
@@ -642,6 +787,8 @@ export const contactAside = sectionV24('contactAside', 'Contact aside', [
       },
     ],
   }),
+  // v2.5 (addendum 8)
+  defineField({name: 'smallNote', title: 'Small note', type: 'text', rows: 2}),
 ]);
 
 export const socialBlock = sectionV24('socialBlock', 'Social block', [
@@ -699,6 +846,104 @@ export const contactGrid = sectionV24('contactGrid', 'Contact grid', [
     ],
   }),
   defineField({name: 'showAddressBlock', title: 'Show address block', type: 'boolean', initialValue: true}),
+  // v2.5 (addendum 8): single container with aside + form.
+  defineField({
+    name: 'variant',
+    title: 'Variant',
+    type: 'string',
+    options: {list: ['grid', 'contactPage'], layout: 'radio'},
+    initialValue: 'grid',
+  }),
+  defineField({
+    name: 'aside',
+    title: 'Aside',
+    type: 'object',
+    fields: [
+      {name: 'heading', title: 'Heading', type: 'string'},
+      {name: 'body', title: 'Body', type: 'text', rows: 2},
+      {name: 'hours', title: 'Hours', type: 'string'},
+      {name: 'address', title: 'Address', type: 'text', rows: 3},
+      {
+        name: 'channels',
+        title: 'Channels',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'contactGridChannel',
+            fields: [
+              {name: 'type', title: 'Type', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+              {name: 'value', title: 'Value', type: 'string'},
+              {name: 'href', title: 'URL', type: 'string'},
+              {name: 'lines', title: 'Lines', type: 'array', of: [{type: 'string'}]},
+            ],
+          },
+        ],
+      },
+      {name: 'smallNote', title: 'Small note', type: 'text', rows: 2},
+      {name: 'mapEmbedUrl', title: 'Map embed URL', type: 'url'},
+    ],
+  }),
+  defineField({
+    name: 'form',
+    title: 'Form',
+    type: 'object',
+    fields: [
+      {name: 'heading', title: 'Heading', type: 'string'},
+      {name: 'fields', title: 'Fields', type: 'array', of: [{type: 'string'}]},
+      {
+        name: 'requestOptions',
+        title: 'Request options',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'contactRequestOption',
+            fields: [
+              {name: 'value', title: 'Value', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+            ],
+          },
+        ],
+      },
+      {
+        name: 'productOptions',
+        title: 'Product options',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'contactProductOption',
+            fields: [
+              {name: 'value', title: 'Value', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+            ],
+          },
+        ],
+      },
+      {
+        name: 'applicationOptions',
+        title: 'Application options',
+        type: 'array',
+        of: [
+          {
+            type: 'object',
+            name: 'contactApplicationOption',
+            fields: [
+              {name: 'value', title: 'Value', type: 'string'},
+              {name: 'label', title: 'Label', type: 'string'},
+            ],
+          },
+        ],
+      },
+      {name: 'consentLabel', title: 'Consent label', type: 'text', rows: 3},
+      {name: 'consentHref', title: 'Consent link URL', type: 'string'},
+      {name: 'formNote', title: 'Form note', type: 'string'},
+      {name: 'responsePromise', title: 'Response promise', type: 'string'},
+      {name: 'successInline', title: 'Inline success', type: 'boolean'},
+    ],
+  }),
 ]);
 
 export const sectionTypesV24 = [

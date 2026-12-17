@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "rootDir": "lib/sanity/render",
+    "outDir": "/tmp/flaia-sanity-render",
+    "noEmit": false
+  },
+  "include": ["lib/sanity/render/**/*.ts"]
+}

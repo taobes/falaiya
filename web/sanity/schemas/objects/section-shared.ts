@@ -13,6 +13,8 @@ export const imageWithAlt = (name = 'image', required = true) =>
         type: 'string',
         validation: (rule) => (required ? rule.required() : rule),
       }),
+      // v2.5 (addendum 2.1): optional figcaption. Never substitute for alt.
+      defineField({name: 'caption', title: 'Caption', type: 'string'}),
     ],
   });
 
@@ -41,6 +43,8 @@ export const portableBody = defineField({
       },
     },
     {type: 'image', options: {hotspot: true}, fields: [{name: 'alt', type: 'string', title: 'Alt text'}]},
+    // v2.5 (addendum 2.2): content tables are only allowed inside rich text.
+    {type: 'richTable'},
   ],
 });
 

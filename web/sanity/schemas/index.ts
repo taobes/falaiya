@@ -17,6 +17,7 @@ import {pageSection} from './objects/pageSection';
 import {allSectionTypes} from './objects/section-registry';
 import {sectionItem} from './objects/section-shared';
 import {articleMeta} from './objects/sections-v24';
+import {richTable} from './objects/rich-table';
 
 export const schemaTypes = [
   page,
@@ -38,5 +39,6 @@ export const schemaTypes = [
   pageSection,
   sectionItem,
   articleMeta,
+  richTable,
   ...allSectionTypes,
 ];

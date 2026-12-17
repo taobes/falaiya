@@ -59,6 +59,8 @@ export const blogPost = defineType({
           },
         },
         {type: 'image', options: {hotspot: true}, fields: [{name: 'alt', type: 'string', title: 'Alt text'}]},
+        // v2.5 (addendum 7)
+        {type: 'richTable'},
       ],
       validation: (rule) => rule.required(),
     }),
@@ -84,6 +86,50 @@ export const blogPost = defineType({
       ],
     }),
     defineField({name: 'featured', title: 'Featured', type: 'boolean', initialValue: false}),
+    // v2.5 (addendum 7): article detail layout pieces.
+    defineField({
+      name: 'articleContents',
+      title: 'Article contents',
+      type: 'object',
+      fields: [
+        defineField({name: 'enabled', title: 'Enabled', type: 'boolean', initialValue: true}),
+        defineField({name: 'heading', title: 'Heading', type: 'string'}),
+      ],
+    }),
+    defineField({
+      name: 'articleSidebar',
+      title: 'Article sidebar',
+      type: 'object',
+      fields: [
+        defineField({name: 'relatedProductsHeading', title: 'Related products heading', type: 'string'}),
+        defineField({
+          name: 'relatedProducts',
+          title: 'Related products',
+          type: 'array',
+          of: [{type: 'reference', to: [{type: 'productFamily'}]}],
+        }),
+        defineField({name: 'relatedApplicationHeading', title: 'Related application heading', type: 'string'}),
+        defineField({name: 'relatedApplication', title: 'Related application', type: 'string'}),
+        defineField({name: 'moreArticlesHeading', title: 'More articles heading', type: 'string'}),
+        defineField({
+          name: 'moreArticles',
+          title: 'More articles',
+          type: 'array',
+          of: [{type: 'reference', to: [{type: 'blogPost'}]}],
+        }),
+      ],
+    }),
+    defineField({
+      name: 'articleNext',
+      title: 'Article next',
+      type: 'object',
+      fields: [
+        defineField({name: 'backLabel', title: 'Back label', type: 'string'}),
+        defineField({name: 'backHref', title: 'Back URL', type: 'string'}),
+        defineField({name: 'ctaLabel', title: 'CTA label', type: 'string'}),
+        defineField({name: 'ctaHref', title: 'CTA URL', type: 'string'}),
+      ],
+    }),
     defineField({name: 'seo', title: 'SEO', type: 'seo', validation: (rule) => rule.required()}),
     defineField({
       name: 'translationStatus',
