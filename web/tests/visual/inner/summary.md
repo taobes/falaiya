@@ -1,6 +1,6 @@
 # Inner pages visual + DOM baseline
 
-Generated: 2026-12-18T10:28:02.313Z
+Generated: 2026-12-18T13:06:12.025Z
 New site: http://127.0.0.1:3100
 Cases: 420 (28 pages × 3 locales × 5 viewports)
 Pages with pixel diff: 84
@@ -10,7 +10,7 @@ D07 disclaimer removals are normalized in the reference copy and listed separate
 
 | Locale | Page | Route | Max pixel diff | Max DOM diffs | Height deltas |
 | --- | --- | --- | ---: | ---: | --- |
-| ar | about | /about | 8619 | 6 | 0, 0, 0, 0, 0 |
+| ar | about | /about | 8615 | 6 | 0, 0, 0, 0, 0 |
 | ar | application-bakery | /applications/bakery | 8615 | 8 | 0, 0, 0, 0, 0 |
 | ar | application-beverages | /applications/beverages | 8615 | 7 | 0, 0, 0, 0, 0 |
 | ar | application-chocolate | /applications/chocolate | 8615 | 6 | 0, 0, 0, 0, 0 |

@@ -1,0 +1,5 @@
+## with x-forwarded-proto: https (Vercel-like)
+link: <https://www.flaiafood.com/>; rel="alternate"; hreflang="en", <https://www.flaiafood.com/ru>; rel="alternate"; hreflang="ru", <https://www.flaiafood.com/ar>; rel="alternate"; hreflang="ar", <https://www.flaiafood.com/>; rel="alternate"; hreflang="x-default"
+
+## without the header (local http)
+link: <http://www.flaiafood.com/>; rel="alternate"; hreflang="en", <http://www.flaiafood.com/ru>; rel="alternate"; hreflang="ru", <http://www.flaiafood.com/ar>; rel="alternate"; hreflang="ar", <http://www.flaiafood.com/>; rel="alternate"; hreflang="x-default"

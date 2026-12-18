@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:30:26.072Z",
+  "generatedAt": "2026-12-18T13:07:54.763Z",
   "rows": [
     {
       "locale": "en",
@@ -29,21 +29,6 @@
         "maxY": 1195,
         "minX": 206,
         "maxX": 632
-      }
-    },
-    {
-      "locale": "ar",
-      "key": "about",
-      "viewport": "desktop",
-      "width": 1440,
-      "total": 5871,
-      "above": 5862,
-      "below": 9,
-      "belowBox": {
-        "minY": 713,
-        "maxY": 1203,
-        "minX": 838,
-        "maxX": 1264
       }
     },
     {
@@ -138,21 +123,6 @@
     },
     {
       "locale": "ar",
-      "key": "about",
-      "viewport": "bp-1179",
-      "width": 1179,
-      "total": 5106,
-      "above": 5100,
-      "below": 6,
-      "belowBox": {
-        "minY": 622,
-        "maxY": 1111,
-        "minX": 697,
-        "maxX": 849
-      }
-    },
-    {
-      "locale": "ar",
       "key": "quality",
       "viewport": "tablet",
       "width": 768,
@@ -194,21 +164,6 @@
         "maxY": 1104,
         "minX": 128,
         "maxX": 263
-      }
-    },
-    {
-      "locale": "ru",
-      "key": "about",
-      "viewport": "bp-1181",
-      "width": 1181,
-      "total": 8553,
-      "above": 8548,
-      "below": 5,
-      "belowBox": {
-        "minY": 620,
-        "maxY": 1109,
-        "minX": 128,
-        "maxX": 264
       }
     },
     {
@@ -374,36 +329,6 @@
         "maxY": 1128,
         "minX": 38,
         "maxX": 156
-      }
-    },
-    {
-      "locale": "ar",
-      "key": "about",
-      "viewport": "mobile",
-      "width": 390,
-      "total": 825,
-      "above": 821,
-      "below": 4,
-      "belowBox": {
-        "minY": 596,
-        "maxY": 1406,
-        "minX": 43,
-        "maxX": 161
-      }
-    },
-    {
-      "locale": "ar",
-      "key": "about",
-      "viewport": "tablet",
-      "width": 768,
-      "total": 8619,
-      "above": 8615,
-      "below": 4,
-      "belowBox": {
-        "minY": 606,
-        "maxY": 1069,
-        "minX": 419,
-        "maxX": 544
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:28:02.292Z",
+  "generatedAt": "2026-12-18T13:06:12.001Z",
   "newBase": "http://127.0.0.1:3100",
   "results": [
     {
@@ -17784,11 +17784,11 @@
       "referenceHeight": 2736,
       "newHeight": 2736,
       "heightDelta": 0,
-      "diffPixels": 8553,
-      "diffRatio": 0.0026469911018019224,
+      "diffPixels": 8548,
+      "diffRatio": 0.0026454436967383176,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-about-bp-1181.png",
       "dom": {
-        "diffCount": 6,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -17811,48 +17811,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[2] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "Лаборатория пищевых применений",
-              "src": "/laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "Лаборатория пищевых применений",
-              "src": "/a0b45ece0fe71751d693b55cc42c0c2c4f9afd32-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "Аналитическая лаборатория с измерительным оборудованием",
-              "src": "/analytical-laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "Аналитическая лаборатория с измерительным оборудованием",
-              "src": "/9fbb05125b59c757aa9e3f0c56f4e210ee3846f7-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "Лаборант оценивает образец пищевого ингредиента",
-              "src": "/ingredient-evaluation.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "Лаборант оценивает образец пищевого ингредиента",
-              "src": "/af46215669b6c7352839c2a098949afe46d092b2-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -26702,7 +26660,7 @@
       "diffRatio": 0.001169530456912159,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-product-gms-bp-1181.png",
       "dom": {
-        "diffCount": 5,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -26725,36 +26683,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "600",
-              "height": "400",
-              "alt": "GMS · Предоставленная фотография образца",
-              "src": "/gms.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "400",
-              "alt": "GMS · Предоставленная фотография образца",
-              "src": "/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "GMS — вид 1 · Предоставленная фотография образца",
-              "src": "/gms.webp"
-            },
-            "next": {
-              "width": "1200",
-              "height": "675",
-              "alt": "GMS — вид 1 · Предоставленная фотография образца",
-              "src": "/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -27353,7 +27281,7 @@
       "diffRatio": 0.0002670815273106599,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-product-pge-mobile.png",
       "dom": {
-        "diffCount": 9,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -27376,96 +27304,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[2] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -27506,7 +27344,7 @@
       "diffRatio": 0.0017576962265879012,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-product-pge-tablet.png",
       "dom": {
-        "diffCount": 9,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -27529,96 +27367,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[2] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -27659,7 +27407,7 @@
       "diffRatio": 0.0009410739201256731,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-product-pge-bp-1179.png",
       "dom": {
-        "diffCount": 9,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -27682,96 +27430,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[2] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -27812,7 +27470,7 @@
       "diffRatio": 0.0011845441790384176,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ru-product-pge-bp-1181.png",
       "dom": {
-        "diffCount": 9,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -27835,96 +27493,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "400",
-              "alt": "PGE · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[1] > div[2] > div[0] > div[0] > div[1] > a[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "120",
-              "height": "80",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 1 · Предоставленная каталожная фотография",
-              "src": "/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-2.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 2 · Предоставленная каталожная фотография",
-              "src": "/2fe7f73de0985fb732572faa8949bd335bc0de75-600x378.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[7] > div[1] > figure[2] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/pge-catalogue-3.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "PGE — вид 3 · Предоставленная каталожная фотография",
-              "src": "/c1c322d5916147e460145f9012ef82bd62c28a43-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -33559,11 +33127,11 @@
       "referenceHeight": 4185,
       "newHeight": 4185,
       "heightDelta": 0,
-      "diffPixels": 825,
-      "diffRatio": 0.0005054682474037313,
+      "diffPixels": 821,
+      "diffRatio": 0.0005030174922648041,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ar-about-mobile.png",
       "dom": {
-        "diffCount": 6,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -33586,48 +33154,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[2] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/a0b45ece0fe71751d693b55cc42c0c2c4f9afd32-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/analytical-laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/9fbb05125b59c757aa9e3f0c56f4e210ee3846f7-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/ingredient-evaluation.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/af46215669b6c7352839c2a098949afe46d092b2-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -33664,11 +33190,11 @@
       "referenceHeight": 2887,
       "newHeight": 2887,
       "heightDelta": 0,
-      "diffPixels": 8619,
-      "diffRatio": 0.0038873073259438865,
+      "diffPixels": 8615,
+      "diffRatio": 0.003885503261748066,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ar-about-tablet.png",
       "dom": {
-        "diffCount": 6,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -33691,48 +33217,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[2] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/a0b45ece0fe71751d693b55cc42c0c2c4f9afd32-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/analytical-laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/9fbb05125b59c757aa9e3f0c56f4e210ee3846f7-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/ingredient-evaluation.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/af46215669b6c7352839c2a098949afe46d092b2-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -33769,11 +33253,11 @@
       "referenceHeight": 2730,
       "newHeight": 2730,
       "heightDelta": 0,
-      "diffPixels": 5106,
-      "diffRatio": 0.001586369525300823,
+      "diffPixels": 5100,
+      "diffRatio": 0.0015845054012992945,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ar-about-bp-1179.png",
       "dom": {
-        "diffCount": 6,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -33796,48 +33280,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[2] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/a0b45ece0fe71751d693b55cc42c0c2c4f9afd32-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/analytical-laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/9fbb05125b59c757aa9e3f0c56f4e210ee3846f7-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/ingredient-evaluation.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/af46215669b6c7352839c2a098949afe46d092b2-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",
@@ -33979,11 +33421,11 @@
       "referenceHeight": 2708,
       "newHeight": 2708,
       "heightDelta": 0,
-      "diffPixels": 5871,
-      "diffRatio": 0.0015055699162973904,
+      "diffPixels": 5862,
+      "diffRatio": 0.0015032619399310684,
       "diffFile": "/workspace/falaiya-tx3umhdh/web/tests/visual/inner/diffs/ar-about-desktop.png",
       "dom": {
-        "diffCount": 6,
+        "diffCount": 3,
         "diffs": [
           {
             "path": "body > header[2] > div[0] > a[0] > img[0]",
@@ -34006,48 +33448,6 @@
             "kind": "tag",
             "reference": "details",
             "next": "button"
-          },
-          {
-            "path": "body > main[3] > section[2] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر التطبيقات الغذائية",
-              "src": "/a0b45ece0fe71751d693b55cc42c0c2c4f9afd32-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[0] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/analytical-laboratory.webp"
-            },
-            "next": {
-              "width": "800",
-              "height": "533",
-              "alt": "مختبر تحليلي مجهز بأجهزة المختبر",
-              "src": "/9fbb05125b59c757aa9e3f0c56f4e210ee3846f7-800x533.webp"
-            }
-          },
-          {
-            "path": "body > main[3] > section[3] > div[0] > figure[1] > img[0]",
-            "kind": "attrs",
-            "reference": {
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/ingredient-evaluation.webp"
-            },
-            "next": {
-              "width": "600",
-              "height": "378",
-              "alt": "فني مختبر يقيّم عينة من مكون غذائي",
-              "src": "/af46215669b6c7352839c2a098949afe46d092b2-600x378.webp"
-            }
           },
           {
             "path": "body > footer[5] > div[0] > div[0] > a[0] > img[0]",

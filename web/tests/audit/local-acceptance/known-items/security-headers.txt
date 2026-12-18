@@ -1,0 +1,22 @@
+## GET / (production build, ENQUIRY_MAIL_PROVIDER=mock)
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Strict-Transport-Security: max-age=31536000
+link: <http://127.0.0.1:3100/>; rel="alternate"; hreflang="en", <http://127.0.0.1:3100/ru>; rel="alternate"; hreflang="ru", <http://127.0.0.1:3100/ar>; rel="alternate"; hreflang="ar", <http://127.0.0.1:3100/>; rel="alternate"; hreflang="x-default"
+
+## GET /ru
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Strict-Transport-Security: max-age=31536000
+
+## POST /api/enquiry
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Strict-Transport-Security: max-age=31536000
+
+## dev server (NODE_ENV=development) /
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
