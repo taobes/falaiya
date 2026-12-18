@@ -436,7 +436,9 @@ export function renderContact(doc: Dict, ctx: RenderContext): string {
   )}${form.submitArrow === false ? '' : '<span>›</span>'}</button><span class="form-note">${esc(
     form.formNote ?? '',
   )}</span></div></div>`;
-  const honeypot = `<div class="full" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>${esc(
+  // Visually hidden with a clip rect instead of an off-screen offset: a
+  // negative left offset still extends the scrollable area under dir="rtl".
+  const honeypot = `<div class="full" aria-hidden="true" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap"><label>${esc(
     form.honeypotLabel ?? 'Website',
   )}<input name="website" tabindex="-1" autocomplete="off" maxlength="200"></label></div>`;
   const status = `<div class="full"><div id="${esc(form.statusId ?? 'enquiry-status')}" class="form-feedback" role="status" aria-live="polite" hidden></div></div>`;

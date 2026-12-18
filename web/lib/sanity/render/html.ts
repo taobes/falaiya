@@ -65,14 +65,15 @@ export function renderImage(
 ): string {
   if (!image) return '';
   const size = dimensions(image);
+  // Always emit `alt`, even when it is empty: a decorative image needs `alt=""`,
+  // and a missing attribute makes screen readers fall back to the file name.
   return `<img${attrs({
     src: imageUrl(image),
     class: options.className,
     loading: options.loading,
     width: options.width ?? size.width,
     height: options.height ?? size.height,
-    alt: options.alt ?? image.alt ?? '',
-  })}>`;
+  })} alt="${esc(options.alt ?? image.alt ?? '')}">`;
 }
 
 export function renderFigure(

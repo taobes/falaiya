@@ -100,7 +100,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5764,
+    "chars": 5841,
     "jsonLd": 1
   },
   {
@@ -316,7 +316,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5802,
+    "chars": 5879,
     "jsonLd": 1
   },
   {
@@ -532,7 +532,7 @@
     "key": "contact",
     "path": "/contact",
     "template": "contact",
-    "chars": 5615,
+    "chars": 5692,
     "jsonLd": 1
   },
   {
