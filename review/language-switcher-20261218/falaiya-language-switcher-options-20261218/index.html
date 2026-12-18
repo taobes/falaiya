@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flaia 语言切换器方案对比 · 2026-12-18</title>
+<style>
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f6f3;color:#1c241e;font:14px/1.7 "Noto Sans CJK SC","Noto Sans SC",Arial,sans-serif}
+  .page{max-width:1720px;margin:0 auto;padding:40px 48px 80px}
+  .kicker{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#5f7061;background:#e6ece2;border:1px solid #d3ddcd;border-radius:999px;padding:3px 11px}
+  h1{font-size:26px;line-height:1.35;margin:14px 0 8px}
+  h2{font-size:18px;margin:44px 0 6px}
+  h2 small{font-weight:400;color:#71806f;font-size:13px;margin-left:8px}
+  p{margin:0 0 10px}
+  .sub{color:#4d5a4f}
+  .meta{color:#7a877c;font-size:12.5px}
+  table{border-collapse:collapse;background:#fff;border:1px solid #dfe6da;border-radius:10px;overflow:hidden;width:100%;margin-top:10px}
+  th,td{border-bottom:1px solid #edf1e9;padding:9px 12px;text-align:left;font-size:13px;vertical-align:top}
+  thead th{background:#eef3ea;font-size:12px;color:#4f5d4f;white-space:nowrap}
+  tbody th{font-weight:700;color:#1f3d27;background:#f7f9f4;white-space:nowrap}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap;color:#3f4c41}
+  .card{background:#fff;border:1px solid #dfe6da;border-radius:12px;padding:16px 18px 18px;margin-top:14px}
+  .card img{display:block;width:100%;height:auto;border:1px solid #e6ebe2;border-radius:8px}
+  .card.cap img{max-width:100%}
+  .cap-line{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin:10px 0 0;font-size:12.5px;color:#6a7769}
+  .cap-line a{color:#2f5d3a;text-decoration:none;border-bottom:1px solid #b9cbb2}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .split.tight{grid-template-columns:1fr}
+  .note{background:#fff8e6;border:1px solid #f0d69a;border-radius:10px;padding:12px 16px;margin-top:16px;font-size:13px}
+  .note b{color:#7a5b12}
+  ul{margin:6px 0 0;padding-left:20px}
+  li{margin:2px 0}
+  .files{font-size:12.5px;color:#5f6d5e}
+  .files code{background:#eaeFE6;padding:1px 5px;border-radius:3px}
+  .badge{display:inline-block;font-size:11px;font-weight:700;color:#1f5d32;background:#e3f0dd;border:1px solid #c4dbb9;border-radius:4px;padding:0 6px}
+  footer{margin-top:44px;color:#7a877c;font-size:12px;border-top:1px solid #dfe6da;padding-top:14px}
+</style>
+</head>
+<body>
+<div class="page">
+  <span class="kicker">Flaia · Header language switcher</span>
+  <h1>语言切换器：现状 vs 方案 1 vs 方案 3</h1>
+  <p class="sub">真实页头对比：DOM 抓取自生产构建（<code>/</code>、<code>/ru</code>），CSS 为当次构建产物（<code>_next/static/chunks/*.css</code>，含 <code>site.css</code>）；仅在 mockup 副本追加覆盖样式，<b>生产代码未改动</b>。</p>
+  <p class="meta">生成时间 2026-12-18T04:04:19.895Z　·　应用 http://127.0.0.1:3100　·　Chromium DPR 1 / 2　·　视口 1440×900 与 390×844　·　12 组状态全部实测</p>
+
+  <h2>一、结论速览 <small>点击区与右侧内边距均为实测值</small></h2>
+  <table>
+    <thead>
+      <tr><th>方案</th><th>桌面 1440</th><th>手机 390</th><th>点击区高</th><th>右侧内边距</th><th>距视口（桌面 / 手机）</th><th>导航</th><th>横向溢出</th></tr>
+    </thead>
+    <tbody>
+<tr>
+      <th>现状（当前线上）</th>
+      <td>EN + ⌄</td>
+      <td>EN + ⌄</td>
+      <td class="num">19px</td>
+      <td class="num">0px</td>
+      <td class="num">100px / 18px</td>
+      <td>单行</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <th>方案 1</th>
+      <td>🌐 English ▾ 胶囊</td>
+      <td>🌐 EN ▾ 胶囊</td>
+      <td class="num">44px</td>
+      <td class="num">12px</td>
+      <td class="num">112px / 30px</td>
+      <td>单行</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <th>方案 3</th>
+      <td>EN + ⌄ 原位放大</td>
+      <td>EN + ⌄ 原位放大</td>
+      <td class="num">44px</td>
+      <td class="num">12px</td>
+      <td class="num">112px / 30px</td>
+      <td>单行</td>
+      <td>无</td>
+    </tr>
+    </tbody>
+  </table>
+  <p class="meta" style="margin-top:8px">「右侧内边距」= 语言切换器右边缘到页头容器（<code>.wrap</code>）右边缘的距离；「距视口」= 到浏览器窗口右边缘的实测距离。方案 1 / 方案 3 均满足 12px 内边距、44px 点击高度、不裁切。</p>
+
+  <h2>二、桌面 1440 · 英文（EN） <small>三行：现状 / 方案 1 / 方案 3</small></h2>
+  <div class="card">
+    <img src="compare-desktop-en.png" alt="桌面 1440 英文：现状、方案 1、方案 3 对比">
+    <div class="cap-line"><span>原图 1640×844（页头按 1440 原始像素输出）</span><a href="compare-desktop-en.png">打开 PNG</a><a href="compare-desktop-en.html">打开可交互 HTML</a></div>
+  </div>
+
+  <h2>三、手机 390 · 英文（EN） <small>方案 1 用 🌐 EN ▾，方案 3 保留 EN + ⌄</small></h2>
+  <div class="card">
+    <img src="compare-mobile-en.png" alt="手机 390 英文：现状、方案 1、方案 3 对比">
+    <div class="cap-line"><span>原图 550×1023（页头按 390 原始像素输出，未缩放）</span><a href="compare-mobile-en.png">打开 PNG</a><a href="compare-mobile-en.html">打开可交互 HTML</a></div>
+  </div>
+
+  <h2>四、俄文 Русский · 桌面 1440 <small>验证最长语言名</small></h2>
+  <div class="card">
+    <img src="compare-desktop-ru.png" alt="桌面 1440 俄文：现状、方案 1、方案 3 对比">
+    <div class="cap-line"><span>方案 1 胶囊宽 114px，导航宽 545px（与现状一致），仍为单行，无换行、无挤压</span><a href="compare-desktop-ru.png">打开 PNG</a><a href="compare-desktop-ru.html">打开可交互 HTML</a></div>
+  </div>
+
+  <h2>五、放大细节 <small>2× 设备像素比，含页头分隔线与右侧安全边距</small></h2>
+  <div class="split">
+    <div class="card"><img src="zoom-desktop-en.png" alt="桌面语言切换器放大细节"><div class="cap-line"><span>桌面 1440 · EN</span><a href="zoom-desktop-en.png">打开 PNG</a></div></div>
+    <div class="card"><img src="zoom-mobile-en.png" alt="手机语言切换器放大细节"><div class="cap-line"><span>手机 390 · EN</span><a href="zoom-mobile-en.png">打开 PNG</a></div></div>
+  </div>
+  <div class="card"><img src="zoom-desktop-ru.png" alt="俄文语言切换器放大细节"><div class="cap-line"><span>桌面 1440 · Русский</span><a href="zoom-desktop-ru.png">打开 PNG</a></div></div>
+
+  <h2>六、实测数据 <small>12 组状态（2 语种 × 3 方案 × 2 视口）</small></h2>
+  <table>
+    <thead><tr><th>语种</th><th>方案</th><th>视口宽</th><th>点击区高</th><th>点击区宽</th><th>右侧内边距</th><th>距视口</th><th>导航行数</th><th>导航宽</th><th>横向溢出</th></tr></thead>
+    <tbody>
+<tr>
+      <td>EN</td>
+      <td>current</td>
+      <td class="num">1440</td>
+      <td class="num">19px</td>
+      <td class="num">55px</td>
+      <td class="num">0px</td>
+      <td class="num">100px</td>
+      <td class="num">1</td>
+      <td class="num">542px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>EN</td>
+      <td>v1</td>
+      <td class="num">1440</td>
+      <td class="num">44px</td>
+      <td class="num">108px</td>
+      <td class="num">12px</td>
+      <td class="num">112px</td>
+      <td class="num">1</td>
+      <td class="num">542px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>EN</td>
+      <td>v3</td>
+      <td class="num">1440</td>
+      <td class="num">44px</td>
+      <td class="num">92px</td>
+      <td class="num">12px</td>
+      <td class="num">112px</td>
+      <td class="num">1</td>
+      <td class="num">542px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>current</td>
+      <td class="num">1440</td>
+      <td class="num">19px</td>
+      <td class="num">56px</td>
+      <td class="num">0px</td>
+      <td class="num">100px</td>
+      <td class="num">1</td>
+      <td class="num">545px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>v1</td>
+      <td class="num">1440</td>
+      <td class="num">44px</td>
+      <td class="num">114px</td>
+      <td class="num">12px</td>
+      <td class="num">112px</td>
+      <td class="num">1</td>
+      <td class="num">545px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>v3</td>
+      <td class="num">1440</td>
+      <td class="num">44px</td>
+      <td class="num">93px</td>
+      <td class="num">12px</td>
+      <td class="num">112px</td>
+      <td class="num">1</td>
+      <td class="num">545px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>EN</td>
+      <td>current</td>
+      <td class="num">390</td>
+      <td class="num">19px</td>
+      <td class="num">55px</td>
+      <td class="num">0px</td>
+      <td class="num">18px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>EN</td>
+      <td>v1</td>
+      <td class="num">390</td>
+      <td class="num">44px</td>
+      <td class="num">67px</td>
+      <td class="num">12px</td>
+      <td class="num">30px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>EN</td>
+      <td>v3</td>
+      <td class="num">390</td>
+      <td class="num">44px</td>
+      <td class="num">86px</td>
+      <td class="num">12px</td>
+      <td class="num">30px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>current</td>
+      <td class="num">390</td>
+      <td class="num">19px</td>
+      <td class="num">56px</td>
+      <td class="num">0px</td>
+      <td class="num">18px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>v1</td>
+      <td class="num">390</td>
+      <td class="num">44px</td>
+      <td class="num">68px</td>
+      <td class="num">12px</td>
+      <td class="num">30px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+<tr>
+      <td>RU</td>
+      <td>v3</td>
+      <td class="num">390</td>
+      <td class="num">44px</td>
+      <td class="num">86px</td>
+      <td class="num">12px</td>
+      <td class="num">30px</td>
+      <td class="num">1</td>
+      <td class="num">0px</td>
+      <td>无</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <h2>七、可信度校验 <small>「现状」不是重画的</small></h2>
+  <div class="note">
+    <b>像素级对齐：</b>把 mockup 副本中的「现状」页头与真实页面 <code>/</code>、<code>/ru</code> 的页头逐像素比对，像素差全部为 <b>0</b>：
+    <ul>
+      <li>EN 1440：顶部信息条 0 / 页头 0（页头 1440×87）</li>
+      <li>RU 1440：0 / 0（页头 1440×87）</li>
+      <li>EN 390：0 / 0（页头 390×77）　·　RU 390：0 / 0（页头 390×81）</li>
+    </ul>
+    这说明方案 1 / 方案 3 的差异确实只来自新增的覆盖样式，而不是重新画的示意图。
+  </div>
+
+  <h2>八、方案差异与取舍 <small>供选择参考</small></h2>
+  <div class="split tight">
+    <div class="card">
+      <p><b>方案 1 · 胶囊 + 🌐 + 语言名</b></p>
+      <ul>
+        <li>优点：地球图标是通用「语言」隐喻，桌面直接显示 <code>English</code> 全称，用户不用猜缩写；44px 点击区达到触摸目标建议值；浅底 + 边框让入口在白色页头中更可发现。</li>
+        <li>代价：视觉重量最大，桌面多占约 58px（俄文）；手机端胶囊与 Menu 按钮并排后右侧仅余 30px 视口留白，需保持现有 12px 容器内边距才能不裁切。</li>
+        <li>适合：希望提升语言入口可发现性、并把「可切换语言」作为卖点的场景。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p><b>方案 3 · 原位放大（EN + ⌄）</b></p>
+      <ul>
+        <li>优点：完全保留现有位置与「缩写 + 箭头」形态，页头节奏不变；同样 44px 点击区与边框，点击精度问题一并解决；改动最小、回归风险最低（桌面仅多占 37px）。</li>
+        <li>代价：仍是缩写（EN / RU），首次访问者需要一次点击才能知道有哪些语言；缺少图形化语言隐喻。</li>
+        <li>适合：优先保持页头克制、只想解决「太小难点 + 无边界」问题的场景。</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="files" style="margin-top:18px">离线可开：本页、<code>compare-*.html</code>、<code>zoom-*.html</code>、<code>mockups/*.html</code> 均不依赖网络（CSS 已内联、Logo 已内嵌为 data URI）。</p>
+
+  <footer>
+    仅生成 mockup 副本用于方案评审：未修改 <code>app/</code>、<code>components/</code>、<code>styles/site.css</code>，未提交、未 push。所有样式覆盖都限定在 <code>mockups/</code> 内的 <code>body.ls-v1</code> / <code>body.ls-v3</code> 作用域。
+  </footer>
+</div>
+</body>
+</html>

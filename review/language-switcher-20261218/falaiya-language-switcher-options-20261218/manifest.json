@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-18T04:04:18.721Z",
+  "base": "http://127.0.0.1:3100",
+  "css": {
+    "en": 1,
+    "ru": 1
+  },
+  "manifest": [
+    {
+      "locale": "en",
+      "variant": "current",
+      "file": "mockups/current-en.html"
+    },
+    {
+      "locale": "en",
+      "variant": "v1",
+      "file": "mockups/v1-en.html"
+    },
+    {
+      "locale": "en",
+      "variant": "v3",
+      "file": "mockups/v3-en.html"
+    },
+    {
+      "locale": "ru",
+      "variant": "current",
+      "file": "mockups/current-ru.html"
+    },
+    {
+      "locale": "ru",
+      "variant": "v1",
+      "file": "mockups/v1-ru.html"
+    },
+    {
+      "locale": "ru",
+      "variant": "v3",
+      "file": "mockups/v3-ru.html"
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-18T04:04:19.895Z",
+  "app": "http://127.0.0.1:3100",
+  "fidelity": [
+    {
+      "locale": "en",
+      "width": 1440,
+      "utility": {
+        "widthMismatch": false,
+        "width": 1440,
+        "height": 32,
+        "diff": 0
+      },
+      "header": {
+        "widthMismatch": false,
+        "width": 1440,
+        "height": 87,
+        "diff": 0
+      }
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "utility": {
+        "widthMismatch": false,
+        "width": 1440,
+        "height": 32,
+        "diff": 0
+      },
+      "header": {
+        "widthMismatch": false,
+        "width": 1440,
+        "height": 87,
+        "diff": 0
+      }
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "utility": {
+        "widthMismatch": false,
+        "width": 390,
+        "height": 32,
+        "diff": 0
+      },
+      "header": {
+        "widthMismatch": false,
+        "width": 390,
+        "height": 77,
+        "diff": 0
+      }
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "utility": {
+        "widthMismatch": false,
+        "width": 390,
+        "height": 32,
+        "diff": 0
+      },
+      "header": {
+        "widthMismatch": false,
+        "width": 390,
+        "height": 81,
+        "diff": 0
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "locale": "en",
+      "variant": "current",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 553.2,
+        "y": 37.3,
+        "w": 541.6,
+        "h": 75.5,
+        "right": 1094.8,
+        "bottom": 112.8
+      },
+      "navLinkTops": [
+        37
+      ],
+      "navLinkRight": 1094.8,
+      "switcher": {
+        "x": 1268.1,
+        "y": 42.9,
+        "w": 71.9,
+        "h": 64.2,
+        "right": 1340,
+        "bottom": 107.1
+      },
+      "summary": {
+        "x": 1285.1,
+        "y": 64.9,
+        "w": 54.9,
+        "h": 19.2,
+        "right": 1340,
+        "bottom": 84.1
+      },
+      "rightGap": 100,
+      "wraps": 1,
+      "summaryText": "EN",
+      "summaryLineHeight": "19.2px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -173.3,
+      "strip": "en-current-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 0,
+      "navWidth": 541.6,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "13px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "en",
+      "variant": "v1",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 494.1,
+        "y": 37.3,
+        "w": 541.6,
+        "h": 75.5,
+        "right": 1035.7,
+        "bottom": 112.8
+      },
+      "navLinkTops": [
+        37
+      ],
+      "navLinkRight": 1035.7,
+      "switcher": {
+        "x": 1209,
+        "y": 30.5,
+        "w": 119,
+        "h": 89,
+        "right": 1328,
+        "bottom": 119.5
+      },
+      "summary": {
+        "x": 1220,
+        "y": 52.5,
+        "w": 108,
+        "h": 44,
+        "right": 1328,
+        "bottom": 96.5
+      },
+      "rightGap": 112,
+      "wraps": 1,
+      "summaryText": "🌐EnglishEN",
+      "summaryLineHeight": "13px",
+      "summaryFontSize": "13px",
+      "navOverlapSwitcher": -173.3,
+      "strip": "en-v1-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 12,
+      "navWidth": 541.6,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "13px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "en",
+      "variant": "v3",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 508.3,
+        "y": 37.3,
+        "w": 541.6,
+        "h": 75.5,
+        "right": 1049.9,
+        "bottom": 112.8
+      },
+      "navLinkTops": [
+        37
+      ],
+      "navLinkRight": 1049.9,
+      "switcher": {
+        "x": 1223.3,
+        "y": 30.5,
+        "w": 104.8,
+        "h": 89,
+        "right": 1328,
+        "bottom": 119.5
+      },
+      "summary": {
+        "x": 1236.3,
+        "y": 52.5,
+        "w": 91.8,
+        "h": 44,
+        "right": 1328,
+        "bottom": 96.5
+      },
+      "rightGap": 112,
+      "wraps": 1,
+      "summaryText": "EN",
+      "summaryLineHeight": "15px",
+      "summaryFontSize": "15px",
+      "navOverlapSwitcher": -173.4,
+      "strip": "en-v3-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 12,
+      "navWidth": 541.6,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "13px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "current",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 526.2,
+        "y": 38,
+        "w": 545,
+        "h": 74,
+        "right": 1071.2,
+        "bottom": 112
+      },
+      "navLinkTops": [
+        38
+      ],
+      "navLinkRight": 1071.2,
+      "switcher": {
+        "x": 1267.4,
+        "y": 42.9,
+        "w": 72.6,
+        "h": 64.2,
+        "right": 1340,
+        "bottom": 107.1
+      },
+      "summary": {
+        "x": 1284.4,
+        "y": 64.9,
+        "w": 55.6,
+        "h": 19.2,
+        "right": 1340,
+        "bottom": 84.1
+      },
+      "rightGap": 100,
+      "wraps": 1,
+      "summaryText": "RU",
+      "summaryLineHeight": "19.2px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -196.2,
+      "strip": "ru-current-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 0,
+      "navWidth": 545,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "12px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "v1",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 462.2,
+        "y": 38,
+        "w": 545,
+        "h": 74,
+        "right": 1007.3,
+        "bottom": 112
+      },
+      "navLinkTops": [
+        38
+      ],
+      "navLinkRight": 1007.3,
+      "switcher": {
+        "x": 1203.5,
+        "y": 30.5,
+        "w": 124.5,
+        "h": 89,
+        "right": 1328,
+        "bottom": 119.5
+      },
+      "summary": {
+        "x": 1214.5,
+        "y": 52.5,
+        "w": 113.5,
+        "h": 44,
+        "right": 1328,
+        "bottom": 96.5
+      },
+      "rightGap": 112,
+      "wraps": 1,
+      "summaryText": "🌐РусскийRU",
+      "summaryLineHeight": "13px",
+      "summaryFontSize": "13px",
+      "navOverlapSwitcher": -196.2,
+      "strip": "ru-v1-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 12,
+      "navWidth": 545,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "12px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "v3",
+      "width": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 87,
+      "brand": {
+        "x": 100,
+        "y": 46,
+        "w": 170,
+        "h": 58,
+        "right": 270,
+        "bottom": 104
+      },
+      "nav": {
+        "x": 481.2,
+        "y": 38,
+        "w": 545,
+        "h": 74,
+        "right": 1026.2,
+        "bottom": 112
+      },
+      "navLinkTops": [
+        38
+      ],
+      "navLinkRight": 1026.2,
+      "switcher": {
+        "x": 1222.4,
+        "y": 30.5,
+        "w": 105.6,
+        "h": 89,
+        "right": 1328,
+        "bottom": 119.5
+      },
+      "summary": {
+        "x": 1235.4,
+        "y": 52.5,
+        "w": 92.6,
+        "h": 44,
+        "right": 1328,
+        "bottom": 96.5
+      },
+      "rightGap": 112,
+      "wraps": 1,
+      "summaryText": "RU",
+      "summaryLineHeight": "15px",
+      "summaryFontSize": "15px",
+      "navOverlapSwitcher": -196.2,
+      "strip": "ru-v3-1440.png",
+      "stripSize": [
+        1440,
+        119
+      ],
+      "headerRowRight": 1340,
+      "containerGap": 12,
+      "navWidth": 545,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "12px",
+      "menuToggle": {
+        "right": 0,
+        "w": 0,
+        "display": "none"
+      }
+    },
+    {
+      "locale": "en",
+      "variant": "current",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 77,
+      "brand": {
+        "x": 18,
+        "y": 46,
+        "w": 132,
+        "h": 48,
+        "right": 150,
+        "bottom": 94
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 307.1,
+        "y": 37.9,
+        "w": 64.9,
+        "h": 64.2,
+        "right": 372,
+        "bottom": 102.1
+      },
+      "summary": {
+        "x": 317.1,
+        "y": 59.9,
+        "w": 54.9,
+        "h": 19.2,
+        "right": 372,
+        "bottom": 79.1
+      },
+      "rightGap": 18,
+      "wraps": 1,
+      "summaryText": "EN",
+      "summaryLineHeight": "19.2px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -307.1,
+      "strip": "en-current-390.png",
+      "stripSize": [
+        390,
+        109
+      ],
+      "headerRowRight": 372,
+      "containerGap": 0,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 295.1,
+        "w": 74.8,
+        "display": "flex"
+      }
+    },
+    {
+      "locale": "en",
+      "variant": "v1",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 77,
+      "brand": {
+        "x": 18,
+        "y": 46,
+        "w": 132,
+        "h": 48,
+        "right": 150,
+        "bottom": 94
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 283.8,
+        "y": 25.5,
+        "w": 76.2,
+        "h": 89,
+        "right": 360,
+        "bottom": 114.5
+      },
+      "summary": {
+        "x": 292.8,
+        "y": 47.5,
+        "w": 67.2,
+        "h": 44,
+        "right": 360,
+        "bottom": 91.5
+      },
+      "rightGap": 30,
+      "wraps": 1,
+      "summaryText": "🌐EnglishEN",
+      "summaryLineHeight": "12px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -283.8,
+      "strip": "en-v1-390.png",
+      "stripSize": [
+        390,
+        109
+      ],
+      "headerRowRight": 372,
+      "containerGap": 12,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 271.8,
+        "w": 74.8,
+        "display": "flex"
+      }
+    },
+    {
+      "locale": "en",
+      "variant": "v3",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 77,
+      "brand": {
+        "x": 18,
+        "y": 46,
+        "w": 132,
+        "h": 48,
+        "right": 150,
+        "bottom": 94
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 263.5,
+        "y": 25.5,
+        "w": 96.5,
+        "h": 89,
+        "right": 360,
+        "bottom": 114.5
+      },
+      "summary": {
+        "x": 274.5,
+        "y": 47.5,
+        "w": 85.5,
+        "h": 44,
+        "right": 360,
+        "bottom": 91.5
+      },
+      "rightGap": 30,
+      "wraps": 1,
+      "summaryText": "EN",
+      "summaryLineHeight": "14px",
+      "summaryFontSize": "14px",
+      "navOverlapSwitcher": -263.5,
+      "strip": "en-v3-390.png",
+      "stripSize": [
+        390,
+        109
+      ],
+      "headerRowRight": 372,
+      "containerGap": 12,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 251.5,
+        "w": 74.8,
+        "display": "flex"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "current",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 81,
+      "brand": {
+        "x": 18,
+        "y": 48,
+        "w": 120,
+        "h": 48,
+        "right": 138,
+        "bottom": 96
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 306.4,
+        "y": 39.9,
+        "w": 65.6,
+        "h": 64.2,
+        "right": 372,
+        "bottom": 104.1
+      },
+      "summary": {
+        "x": 316.4,
+        "y": 61.9,
+        "w": 55.6,
+        "h": 19.2,
+        "right": 372,
+        "bottom": 81.1
+      },
+      "rightGap": 18,
+      "wraps": 1,
+      "summaryText": "RU",
+      "summaryLineHeight": "19.2px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -306.4,
+      "strip": "ru-current-390.png",
+      "stripSize": [
+        390,
+        113
+      ],
+      "headerRowRight": 372,
+      "containerGap": 0,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 292.4,
+        "w": 81.2,
+        "display": "flex"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "v1",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 81,
+      "brand": {
+        "x": 18,
+        "y": 48,
+        "w": 120,
+        "h": 48,
+        "right": 138,
+        "bottom": 96
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 283.1,
+        "y": 27.5,
+        "w": 76.9,
+        "h": 89,
+        "right": 360,
+        "bottom": 116.5
+      },
+      "summary": {
+        "x": 292.1,
+        "y": 49.5,
+        "w": 67.9,
+        "h": 44,
+        "right": 360,
+        "bottom": 93.5
+      },
+      "rightGap": 30,
+      "wraps": 1,
+      "summaryText": "🌐РусскийRU",
+      "summaryLineHeight": "12px",
+      "summaryFontSize": "12px",
+      "navOverlapSwitcher": -283.1,
+      "strip": "ru-v1-390.png",
+      "stripSize": [
+        390,
+        113
+      ],
+      "headerRowRight": 372,
+      "containerGap": 12,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 269.1,
+        "w": 81.2,
+        "display": "flex"
+      }
+    },
+    {
+      "locale": "ru",
+      "variant": "v3",
+      "width": 390,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerHeight": 81,
+      "brand": {
+        "x": 18,
+        "y": 48,
+        "w": 120,
+        "h": 48,
+        "right": 138,
+        "bottom": 96
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "navLinkTops": [
+        0
+      ],
+      "navLinkRight": 0,
+      "switcher": {
+        "x": 262.7,
+        "y": 27.5,
+        "w": 97.3,
+        "h": 89,
+        "right": 360,
+        "bottom": 116.5
+      },
+      "summary": {
+        "x": 273.7,
+        "y": 49.5,
+        "w": 86.3,
+        "h": 44,
+        "right": 360,
+        "bottom": 93.5
+      },
+      "rightGap": 30,
+      "wraps": 1,
+      "summaryText": "RU",
+      "summaryLineHeight": "14px",
+      "summaryFontSize": "14px",
+      "navOverlapSwitcher": -262.7,
+      "strip": "ru-v3-390.png",
+      "stripSize": [
+        390,
+        113
+      ],
+      "headerRowRight": 372,
+      "containerGap": 12,
+      "navWidth": 0,
+      "navLinkCount": 7,
+      "navLineCount": 1,
+      "navFontSize": "14px",
+      "menuToggle": {
+        "right": 248.7,
+        "w": 81.2,
+        "display": "flex"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "locale": "en",
+      "variant": "current",
+      "width": 1440,
+      "zoom": "en-current-1440@2x.png"
+    },
+    {
+      "locale": "en",
+      "variant": "v1",
+      "width": 1440,
+      "zoom": "en-v1-1440@2x.png"
+    },
+    {
+      "locale": "en",
+      "variant": "v3",
+      "width": 1440,
+      "zoom": "en-v3-1440@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "current",
+      "width": 1440,
+      "zoom": "ru-current-1440@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "v1",
+      "width": 1440,
+      "zoom": "ru-v1-1440@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "v3",
+      "width": 1440,
+      "zoom": "ru-v3-1440@2x.png"
+    },
+    {
+      "locale": "en",
+      "variant": "current",
+      "width": 390,
+      "zoom": "en-current-390@2x.png"
+    },
+    {
+      "locale": "en",
+      "variant": "v1",
+      "width": 390,
+      "zoom": "en-v1-390@2x.png"
+    },
+    {
+      "locale": "en",
+      "variant": "v3",
+      "width": 390,
+      "zoom": "en-v3-390@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "current",
+      "width": 390,
+      "zoom": "ru-current-390@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "v1",
+      "width": 390,
+      "zoom": "ru-v1-390@2x.png"
+    },
+    {
+      "locale": "ru",
+      "variant": "v3",
+      "width": 390,
+      "zoom": "ru-v3-390@2x.png"
+    }
+  ]
+}

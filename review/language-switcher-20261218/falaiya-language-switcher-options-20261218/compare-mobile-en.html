@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>语言切换器方案对比 · 手机 390 · 英文（EN）</title>
+<style>
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;padding:32px 40px 44px;background:#f4f6f3;color:#1d241f;font:14px/1.65 "Noto Sans CJK SC","Noto Sans SC",Arial,sans-serif}
+  .doc-head{max-width:470px}
+  .kicker{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6b7a6c;background:#e6ece2;border:1px solid #d3ddcd;border-radius:999px;padding:2px 10px}
+  h1{font-size:22px;line-height:1.35;margin:12px 0 6px}
+  p.sub{margin:0 0 4px;color:#4d5a4f;font-size:13px}
+  p.meta{margin:0;color:#7a877c;font-size:12px}
+  .rows{margin-top:22px;display:flex;flex-direction:column;gap:18px}
+  .row{background:#fff;border:1px solid #dde4d8;border-radius:10px;padding:12px 14px 14px}
+  .row-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+  .tag{font-weight:700;font-size:13px;color:#1f3d27;background:#e9f0e3;border:1px solid #cfdcc6;border-radius:6px;padding:2px 9px}
+  .row.current .tag{background:#f1f2f1;border-color:#dcdfdb;color:#465046}
+  .spec{font-size:12px;color:#63705f}
+  .row-foot{margin-top:6px;font-size:11.5px;color:#8b968b}
+  .shot{border:1px solid #e3e8df;border-radius:6px;overflow:hidden;background:#fff;width:fit-content}
+  .shot img{display:block;width:390px;height:auto}
+  .foot{max-width:470px;margin-top:20px;color:#7a877c;font-size:11.5px;line-height:1.7}
+  .foot code{background:#eaeFE6;padding:1px 4px;border-radius:3px}
+</style>
+</head>
+<body>
+<div class="doc-head">
+  <span class="kicker">Flaia · Language switcher</span>
+  <h1>语言切换器方案对比 · 手机 390 · 英文（EN）</h1>
+  <p class="sub">手机端方案 1 使用 🌐 EN ▾ 胶囊；方案 3 保持 EN + ⌄ 形式，仅放大字号、加边框、扩大点击区。</p>
+  <p class="meta">真实页头 DOM 抓取自生产构建 <code>/</code>，内联当次构建 CSS；仅在本副本追加覆盖样式，生产代码未改动。</p>
+</div>
+<div class="rows">
+<div class="row current">
+        <div class="row-head">
+          <span class="tag">现状（当前线上）</span>
+          <span class="spec">EN + ⌄ 文字链　·　点击区 19px　·　无额外右侧内边距（距视口 18px）</span>
+        </div>
+        <div class="shot"><img src="images/en-current-390.png" width="390" alt="现状（当前线上）"></div>
+        <div class="row-foot">手机 390 × 844 · 原始像素（1×）· en-current-390.png</div>
+      </div>
+<div class="row ">
+        <div class="row-head">
+          <span class="tag">方案 1</span>
+          <span class="spec">🌐 EN ▾ 胶囊　·　点击区 44px　·　边框 + 浅底　·　右侧内边距 12px（距视口 30px）</span>
+        </div>
+        <div class="shot"><img src="images/en-v1-390.png" width="390" alt="方案 1"></div>
+        <div class="row-foot">手机 390 × 844 · 原始像素（1×）· en-v1-390.png</div>
+      </div>
+<div class="row ">
+        <div class="row-head">
+          <span class="tag">方案 3</span>
+          <span class="spec">EN + ⌄ 原位放大　·　点击区 44px　·　字号 14px　·　边框　·　右侧内边距 12px（距视口 30px）</span>
+        </div>
+        <div class="shot"><img src="images/en-v3-390.png" width="390" alt="方案 3"></div>
+        <div class="row-foot">手机 390 × 844 · 原始像素（1×）· en-v3-390.png</div>
+      </div>
+</div>
+<div class="foot">截图方式：Chromium 设备像素比 1，视口 390 × 844；整条页头（顶部信息条 + 主导航）按原始像素输出，未缩放。右侧安全边距以页头容器（<code>.wrap</code>）为基准 12px；同时给出距视口边缘的实测值。</div>
+</body>
+</html>
