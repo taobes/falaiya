@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-18T10:31:02.341Z",
+  "results": [
+    {
+      "name": "dev success status",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "name": "dev success ok flag",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "dev success delivery status",
+      "expected": "sent",
+      "actual": "sent",
+      "pass": true
+    },
+    {
+      "name": "dev success reference prefix",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "honeypot status",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "name": "honeypot accepted (not sent)",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "name": "honeypot returns reference",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "invalid email status",
+      "expected": 400,
+      "actual": 400,
+      "pass": true
+    },
+    {
+      "name": "invalid email field error",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "invalid email code",
+      "expected": "VALIDATION_ERROR",
+      "actual": "VALIDATION_ERROR",
+      "pass": true
+    },
+    {
+      "name": "missing consent status",
+      "expected": 400,
+      "actual": 400,
+      "pass": true
+    },
+    {
+      "name": "missing consent field error",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "blocked origin status",
+      "expected": 403,
+      "actual": 403,
+      "pass": true
+    },
+    {
+      "name": "unsupported media status",
+      "expected": 415,
+      "actual": 415,
+      "pass": true
+    },
+    {
+      "name": "payload too large status",
+      "expected": 413,
+      "actual": 413,
+      "pass": true
+    },
+    {
+      "name": "rate limited status",
+      "expected": 429,
+      "actual": 429,
+      "pass": true,
+      "attempts": 11
+    },
+    {
+      "name": "rate limited code",
+      "expected": "RATE_LIMITED",
+      "actual": "RATE_LIMITED",
+      "pass": true
+    },
+    {
+      "name": "rate limited retry-after header",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "production mock guard status",
+      "expected": 503,
+      "actual": 503,
+      "pass": true
+    },
+    {
+      "name": "production mock guard code",
+      "expected": "SERVICE_UNAVAILABLE",
+      "actual": "SERVICE_UNAVAILABLE",
+      "pass": true
+    },
+    {
+      "name": "production mock guard has no reference",
+      "pass": true
+    },
+    {
+      "name": "mail failure status",
+      "expected": 502,
+      "actual": 502,
+      "pass": true
+    },
+    {
+      "name": "mail failure code",
+      "expected": "MAIL_DELIVERY_FAILED",
+      "actual": "MAIL_DELIVERY_FAILED",
+      "pass": true
+    },
+    {
+      "name": "mail failure fallback reference",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "OPTIONS status",
+      "expected": 204,
+      "actual": 204,
+      "pass": true
+    }
+  ],
+  "failures": []
+}

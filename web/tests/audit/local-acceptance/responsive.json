@@ -1,0 +1,7987 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "generatedAt": "2026-12-18T10:17:51.683Z",
+  "widths": [
+    320,
+    360,
+    390,
+    430,
+    601,
+    834,
+    1001,
+    1024,
+    1440
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "path": "/"
+    },
+    {
+      "key": "about",
+      "path": "/about"
+    },
+    {
+      "key": "products",
+      "path": "/products"
+    },
+    {
+      "key": "product",
+      "path": "/products/gms"
+    },
+    {
+      "key": "applications",
+      "path": "/applications"
+    },
+    {
+      "key": "blog",
+      "path": "/blog"
+    },
+    {
+      "key": "contact",
+      "path": "/contact"
+    }
+  ],
+  "rows": [
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "home",
+      "url": "/",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8918,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "about",
+      "url": "/about",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3581,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "products",
+      "url": "/products",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 284,
+        "right": 302
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5270,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 282,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6799,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3233,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1939,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 77,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 48,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2445,
+        "w": 320,
+        "h": 1145,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "home",
+      "url": "/",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8775,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "about",
+      "url": "/about",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3467,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "products",
+      "url": "/products",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 324,
+        "right": 342
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5187,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 322,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6549,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3314,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1827,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 77,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 275,
+        "y": 48,
+        "w": 55,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2370,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "home",
+      "url": "/",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8744,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "about",
+      "url": "/about",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3405,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "products",
+      "url": "/products",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 354,
+        "right": 372
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5053,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 352,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6389,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3336,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1766,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 77,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2343,
+        "w": 390,
+        "h": 1071,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "home",
+      "url": "/",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8591,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "about",
+      "url": "/about",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3290,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "products",
+      "url": "/products",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 394,
+        "right": 412
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5076,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 392,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6267,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3405,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1766,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 430,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 77,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 48,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2293,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "home",
+      "url": "/",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 6858,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "about",
+      "url": "/about",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3079,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "products",
+      "url": "/products",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 565,
+        "right": 583
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4928,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 563,
+        "scrollWidth": 563,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5873,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3940,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1594,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 601,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 77,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 487,
+        "y": 48,
+        "w": 84,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2220,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "home",
+      "url": "/",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5688,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "about",
+      "url": "/about",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2215,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "products",
+      "url": "/products",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": {
+        "width": 572,
+        "right": 810
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4089,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 784,
+        "scrollWidth": 784,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5709,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1986,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1402,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 834,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 714,
+        "y": 50,
+        "w": 84,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1270,
+        "w": 834,
+        "h": 765,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "home",
+      "url": "/",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4671,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "about",
+      "url": "/about",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2227,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "products",
+      "url": "/products",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": {
+        "width": 690,
+        "right": 969
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3918,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 935,
+        "scrollWidth": 935,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5620,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1530,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1313,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1001,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 87,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 873,
+        "y": 53,
+        "w": 84,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1285,
+        "w": 1001,
+        "h": 505,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "home",
+      "url": "/",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4683,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "about",
+      "url": "/about",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2227,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "products",
+      "url": "/products",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": {
+        "width": 713,
+        "right": 992
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3918,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 958,
+        "scrollWidth": 958,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5595,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1539,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1313,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1024,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 87,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 867,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1285,
+        "w": 1024,
+        "h": 505,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "home",
+      "url": "/",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4860,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "about",
+      "url": "/about",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2227,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "products",
+      "url": "/products",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": {
+        "width": 963,
+        "right": 1340
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3871,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "product",
+      "url": "/products/gms",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 1048,
+        "scrollWidth": 1048,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5543,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "applications",
+      "url": "/applications",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1594,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "blog",
+      "url": "/blog",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1313,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "page": "contact",
+      "url": "/contact",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1215,
+        "w": 1440,
+        "h": 505,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 9413,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3674,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 284,
+        "right": 302
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5567,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 282,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 7323,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3485,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2055,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 249,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 290,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2567,
+        "w": 320,
+        "h": 1178,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 9152,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3500,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 324,
+        "right": 342
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5363,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 322,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 7081,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3453,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1883,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 360,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 274,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 330,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2453,
+        "w": 360,
+        "h": 1095,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8968,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3403,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 354,
+        "right": 372
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5215,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 352,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6780,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3478,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1849,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 360,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2370,
+        "w": 390,
+        "h": 1095,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8875,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3325,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 394,
+        "right": 412
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5204,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 392,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6708,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3535,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1817,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 430,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 329,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 400,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2320,
+        "w": 430,
+        "h": 1071,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 6983,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3128,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": {
+        "width": 565,
+        "right": 583
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4989,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 563,
+        "scrollWidth": 563,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 6282,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4020,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1728,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 601,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 42,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 486,
+        "y": 60,
+        "w": 85,
+        "h": 44,
+        "right": 571,
+        "visible": true
+      },
+      "languageEndGap": 30,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2257,
+        "w": 601,
+        "h": 1021,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5869,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2145,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": {
+        "width": 572,
+        "right": 810
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4182,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 784,
+        "scrollWidth": 784,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 6042,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2046,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1491,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 834,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 713,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 798,
+        "visible": true
+      },
+      "languageEndGap": 36,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1279,
+        "w": 834,
+        "h": 770,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4897,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2221,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": {
+        "width": 690,
+        "right": 969
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4029,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 935,
+        "scrollWidth": 935,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5813,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1580,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1334,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1001,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 872,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 957,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1311,
+        "w": 1001,
+        "h": 509,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4909,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2221,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": {
+        "width": 713,
+        "right": 992
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4029,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 958,
+        "scrollWidth": 958,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5788,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1590,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1334,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1024,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 861,
+        "y": 50,
+        "w": 119,
+        "h": 44,
+        "right": 980,
+        "visible": true
+      },
+      "languageEndGap": 44,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1279,
+        "w": 1024,
+        "h": 509,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "home",
+      "url": "/ru",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4899,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "about",
+      "url": "/ru/about",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2227,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "products",
+      "url": "/ru/products",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": {
+        "width": 963,
+        "right": 1340
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3918,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "product",
+      "url": "/ru/products/gms",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 1048,
+        "scrollWidth": 1048,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5644,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "applications",
+      "url": "/ru/applications",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1625,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "blog",
+      "url": "/ru/blog",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1313,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "page": "contact",
+      "url": "/ru/contact",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44,
+        "right": 1328,
+        "visible": true
+      },
+      "languageEndGap": 112,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1239,
+        "w": 1440,
+        "h": 509,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": false
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8534,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3392,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": {
+        "width": 284,
+        "right": 302
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4989,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 282,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6415,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3186,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1817,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 320,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 320,
+        "h": 81,
+        "right": 320,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 41,
+        "h": 44,
+        "right": 71,
+        "visible": true
+      },
+      "languageEndGap": 249,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2415,
+        "w": 320,
+        "h": 1122,
+        "right": 320,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8397,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3204,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": {
+        "width": 324,
+        "right": 342
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4881,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 322,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6247,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3178,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1780,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 360,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 360,
+        "h": 81,
+        "right": 360,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 56,
+        "h": 44,
+        "right": 86,
+        "visible": true
+      },
+      "languageEndGap": 274,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2340,
+        "w": 360,
+        "h": 1072,
+        "right": 360,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8417,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3112,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": {
+        "width": 354,
+        "right": 372
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4834,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 352,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6117,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3237,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1718,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 390,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 390,
+        "h": 81,
+        "right": 390,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 289,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2313,
+        "w": 390,
+        "h": 1072,
+        "right": 390,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 8476,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3057,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": {
+        "width": 394,
+        "right": 412
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4872,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 392,
+        "scrollWidth": 460,
+        "scrollable": true
+      },
+      "footer": {
+        "x": 0,
+        "y": 6137,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3360,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1684,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 430,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 430,
+      "docScrollWidth": 430,
+      "bodyScrollWidth": 430,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 430,
+        "h": 81,
+        "right": 430,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44,
+        "right": 101,
+        "visible": true
+      },
+      "languageEndGap": 329,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2263,
+        "w": 430,
+        "h": 1072,
+        "right": 430,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 6859,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3038,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": {
+        "width": 565,
+        "right": 583
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4750,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 563,
+        "scrollWidth": 563,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5752,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3974,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1566,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 601,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 601,
+      "docScrollWidth": 601,
+      "bodyScrollWidth": 601,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 601,
+        "h": 81,
+        "right": 601,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 30,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 115,
+        "visible": true
+      },
+      "languageEndGap": 486,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2217,
+        "w": 601,
+        "h": 998,
+        "right": 601,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 5567,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2120,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": {
+        "width": 572,
+        "right": 596
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4129,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 784,
+        "scrollWidth": 784,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5659,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1979,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1337,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 834,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 834,
+      "docScrollWidth": 834,
+      "bodyScrollWidth": 834,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 834,
+        "h": 81,
+        "right": 834,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 36,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 121,
+        "visible": true
+      },
+      "languageEndGap": 713,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1212,
+        "w": 834,
+        "h": 766,
+        "right": 834,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4660,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2224,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": {
+        "width": 690,
+        "right": 722
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3952,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 935,
+        "scrollWidth": 935,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5522,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1486,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1337,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1001,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 1001,
+      "docScrollWidth": 1001,
+      "bodyScrollWidth": 1001,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1001,
+        "h": 81,
+        "right": 1001,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 85,
+        "h": 44,
+        "right": 129,
+        "visible": true
+      },
+      "languageEndGap": 872,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1244,
+        "w": 1001,
+        "h": 506,
+        "right": 1001,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4672,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2224,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": {
+        "width": 713,
+        "right": 745
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3952,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 958,
+        "scrollWidth": 958,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5494,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1496,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1337,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1024,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 1024,
+      "docScrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1024,
+        "h": 81,
+        "right": 1024,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": true,
+      "languageTrigger": {
+        "x": 44,
+        "y": 50,
+        "w": 102,
+        "h": 44,
+        "right": 146,
+        "visible": true
+      },
+      "languageEndGap": 878,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1244,
+        "w": 1024,
+        "h": 506,
+        "right": 1024,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "home",
+      "url": "/ar",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 4852,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "about",
+      "url": "/ar/about",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 2202,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "products",
+      "url": "/ar/products",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": {
+        "width": 963,
+        "right": 1063
+      },
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 3911,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "product",
+      "url": "/ar/products/gms",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": {
+        "clientWidth": 1048,
+        "scrollWidth": 1048,
+        "scrollable": false
+      },
+      "footer": {
+        "x": 0,
+        "y": 5498,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "applications",
+      "url": "/ar/applications",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1584,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "blog",
+      "url": "/ar/blog",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1343,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "page": "contact",
+      "url": "/ar/contact",
+      "viewport": 1440,
+      "docScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "overflowX": 0,
+      "offenders": [],
+      "header": {
+        "x": 0,
+        "y": 32,
+        "w": 1440,
+        "h": 87,
+        "right": 1440,
+        "visible": true
+      },
+      "navVisible": null,
+      "navToggleVisible": false,
+      "languageTrigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44,
+        "right": 214,
+        "visible": true
+      },
+      "languageEndGap": 1226,
+      "filterBar": null,
+      "tableScroll": null,
+      "footer": {
+        "x": 0,
+        "y": 1202,
+        "w": 1440,
+        "h": 506,
+        "right": 1440,
+        "visible": true
+      },
+      "rtl": true
+    }
+  ],
+  "overflowGroups": [],
+  "failures": []
+}

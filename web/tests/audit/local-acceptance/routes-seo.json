@@ -1,0 +1,1570 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "generatedAt": "2026-12-18T10:15:29.972Z",
+  "counts": {
+    "contentUrls": 84,
+    "redirects": 8,
+    "notFound": 5,
+    "sitemapUrls": 84,
+    "sitemapAlternates": 336
+  },
+  "failures": [],
+  "pages": [
+    {
+      "locale": "en",
+      "url": "/",
+      "status": 200,
+      "title": "Food emulsifiers, thoughtfully supplied | Flaia Food Ingredients",
+      "description": "Food emulsifiers, application guidance and ingredient supply from Flaia Food Ingredients.",
+      "canonical": "https://www.flaiafood.com",
+      "hreflang": {
+        "en": "https://www.flaiafood.com",
+        "ru": "https://www.flaiafood.com/ru",
+        "ar": "https://www.flaiafood.com/ar",
+        "x-default": "https://www.flaiafood.com"
+      },
+      "h1": "Food Emulsifiers for Your Production Needs",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/about",
+      "status": 200,
+      "title": "About Flaia | Flaia Food Ingredients",
+      "description": "About Flaia | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/about",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/about",
+        "ru": "https://www.flaiafood.com/ru/about",
+        "ar": "https://www.flaiafood.com/ar/about",
+        "x-default": "https://www.flaiafood.com/about"
+      },
+      "h1": "About Flaia",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/bakery",
+      "status": 200,
+      "title": "Bakery emulsifier applications | Flaia Food Ingredients",
+      "description": "Bakery emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/bakery",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/bakery",
+        "ru": "https://www.flaiafood.com/ru/applications/bakery",
+        "ar": "https://www.flaiafood.com/ar/applications/bakery",
+        "x-default": "https://www.flaiafood.com/applications/bakery"
+      },
+      "h1": "Bakery",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/beverages",
+      "status": 200,
+      "title": "Beverages & Creamer emulsifier applications | Flaia Food Ingredients",
+      "description": "Beverages & Creamer emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/beverages",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/beverages",
+        "ru": "https://www.flaiafood.com/ru/applications/beverages",
+        "ar": "https://www.flaiafood.com/ar/applications/beverages",
+        "x-default": "https://www.flaiafood.com/applications/beverages"
+      },
+      "h1": "Beverages & Creamer",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/chocolate",
+      "status": 200,
+      "title": "Chocolate & Confectionery emulsifier applications | Flaia Food Ingredients",
+      "description": "Chocolate & Confectionery emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/chocolate",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/chocolate",
+        "ru": "https://www.flaiafood.com/ru/applications/chocolate",
+        "ar": "https://www.flaiafood.com/ar/applications/chocolate",
+        "x-default": "https://www.flaiafood.com/applications/chocolate"
+      },
+      "h1": "Chocolate & Confectionery",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/dairy",
+      "status": 200,
+      "title": "Dairy & Ice Cream emulsifier applications | Flaia Food Ingredients",
+      "description": "Dairy & Ice Cream emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/dairy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/dairy",
+        "ru": "https://www.flaiafood.com/ru/applications/dairy",
+        "ar": "https://www.flaiafood.com/ar/applications/dairy",
+        "x-default": "https://www.flaiafood.com/applications/dairy"
+      },
+      "h1": "Dairy & Ice Cream",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/fats",
+      "status": 200,
+      "title": "Fats & Oils emulsifier applications | Flaia Food Ingredients",
+      "description": "Fats & Oils emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/fats",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/fats",
+        "ru": "https://www.flaiafood.com/ru/applications/fats",
+        "ar": "https://www.flaiafood.com/ar/applications/fats",
+        "x-default": "https://www.flaiafood.com/applications/fats"
+      },
+      "h1": "Fats & Oils",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications/noodles",
+      "status": 200,
+      "title": "Noodles & Flour Products emulsifier applications | Flaia Food Ingredients",
+      "description": "Noodles & Flour Products emulsifier applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications/noodles",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/noodles",
+        "ru": "https://www.flaiafood.com/ru/applications/noodles",
+        "ar": "https://www.flaiafood.com/ar/applications/noodles",
+        "x-default": "https://www.flaiafood.com/applications/noodles"
+      },
+      "h1": "Noodles & Flour Products",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/applications",
+      "status": 200,
+      "title": "Applications | Flaia Food Ingredients",
+      "description": "Applications | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/applications",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications",
+        "ru": "https://www.flaiafood.com/ru/applications",
+        "ar": "https://www.flaiafood.com/ar/applications",
+        "x-default": "https://www.flaiafood.com/applications"
+      },
+      "h1": "Food Applications",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/blog",
+      "status": 200,
+      "title": "Blog | Flaia Food Ingredients",
+      "description": "Blog | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/blog",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog",
+        "ru": "https://www.flaiafood.com/ru/blog",
+        "ar": "https://www.flaiafood.com/ar/blog",
+        "x-default": "https://www.flaiafood.com/blog"
+      },
+      "h1": "Blog",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/blog/bakery-emulsifier-evaluation",
+      "status": 200,
+      "title": "Preparing a bakery emulsifier evaluation",
+      "description": "Define the dough, process and target before comparing GMS, DATEM, SSL or CSL.",
+      "canonical": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation",
+        "ru": "https://www.flaiafood.com/ru/blog/bakery-emulsifier-evaluation",
+        "ar": "https://www.flaiafood.com/ar/blog/bakery-emulsifier-evaluation",
+        "x-default": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation"
+      },
+      "h1": "Preparing a bakery emulsifier evaluation",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/blog/choosing-food-emulsifiers",
+      "status": 200,
+      "title": "Choosing a food emulsifier: start with the application",
+      "description": "A practical way to prepare a product brief before comparing emulsifier grades.",
+      "canonical": "https://www.flaiafood.com/blog/choosing-food-emulsifiers",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/choosing-food-emulsifiers",
+        "ru": "https://www.flaiafood.com/ru/blog/choosing-food-emulsifiers",
+        "ar": "https://www.flaiafood.com/ar/blog/choosing-food-emulsifiers",
+        "x-default": "https://www.flaiafood.com/blog/choosing-food-emulsifiers"
+      },
+      "h1": "Choosing a food emulsifier: start with the application",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/blog/preparing-an-emulsifier-quotation",
+      "status": 200,
+      "title": "What to include in a food emulsifier quotation request",
+      "description": "The product, quantity, destination and documents that help make an enquiry actionable.",
+      "canonical": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation",
+        "ru": "https://www.flaiafood.com/ru/blog/preparing-an-emulsifier-quotation",
+        "ar": "https://www.flaiafood.com/ar/blog/preparing-an-emulsifier-quotation",
+        "x-default": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation"
+      },
+      "h1": "What to include in a food emulsifier quotation request",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/contact",
+      "status": 200,
+      "title": "Contact & enquiries | Flaia Food Ingredients",
+      "description": "Contact & enquiries | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/contact",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/contact",
+        "ru": "https://www.flaiafood.com/ru/contact",
+        "ar": "https://www.flaiafood.com/ar/contact",
+        "x-default": "https://www.flaiafood.com/contact"
+      },
+      "h1": "Contact Us",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/privacy",
+      "status": 200,
+      "title": "Privacy notice | Flaia Food Ingredients",
+      "description": "Privacy notice | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/privacy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/privacy",
+        "ru": "https://www.flaiafood.com/ru/privacy",
+        "ar": "https://www.flaiafood.com/ar/privacy",
+        "x-default": "https://www.flaiafood.com/privacy"
+      },
+      "h1": "Your enquiry. Your information.",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/citrem",
+      "status": 200,
+      "title": "CITREM",
+      "description": "CITREM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/citrem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/citrem",
+        "ru": "https://www.flaiafood.com/ru/products/citrem",
+        "ar": "https://www.flaiafood.com/ar/products/citrem",
+        "x-default": "https://www.flaiafood.com/products/citrem"
+      },
+      "h1": "CITREM Citric Acid Esters of Mono- and Diglycerides",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/csl",
+      "status": 200,
+      "title": "CSL",
+      "description": "CSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/csl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/csl",
+        "ru": "https://www.flaiafood.com/ru/products/csl",
+        "ar": "https://www.flaiafood.com/ar/products/csl",
+        "x-default": "https://www.flaiafood.com/products/csl"
+      },
+      "h1": "CSL Calcium Stearoyl Lactylate",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/datem",
+      "status": 200,
+      "title": "DATEM",
+      "description": "DATEM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/datem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/datem",
+        "ru": "https://www.flaiafood.com/ru/products/datem",
+        "ar": "https://www.flaiafood.com/ar/products/datem",
+        "x-default": "https://www.flaiafood.com/products/datem"
+      },
+      "h1": "DATEM Diacetyl Tartaric Acid Esters of Mono- and Diglycerides",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/gml",
+      "status": 200,
+      "title": "GML",
+      "description": "GML — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/gml",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gml",
+        "ru": "https://www.flaiafood.com/ru/products/gml",
+        "ar": "https://www.flaiafood.com/ar/products/gml",
+        "x-default": "https://www.flaiafood.com/products/gml"
+      },
+      "h1": "GML Glycerol Monolaurate",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/gms",
+      "status": 200,
+      "title": "GMS",
+      "description": "GMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/gms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gms",
+        "ru": "https://www.flaiafood.com/ru/products/gms",
+        "ar": "https://www.flaiafood.com/ar/products/gms",
+        "x-default": "https://www.flaiafood.com/products/gms"
+      },
+      "h1": "GMS Mono- and Diglycerides of Fatty Acids",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/lecithin",
+      "status": 200,
+      "title": "LECITHIN",
+      "description": "LECITHIN — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/lecithin",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/lecithin",
+        "ru": "https://www.flaiafood.com/ru/products/lecithin",
+        "ar": "https://www.flaiafood.com/ar/products/lecithin",
+        "x-default": "https://www.flaiafood.com/products/lecithin"
+      },
+      "h1": "LECITHIN Soya Lecithin",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/pge",
+      "status": 200,
+      "title": "PGE",
+      "description": "PGE — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/pge",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pge",
+        "ru": "https://www.flaiafood.com/ru/products/pge",
+        "ar": "https://www.flaiafood.com/ar/products/pge",
+        "x-default": "https://www.flaiafood.com/products/pge"
+      },
+      "h1": "PGE Polyglycerol Esters of Fatty Acids",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/pgms",
+      "status": 200,
+      "title": "PGMS",
+      "description": "PGMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/pgms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgms",
+        "ru": "https://www.flaiafood.com/ru/products/pgms",
+        "ar": "https://www.flaiafood.com/ar/products/pgms",
+        "x-default": "https://www.flaiafood.com/products/pgms"
+      },
+      "h1": "PGMS Propylene Glycol Esters of Fatty Acids",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/pgpr",
+      "status": 200,
+      "title": "PGPR",
+      "description": "PGPR — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/pgpr",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgpr",
+        "ru": "https://www.flaiafood.com/ru/products/pgpr",
+        "ar": "https://www.flaiafood.com/ar/products/pgpr",
+        "x-default": "https://www.flaiafood.com/products/pgpr"
+      },
+      "h1": "PGPR Polyglycerol Polyricinoleate",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products",
+      "status": 200,
+      "title": "Product directory | Flaia Food Ingredients",
+      "description": "Product directory | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/products",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products",
+        "ru": "https://www.flaiafood.com/ru/products",
+        "ar": "https://www.flaiafood.com/ar/products",
+        "x-default": "https://www.flaiafood.com/products"
+      },
+      "h1": "Food Emulsifiers",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/ssl",
+      "status": 200,
+      "title": "SSL",
+      "description": "SSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/ssl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/ssl",
+        "ru": "https://www.flaiafood.com/ru/products/ssl",
+        "ar": "https://www.flaiafood.com/ar/products/ssl",
+        "x-default": "https://www.flaiafood.com/products/ssl"
+      },
+      "h1": "SSL Sodium Stearoyl Lactylate",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/products/sugar-esters",
+      "status": 200,
+      "title": "SUCROSE ESTERS",
+      "description": "SUCROSE ESTERS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/products/sugar-esters",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/sugar-esters",
+        "ru": "https://www.flaiafood.com/ru/products/sugar-esters",
+        "ar": "https://www.flaiafood.com/ar/products/sugar-esters",
+        "x-default": "https://www.flaiafood.com/products/sugar-esters"
+      },
+      "h1": "SUCROSE ESTERS Sucrose Esters of Fatty Acids",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "en",
+      "url": "/quality",
+      "status": 200,
+      "title": "Quality & supply | Flaia Food Ingredients",
+      "description": "Quality & supply | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/quality",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/quality",
+        "ru": "https://www.flaiafood.com/ru/quality",
+        "ar": "https://www.flaiafood.com/ar/quality",
+        "x-default": "https://www.flaiafood.com/quality"
+      },
+      "h1": "Clarity at every step of supply.",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru",
+      "status": 200,
+      "title": "Продуманная поставка пищевых эмульгаторов — Flaia Food Ingredients",
+      "description": "Пищевые эмульгаторы, консультации по применению и поставка ингредиентов от Flaia Food Ingredients.",
+      "canonical": "https://www.flaiafood.com/ru",
+      "hreflang": {
+        "en": "https://www.flaiafood.com",
+        "ru": "https://www.flaiafood.com/ru",
+        "ar": "https://www.flaiafood.com/ar",
+        "x-default": "https://www.flaiafood.com"
+      },
+      "h1": "Пищевые эмульгаторы для вашего производства",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/about",
+      "status": 200,
+      "title": "О компании Flaia | Flaia Food Ingredients",
+      "description": "О компании Flaia | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/about",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/about",
+        "ru": "https://www.flaiafood.com/ru/about",
+        "ar": "https://www.flaiafood.com/ar/about",
+        "x-default": "https://www.flaiafood.com/about"
+      },
+      "h1": "О компании Flaia",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/bakery",
+      "status": 200,
+      "title": "Применение эмульгаторов: Хлебопечение | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Хлебопечение | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/bakery",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/bakery",
+        "ru": "https://www.flaiafood.com/ru/applications/bakery",
+        "ar": "https://www.flaiafood.com/ar/applications/bakery",
+        "x-default": "https://www.flaiafood.com/applications/bakery"
+      },
+      "h1": "Хлебопечение",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/beverages",
+      "status": 200,
+      "title": "Применение эмульгаторов: Напитки и сухие сливки | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Напитки и сухие сливки | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/beverages",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/beverages",
+        "ru": "https://www.flaiafood.com/ru/applications/beverages",
+        "ar": "https://www.flaiafood.com/ar/applications/beverages",
+        "x-default": "https://www.flaiafood.com/applications/beverages"
+      },
+      "h1": "Напитки и сухие сливки",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/chocolate",
+      "status": 200,
+      "title": "Применение эмульгаторов: Шоколад и кондитерские изделия | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Шоколад и кондитерские изделия | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/chocolate",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/chocolate",
+        "ru": "https://www.flaiafood.com/ru/applications/chocolate",
+        "ar": "https://www.flaiafood.com/ar/applications/chocolate",
+        "x-default": "https://www.flaiafood.com/applications/chocolate"
+      },
+      "h1": "Шоколад и кондитерские изделия",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/dairy",
+      "status": 200,
+      "title": "Применение эмульгаторов: Молочные продукты и мороженое | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Молочные продукты и мороженое | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/dairy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/dairy",
+        "ru": "https://www.flaiafood.com/ru/applications/dairy",
+        "ar": "https://www.flaiafood.com/ar/applications/dairy",
+        "x-default": "https://www.flaiafood.com/applications/dairy"
+      },
+      "h1": "Молочные продукты и мороженое",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/fats",
+      "status": 200,
+      "title": "Применение эмульгаторов: Жиры и масла | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Жиры и масла | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/fats",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/fats",
+        "ru": "https://www.flaiafood.com/ru/applications/fats",
+        "ar": "https://www.flaiafood.com/ar/applications/fats",
+        "x-default": "https://www.flaiafood.com/applications/fats"
+      },
+      "h1": "Жиры и масла",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications/noodles",
+      "status": 200,
+      "title": "Применение эмульгаторов: Лапша и мучные изделия | Flaia Food Ingredients",
+      "description": "Применение эмульгаторов: Лапша и мучные изделия | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications/noodles",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/noodles",
+        "ru": "https://www.flaiafood.com/ru/applications/noodles",
+        "ar": "https://www.flaiafood.com/ar/applications/noodles",
+        "x-default": "https://www.flaiafood.com/applications/noodles"
+      },
+      "h1": "Лапша и мучные изделия",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/applications",
+      "status": 200,
+      "title": "Применение | Flaia Food Ingredients",
+      "description": "Применение | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/applications",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications",
+        "ru": "https://www.flaiafood.com/ru/applications",
+        "ar": "https://www.flaiafood.com/ar/applications",
+        "x-default": "https://www.flaiafood.com/applications"
+      },
+      "h1": "Применение в пищевой промышленности",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/blog",
+      "status": 200,
+      "title": "Блог | Flaia Food Ingredients",
+      "description": "Блог | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/blog",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog",
+        "ru": "https://www.flaiafood.com/ru/blog",
+        "ar": "https://www.flaiafood.com/ar/blog",
+        "x-default": "https://www.flaiafood.com/blog"
+      },
+      "h1": "Блог",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/blog/bakery-emulsifier-evaluation",
+      "status": 200,
+      "title": "Как подготовить испытание эмульгатора для выпечки",
+      "description": "Определите тесто, процесс и цель, прежде чем сравнивать GMS, DATEM, SSL или CSL.",
+      "canonical": "https://www.flaiafood.com/ru/blog/bakery-emulsifier-evaluation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation",
+        "ru": "https://www.flaiafood.com/ru/blog/bakery-emulsifier-evaluation",
+        "ar": "https://www.flaiafood.com/ar/blog/bakery-emulsifier-evaluation",
+        "x-default": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation"
+      },
+      "h1": "Как подготовить испытание эмульгатора для выпечки",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/blog/choosing-food-emulsifiers",
+      "status": 200,
+      "title": "Как выбрать пищевой эмульгатор: начните с применения",
+      "description": "Практический способ подготовить описание задачи до сравнения марок эмульгаторов.",
+      "canonical": "https://www.flaiafood.com/ru/blog/choosing-food-emulsifiers",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/choosing-food-emulsifiers",
+        "ru": "https://www.flaiafood.com/ru/blog/choosing-food-emulsifiers",
+        "ar": "https://www.flaiafood.com/ar/blog/choosing-food-emulsifiers",
+        "x-default": "https://www.flaiafood.com/blog/choosing-food-emulsifiers"
+      },
+      "h1": "Как выбрать пищевой эмульгатор: начните с применения",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/blog/preparing-an-emulsifier-quotation",
+      "status": 200,
+      "title": "Что включить в запрос цены на пищевой эмульгатор",
+      "description": "Продукт, объём, место назначения и документы, которые помогут подготовить предметное предложение.",
+      "canonical": "https://www.flaiafood.com/ru/blog/preparing-an-emulsifier-quotation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation",
+        "ru": "https://www.flaiafood.com/ru/blog/preparing-an-emulsifier-quotation",
+        "ar": "https://www.flaiafood.com/ar/blog/preparing-an-emulsifier-quotation",
+        "x-default": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation"
+      },
+      "h1": "Что включить в запрос цены на пищевой эмульгатор",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/contact",
+      "status": 200,
+      "title": "Контакты и запросы — Flaia Food Ingredients",
+      "description": "Контакты и запросы — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/contact",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/contact",
+        "ru": "https://www.flaiafood.com/ru/contact",
+        "ar": "https://www.flaiafood.com/ar/contact",
+        "x-default": "https://www.flaiafood.com/contact"
+      },
+      "h1": "Связаться с нами",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/privacy",
+      "status": 200,
+      "title": "Уведомление о конфиденциальности — Flaia Food Ingredients",
+      "description": "Уведомление о конфиденциальности — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/privacy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/privacy",
+        "ru": "https://www.flaiafood.com/ru/privacy",
+        "ar": "https://www.flaiafood.com/ar/privacy",
+        "x-default": "https://www.flaiafood.com/privacy"
+      },
+      "h1": "Ваш запрос и ваши данные",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/citrem",
+      "status": 200,
+      "title": "CITREM",
+      "description": "CITREM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/citrem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/citrem",
+        "ru": "https://www.flaiafood.com/ru/products/citrem",
+        "ar": "https://www.flaiafood.com/ar/products/citrem",
+        "x-default": "https://www.flaiafood.com/products/citrem"
+      },
+      "h1": "CITREM Эфиры лимонной кислоты моно- и диглицеридов",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/csl",
+      "status": 200,
+      "title": "CSL",
+      "description": "CSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/csl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/csl",
+        "ru": "https://www.flaiafood.com/ru/products/csl",
+        "ar": "https://www.flaiafood.com/ar/products/csl",
+        "x-default": "https://www.flaiafood.com/products/csl"
+      },
+      "h1": "CSL Стеароиллактилат кальция",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/datem",
+      "status": 200,
+      "title": "DATEM",
+      "description": "DATEM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/datem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/datem",
+        "ru": "https://www.flaiafood.com/ru/products/datem",
+        "ar": "https://www.flaiafood.com/ar/products/datem",
+        "x-default": "https://www.flaiafood.com/products/datem"
+      },
+      "h1": "DATEM Эфиры диацетилвинной кислоты моно- и диглицеридов",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/gml",
+      "status": 200,
+      "title": "GML",
+      "description": "GML — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/gml",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gml",
+        "ru": "https://www.flaiafood.com/ru/products/gml",
+        "ar": "https://www.flaiafood.com/ar/products/gml",
+        "x-default": "https://www.flaiafood.com/products/gml"
+      },
+      "h1": "GML Монолаурат глицерина",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/gms",
+      "status": 200,
+      "title": "GMS",
+      "description": "GMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/gms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gms",
+        "ru": "https://www.flaiafood.com/ru/products/gms",
+        "ar": "https://www.flaiafood.com/ar/products/gms",
+        "x-default": "https://www.flaiafood.com/products/gms"
+      },
+      "h1": "GMS Моно- и диглицериды жирных кислот",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/lecithin",
+      "status": 200,
+      "title": "LECITHIN",
+      "description": "LECITHIN — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/lecithin",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/lecithin",
+        "ru": "https://www.flaiafood.com/ru/products/lecithin",
+        "ar": "https://www.flaiafood.com/ar/products/lecithin",
+        "x-default": "https://www.flaiafood.com/products/lecithin"
+      },
+      "h1": "LECITHIN Соевый лецитин",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/pge",
+      "status": 200,
+      "title": "PGE",
+      "description": "PGE — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/pge",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pge",
+        "ru": "https://www.flaiafood.com/ru/products/pge",
+        "ar": "https://www.flaiafood.com/ar/products/pge",
+        "x-default": "https://www.flaiafood.com/products/pge"
+      },
+      "h1": "PGE Эфиры полиглицерина и жирных кислот",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/pgms",
+      "status": 200,
+      "title": "PGMS",
+      "description": "PGMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/pgms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgms",
+        "ru": "https://www.flaiafood.com/ru/products/pgms",
+        "ar": "https://www.flaiafood.com/ar/products/pgms",
+        "x-default": "https://www.flaiafood.com/products/pgms"
+      },
+      "h1": "PGMS Эфиры пропиленгликоля и жирных кислот",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/pgpr",
+      "status": 200,
+      "title": "PGPR",
+      "description": "PGPR — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/pgpr",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgpr",
+        "ru": "https://www.flaiafood.com/ru/products/pgpr",
+        "ar": "https://www.flaiafood.com/ar/products/pgpr",
+        "x-default": "https://www.flaiafood.com/products/pgpr"
+      },
+      "h1": "PGPR Полиглицерилполирицинолеат",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products",
+      "status": 200,
+      "title": "Каталог продуктов — Flaia Food Ingredients",
+      "description": "Каталог продуктов — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/products",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products",
+        "ru": "https://www.flaiafood.com/ru/products",
+        "ar": "https://www.flaiafood.com/ar/products",
+        "x-default": "https://www.flaiafood.com/products"
+      },
+      "h1": "Пищевые эмульгаторы",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/ssl",
+      "status": 200,
+      "title": "SSL",
+      "description": "SSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/ssl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/ssl",
+        "ru": "https://www.flaiafood.com/ru/products/ssl",
+        "ar": "https://www.flaiafood.com/ar/products/ssl",
+        "x-default": "https://www.flaiafood.com/products/ssl"
+      },
+      "h1": "SSL Стеароиллактилат натрия",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/products/sugar-esters",
+      "status": 200,
+      "title": "SUCROSE ESTERS",
+      "description": "SUCROSE ESTERS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ru/products/sugar-esters",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/sugar-esters",
+        "ru": "https://www.flaiafood.com/ru/products/sugar-esters",
+        "ar": "https://www.flaiafood.com/ar/products/sugar-esters",
+        "x-default": "https://www.flaiafood.com/products/sugar-esters"
+      },
+      "h1": "SUCROSE ESTERS Сложные эфиры сахарозы и жирных кислот",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ru",
+      "url": "/ru/quality",
+      "status": 200,
+      "title": "Качество и поставки — Flaia Food Ingredients",
+      "description": "Качество и поставки — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ru/quality",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/quality",
+        "ru": "https://www.flaiafood.com/ru/quality",
+        "ar": "https://www.flaiafood.com/ar/quality",
+        "x-default": "https://www.flaiafood.com/quality"
+      },
+      "h1": "Ясность на каждом этапе поставки.",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar",
+      "status": 200,
+      "title": "توريد مدروس للمستحلبات الغذائية — Flaia Food Ingredients",
+      "description": "مستحلبات غذائية وإرشاد تطبيقي وتوريد مكونات من Flaia Food Ingredients.",
+      "canonical": "https://www.flaiafood.com/ar",
+      "hreflang": {
+        "en": "https://www.flaiafood.com",
+        "ru": "https://www.flaiafood.com/ru",
+        "ar": "https://www.flaiafood.com/ar",
+        "x-default": "https://www.flaiafood.com"
+      },
+      "h1": "المستحلبات الغذائية لاحتياجات إنتاجك",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/about",
+      "status": 200,
+      "title": "عن Flaia | Flaia Food Ingredients",
+      "description": "عن Flaia | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/about",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/about",
+        "ru": "https://www.flaiafood.com/ru/about",
+        "ar": "https://www.flaiafood.com/ar/about",
+        "x-default": "https://www.flaiafood.com/about"
+      },
+      "h1": "عن Flaia",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/bakery",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: المخبوزات | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: المخبوزات | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/bakery",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/bakery",
+        "ru": "https://www.flaiafood.com/ru/applications/bakery",
+        "ar": "https://www.flaiafood.com/ar/applications/bakery",
+        "x-default": "https://www.flaiafood.com/applications/bakery"
+      },
+      "h1": "المخبوزات",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/beverages",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: المشروبات ومبيضات القهوة | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: المشروبات ومبيضات القهوة | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/beverages",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/beverages",
+        "ru": "https://www.flaiafood.com/ru/applications/beverages",
+        "ar": "https://www.flaiafood.com/ar/applications/beverages",
+        "x-default": "https://www.flaiafood.com/applications/beverages"
+      },
+      "h1": "المشروبات ومبيضات القهوة",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/chocolate",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: الشوكولاتة والحلويات | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: الشوكولاتة والحلويات | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/chocolate",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/chocolate",
+        "ru": "https://www.flaiafood.com/ru/applications/chocolate",
+        "ar": "https://www.flaiafood.com/ar/applications/chocolate",
+        "x-default": "https://www.flaiafood.com/applications/chocolate"
+      },
+      "h1": "الشوكولاتة والحلويات",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/dairy",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: الألبان والآيس كريم | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: الألبان والآيس كريم | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/dairy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/dairy",
+        "ru": "https://www.flaiafood.com/ru/applications/dairy",
+        "ar": "https://www.flaiafood.com/ar/applications/dairy",
+        "x-default": "https://www.flaiafood.com/applications/dairy"
+      },
+      "h1": "الألبان والآيس كريم",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/fats",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: الدهون والزيوت | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: الدهون والزيوت | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/fats",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/fats",
+        "ru": "https://www.flaiafood.com/ru/applications/fats",
+        "ar": "https://www.flaiafood.com/ar/applications/fats",
+        "x-default": "https://www.flaiafood.com/applications/fats"
+      },
+      "h1": "الدهون والزيوت",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications/noodles",
+      "status": 200,
+      "title": "تطبيقات المستحلبات: المعكرونة ومنتجات الدقيق | Flaia Food Ingredients",
+      "description": "تطبيقات المستحلبات: المعكرونة ومنتجات الدقيق | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications/noodles",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications/noodles",
+        "ru": "https://www.flaiafood.com/ru/applications/noodles",
+        "ar": "https://www.flaiafood.com/ar/applications/noodles",
+        "x-default": "https://www.flaiafood.com/applications/noodles"
+      },
+      "h1": "المعكرونة ومنتجات الدقيق",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/applications",
+      "status": 200,
+      "title": "التطبيقات | Flaia Food Ingredients",
+      "description": "التطبيقات | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/applications",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/applications",
+        "ru": "https://www.flaiafood.com/ru/applications",
+        "ar": "https://www.flaiafood.com/ar/applications",
+        "x-default": "https://www.flaiafood.com/applications"
+      },
+      "h1": "التطبيقات الغذائية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/blog",
+      "status": 200,
+      "title": "المدونة | Flaia Food Ingredients",
+      "description": "المدونة | Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/blog",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog",
+        "ru": "https://www.flaiafood.com/ru/blog",
+        "ar": "https://www.flaiafood.com/ar/blog",
+        "x-default": "https://www.flaiafood.com/blog"
+      },
+      "h1": "المدونة",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/blog/bakery-emulsifier-evaluation",
+      "status": 200,
+      "title": "التحضير لتقييم مستحلب للمخبوزات",
+      "description": "حدد العجين والعملية والهدف قبل مقارنة GMS أو DATEM أو SSL أو CSL.",
+      "canonical": "https://www.flaiafood.com/ar/blog/bakery-emulsifier-evaluation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation",
+        "ru": "https://www.flaiafood.com/ru/blog/bakery-emulsifier-evaluation",
+        "ar": "https://www.flaiafood.com/ar/blog/bakery-emulsifier-evaluation",
+        "x-default": "https://www.flaiafood.com/blog/bakery-emulsifier-evaluation"
+      },
+      "h1": "التحضير لتقييم مستحلب للمخبوزات",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/blog/choosing-food-emulsifiers",
+      "status": 200,
+      "title": "اختيار المستحلب الغذائي: ابدأ بالتطبيق",
+      "description": "طريقة عملية لإعداد وصف المنتج قبل مقارنة أصناف المستحلبات.",
+      "canonical": "https://www.flaiafood.com/ar/blog/choosing-food-emulsifiers",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/choosing-food-emulsifiers",
+        "ru": "https://www.flaiafood.com/ru/blog/choosing-food-emulsifiers",
+        "ar": "https://www.flaiafood.com/ar/blog/choosing-food-emulsifiers",
+        "x-default": "https://www.flaiafood.com/blog/choosing-food-emulsifiers"
+      },
+      "h1": "اختيار المستحلب الغذائي: ابدأ بالتطبيق",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/blog/preparing-an-emulsifier-quotation",
+      "status": 200,
+      "title": "ما الذي تذكره في طلب عرض سعر لمستحلب غذائي؟",
+      "description": "المنتج والكمية والوجهة والمستندات التي تجعل الاستفسار قابلاً للتنفيذ.",
+      "canonical": "https://www.flaiafood.com/ar/blog/preparing-an-emulsifier-quotation",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation",
+        "ru": "https://www.flaiafood.com/ru/blog/preparing-an-emulsifier-quotation",
+        "ar": "https://www.flaiafood.com/ar/blog/preparing-an-emulsifier-quotation",
+        "x-default": "https://www.flaiafood.com/blog/preparing-an-emulsifier-quotation"
+      },
+      "h1": "ما الذي تذكره في طلب عرض سعر لمستحلب غذائي؟",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/contact",
+      "status": 200,
+      "title": "الاتصال والاستفسارات — Flaia Food Ingredients",
+      "description": "الاتصال والاستفسارات — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/contact",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/contact",
+        "ru": "https://www.flaiafood.com/ru/contact",
+        "ar": "https://www.flaiafood.com/ar/contact",
+        "x-default": "https://www.flaiafood.com/contact"
+      },
+      "h1": "اتصل بنا",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/privacy",
+      "status": 200,
+      "title": "إشعار الخصوصية — Flaia Food Ingredients",
+      "description": "إشعار الخصوصية — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/privacy",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/privacy",
+        "ru": "https://www.flaiafood.com/ru/privacy",
+        "ar": "https://www.flaiafood.com/ar/privacy",
+        "x-default": "https://www.flaiafood.com/privacy"
+      },
+      "h1": "استفسارك وبياناتك",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/citrem",
+      "status": 200,
+      "title": "CITREM",
+      "description": "CITREM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/citrem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/citrem",
+        "ru": "https://www.flaiafood.com/ru/products/citrem",
+        "ar": "https://www.flaiafood.com/ar/products/citrem",
+        "x-default": "https://www.flaiafood.com/products/citrem"
+      },
+      "h1": "CITREM إسترات حمض الستريك لأحادي وثنائي الغليسريد",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/csl",
+      "status": 200,
+      "title": "CSL",
+      "description": "CSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/csl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/csl",
+        "ru": "https://www.flaiafood.com/ru/products/csl",
+        "ar": "https://www.flaiafood.com/ar/products/csl",
+        "x-default": "https://www.flaiafood.com/products/csl"
+      },
+      "h1": "CSL ستيارويل لاكتيلات الكالسيوم",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/datem",
+      "status": 200,
+      "title": "DATEM",
+      "description": "DATEM — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/datem",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/datem",
+        "ru": "https://www.flaiafood.com/ru/products/datem",
+        "ar": "https://www.flaiafood.com/ar/products/datem",
+        "x-default": "https://www.flaiafood.com/products/datem"
+      },
+      "h1": "DATEM إسترات حمض ثنائي الأسيتيل الطرطريك لأحادي وثنائي الغليسريد",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/gml",
+      "status": 200,
+      "title": "GML",
+      "description": "GML — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/gml",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gml",
+        "ru": "https://www.flaiafood.com/ru/products/gml",
+        "ar": "https://www.flaiafood.com/ar/products/gml",
+        "x-default": "https://www.flaiafood.com/products/gml"
+      },
+      "h1": "GML أحادي لورات الغليسيرول",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/gms",
+      "status": 200,
+      "title": "GMS",
+      "description": "GMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/gms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/gms",
+        "ru": "https://www.flaiafood.com/ru/products/gms",
+        "ar": "https://www.flaiafood.com/ar/products/gms",
+        "x-default": "https://www.flaiafood.com/products/gms"
+      },
+      "h1": "GMS أحادي وثنائي غليسريد الأحماض الدهنية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/lecithin",
+      "status": 200,
+      "title": "LECITHIN",
+      "description": "LECITHIN — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/lecithin",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/lecithin",
+        "ru": "https://www.flaiafood.com/ru/products/lecithin",
+        "ar": "https://www.flaiafood.com/ar/products/lecithin",
+        "x-default": "https://www.flaiafood.com/products/lecithin"
+      },
+      "h1": "LECITHIN ليسيثين الصويا",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/pge",
+      "status": 200,
+      "title": "PGE",
+      "description": "PGE — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/pge",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pge",
+        "ru": "https://www.flaiafood.com/ru/products/pge",
+        "ar": "https://www.flaiafood.com/ar/products/pge",
+        "x-default": "https://www.flaiafood.com/products/pge"
+      },
+      "h1": "PGE إسترات البولي غليسيرول والأحماض الدهنية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/pgms",
+      "status": 200,
+      "title": "PGMS",
+      "description": "PGMS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/pgms",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgms",
+        "ru": "https://www.flaiafood.com/ru/products/pgms",
+        "ar": "https://www.flaiafood.com/ar/products/pgms",
+        "x-default": "https://www.flaiafood.com/products/pgms"
+      },
+      "h1": "PGMS إسترات البروبيلين غليكول والأحماض الدهنية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/pgpr",
+      "status": 200,
+      "title": "PGPR",
+      "description": "PGPR — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/pgpr",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/pgpr",
+        "ru": "https://www.flaiafood.com/ru/products/pgpr",
+        "ar": "https://www.flaiafood.com/ar/products/pgpr",
+        "x-default": "https://www.flaiafood.com/products/pgpr"
+      },
+      "h1": "PGPR بولي غليسيرول بولي ريسينوليات",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products",
+      "status": 200,
+      "title": "دليل المنتجات — Flaia Food Ingredients",
+      "description": "دليل المنتجات — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/products",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products",
+        "ru": "https://www.flaiafood.com/ru/products",
+        "ar": "https://www.flaiafood.com/ar/products",
+        "x-default": "https://www.flaiafood.com/products"
+      },
+      "h1": "المستحلبات الغذائية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/ssl",
+      "status": 200,
+      "title": "SSL",
+      "description": "SSL — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/ssl",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/ssl",
+        "ru": "https://www.flaiafood.com/ru/products/ssl",
+        "ar": "https://www.flaiafood.com/ar/products/ssl",
+        "x-default": "https://www.flaiafood.com/products/ssl"
+      },
+      "h1": "SSL ستيارويل لاكتيلات الصوديوم",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/products/sugar-esters",
+      "status": 200,
+      "title": "SUCROSE ESTERS",
+      "description": "SUCROSE ESTERS — product data, applications and documents from Flaia.",
+      "canonical": "https://www.flaiafood.com/ar/products/sugar-esters",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/products/sugar-esters",
+        "ru": "https://www.flaiafood.com/ru/products/sugar-esters",
+        "ar": "https://www.flaiafood.com/ar/products/sugar-esters",
+        "x-default": "https://www.flaiafood.com/products/sugar-esters"
+      },
+      "h1": "SUCROSE ESTERS إسترات السكروز والأحماض الدهنية",
+      "h1Count": 1,
+      "xRobotsTag": null
+    },
+    {
+      "locale": "ar",
+      "url": "/ar/quality",
+      "status": 200,
+      "title": "الجودة والتوريد — Flaia Food Ingredients",
+      "description": "الجودة والتوريد — Flaia Food Ingredients — Flaia food emulsifiers and application support.",
+      "canonical": "https://www.flaiafood.com/ar/quality",
+      "hreflang": {
+        "en": "https://www.flaiafood.com/quality",
+        "ru": "https://www.flaiafood.com/ru/quality",
+        "ar": "https://www.flaiafood.com/ar/quality",
+        "x-default": "https://www.flaiafood.com/quality"
+      },
+      "h1": "وضوح في كل خطوة من خطوات التوريد.",
+      "h1Count": 1,
+      "xRobotsTag": null
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/en",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "pass": true
+    },
+    {
+      "from": "/en/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "pass": true
+    },
+    {
+      "from": "/en/about",
+      "expected": "/about",
+      "status": 301,
+      "location": "/about",
+      "pass": true
+    },
+    {
+      "from": "/en/products",
+      "expected": "/products",
+      "status": 301,
+      "location": "/products",
+      "pass": true
+    },
+    {
+      "from": "/en/products/gms",
+      "expected": "/products/gms",
+      "status": 301,
+      "location": "/products/gms",
+      "pass": true
+    },
+    {
+      "from": "/en/blog/choosing-food-emulsifiers",
+      "expected": "/blog/choosing-food-emulsifiers",
+      "status": 301,
+      "location": "/blog/choosing-food-emulsifiers",
+      "pass": true
+    },
+    {
+      "from": "/en/contact?product=gms",
+      "expected": "/contact?product=gms",
+      "status": 301,
+      "location": "/contact?product=gms",
+      "pass": true
+    },
+    {
+      "from": "/en/ru/about",
+      "expected": "/ru/about",
+      "status": 301,
+      "location": "/ru/about",
+      "pass": true
+    }
+  ],
+  "notFound": [
+    {
+      "url": "/__missing__",
+      "status": 404,
+      "lang": "en",
+      "dir": null,
+      "noindex": true,
+      "canonical": false,
+      "hreflang": false,
+      "h1": "Page not found",
+      "homeLink": true
+    },
+    {
+      "url": "/ru/__missing__",
+      "status": 404,
+      "lang": "ru",
+      "dir": null,
+      "noindex": true,
+      "canonical": false,
+      "hreflang": false,
+      "h1": "Страница не найдена",
+      "homeLink": true
+    },
+    {
+      "url": "/ar/__missing__",
+      "status": 404,
+      "lang": "ar",
+      "dir": "rtl",
+      "noindex": true,
+      "canonical": false,
+      "hreflang": false,
+      "h1": "الصفحة غير موجودة",
+      "homeLink": true
+    },
+    {
+      "url": "/ru/products/__missing__",
+      "status": 404,
+      "lang": "ru",
+      "dir": null,
+      "noindex": true,
+      "canonical": false,
+      "hreflang": false,
+      "h1": "Страница не найдена",
+      "homeLink": true
+    },
+    {
+      "url": "/ar/blog/__missing__",
+      "status": 404,
+      "lang": "ar",
+      "dir": "rtl",
+      "noindex": true,
+      "canonical": false,
+      "hreflang": false,
+      "h1": "الصفحة غير موجودة",
+      "homeLink": true
+    }
+  ],
+  "sitemap": {
+    "status": 200,
+    "entries": 84,
+    "alternates": 336
+  },
+  "robots": {
+    "status": 200,
+    "allowsRoot": true,
+    "disallowsApi": true,
+    "disallowsStudio": true,
+    "sitemap": true,
+    "body": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /studio/\n\nSitemap: https://www.flaiafood.com/sitemap.xml"
+  }
+}

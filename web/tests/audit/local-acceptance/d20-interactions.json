@@ -1,0 +1,163 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "generatedAt": "2026-12-18T10:34:29.743Z",
+  "failures": [],
+  "results": [
+    {
+      "scope": "en@1440",
+      "label": "English",
+      "code": "EN",
+      "labelVisible": true,
+      "codeVisible": false,
+      "rtl": false,
+      "trigger": {
+        "x": 1215,
+        "y": 53,
+        "w": 113,
+        "h": 44
+      },
+      "endGap": 112,
+      "menu": {
+        "x": 1132,
+        "y": 107,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": false,
+      "pass": true
+    },
+    {
+      "scope": "en@390",
+      "label": "English",
+      "code": "EN",
+      "labelVisible": false,
+      "codeVisible": true,
+      "rtl": false,
+      "trigger": {
+        "x": 289,
+        "y": 48,
+        "w": 71,
+        "h": 44
+      },
+      "endGap": 30,
+      "menu": {
+        "x": 164,
+        "y": 102,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": false,
+      "pass": true
+    },
+    {
+      "scope": "ru@1440",
+      "label": "Русский",
+      "code": "RU",
+      "labelVisible": true,
+      "codeVisible": false,
+      "rtl": false,
+      "trigger": {
+        "x": 1209,
+        "y": 53,
+        "w": 119,
+        "h": 44
+      },
+      "endGap": 112,
+      "menu": {
+        "x": 1132,
+        "y": 107,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": false,
+      "pass": true
+    },
+    {
+      "scope": "ru@390",
+      "label": "Русский",
+      "code": "RU",
+      "labelVisible": false,
+      "codeVisible": true,
+      "rtl": false,
+      "trigger": {
+        "x": 289,
+        "y": 50,
+        "w": 71,
+        "h": 44
+      },
+      "endGap": 30,
+      "menu": {
+        "x": 164,
+        "y": 104,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": false,
+      "pass": true
+    },
+    {
+      "scope": "ar@1440",
+      "label": "العربية",
+      "code": "AR",
+      "labelVisible": true,
+      "codeVisible": false,
+      "rtl": true,
+      "trigger": {
+        "x": 112,
+        "y": 53,
+        "w": 102,
+        "h": 44
+      },
+      "endGap": 112,
+      "menu": {
+        "x": 112,
+        "y": 107,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": true,
+      "pass": true
+    },
+    {
+      "scope": "ar@390",
+      "label": "العربية",
+      "code": "AR",
+      "labelVisible": false,
+      "codeVisible": true,
+      "rtl": true,
+      "trigger": {
+        "x": 30,
+        "y": 50,
+        "w": 71,
+        "h": 44
+      },
+      "endGap": 30,
+      "menu": {
+        "x": 30,
+        "y": 104,
+        "w": 196,
+        "h": 146
+      },
+      "menuNotClipped": true,
+      "options": 3,
+      "currentHref": null,
+      "firstTabLeavesMenu": true,
+      "pass": true
+    }
+  ]
+}

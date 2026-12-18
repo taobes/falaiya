@@ -1,0 +1,287 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "generatedAt": "2026-12-18T10:15:49.337Z",
+  "pages": 84,
+  "internalLinks": 4332,
+  "uniqueInternalLinks": 174,
+  "externalLinks": 0,
+  "mailtoLinks": 261,
+  "telLinks": 174,
+  "images": 474,
+  "uniqueImages": 32,
+  "altIssues": [
+    {
+      "page": "/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ru/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/bakery",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/beverages",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/chocolate",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/dairy",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/1ad35c42fd7aa8dfe0675e4963635c0d19de9404-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/c6b5f92a5a8a14cfe7c5814295aa7ba3ef6b6d67-600x378.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/fats",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/63869a8101b00984de90621acd43940b8eb18f90-1200x779.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/0fe0d2e7ea8828cf30ece6bcd7dccb5a780c2237-1200x675.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/b217bf1ab1e781be52df78d58d1ac5a743671625-1200x674.webp",
+      "issue": "empty alt"
+    },
+    {
+      "page": "/ar/applications/noodles",
+      "src": "https://cdn.sanity.io/images/r6l7lo43/production/910b45b0a3942ec7b0121748042563d703f76e9e-1200x800.webp",
+      "issue": "empty alt"
+    }
+  ],
+  "badLinks": [],
+  "badImages": [],
+  "failures": []
+}

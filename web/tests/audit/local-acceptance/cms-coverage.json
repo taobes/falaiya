@@ -1,0 +1,561 @@
+{
+  "generatedAt": "2026-12-18T10:13:46.644Z",
+  "counts": {
+    "pageDocs": 42,
+    "productDocs": 33,
+    "blogDocs": 9,
+    "productFamilies": 11,
+    "siteSettings": 1
+  },
+  "coverage": [
+    {
+      "locale": "en",
+      "key": "home",
+      "found": true,
+      "title": "Home"
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "found": true,
+      "title": "About Flaia | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-bakery",
+      "found": true,
+      "title": "Bakery emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-beverages",
+      "found": true,
+      "title": "Beverages & Creamer emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-chocolate",
+      "found": true,
+      "title": "Chocolate & Confectionery emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-dairy",
+      "found": true,
+      "title": "Dairy & Ice Cream emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-fats",
+      "found": true,
+      "title": "Fats & Oils emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "application-noodles",
+      "found": true,
+      "title": "Noodles & Flour Products emulsifier applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "applications",
+      "found": true,
+      "title": "Applications | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "blog",
+      "found": true,
+      "title": "Blog | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "found": true,
+      "title": "Preparing a bakery emulsifier evaluation"
+    },
+    {
+      "locale": "en",
+      "key": "blog-choosing-food-emulsifiers",
+      "found": true,
+      "title": "Choosing a food emulsifier: start with the application"
+    },
+    {
+      "locale": "en",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "found": true,
+      "title": "What to include in a food emulsifier quotation request"
+    },
+    {
+      "locale": "en",
+      "key": "contact",
+      "found": true,
+      "title": "Contact & enquiries | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "privacy",
+      "found": true,
+      "title": "Privacy notice | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "product-citrem",
+      "found": true,
+      "title": "CITREM"
+    },
+    {
+      "locale": "en",
+      "key": "product-csl",
+      "found": true,
+      "title": "CSL"
+    },
+    {
+      "locale": "en",
+      "key": "product-datem",
+      "found": true,
+      "title": "DATEM"
+    },
+    {
+      "locale": "en",
+      "key": "product-gml",
+      "found": true,
+      "title": "GML"
+    },
+    {
+      "locale": "en",
+      "key": "product-gms",
+      "found": true,
+      "title": "GMS"
+    },
+    {
+      "locale": "en",
+      "key": "product-lecithin",
+      "found": true,
+      "title": "LECITHIN"
+    },
+    {
+      "locale": "en",
+      "key": "product-pge",
+      "found": true,
+      "title": "PGE"
+    },
+    {
+      "locale": "en",
+      "key": "product-pgms",
+      "found": true,
+      "title": "PGMS"
+    },
+    {
+      "locale": "en",
+      "key": "product-pgpr",
+      "found": true,
+      "title": "PGPR"
+    },
+    {
+      "locale": "en",
+      "key": "products",
+      "found": true,
+      "title": "Product directory | Flaia Food Ingredients"
+    },
+    {
+      "locale": "en",
+      "key": "product-ssl",
+      "found": true,
+      "title": "SSL"
+    },
+    {
+      "locale": "en",
+      "key": "product-sugar-esters",
+      "found": true,
+      "title": "SUCROSE ESTERS"
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "found": true,
+      "title": "Quality & supply | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "home",
+      "found": true,
+      "title": "Home"
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "found": true,
+      "title": "О компании Flaia | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-bakery",
+      "found": true,
+      "title": "Применение эмульгаторов: Хлебопечение | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-beverages",
+      "found": true,
+      "title": "Применение эмульгаторов: Напитки и сухие сливки | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-chocolate",
+      "found": true,
+      "title": "Применение эмульгаторов: Шоколад и кондитерские изделия | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-dairy",
+      "found": true,
+      "title": "Применение эмульгаторов: Молочные продукты и мороженое | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-fats",
+      "found": true,
+      "title": "Применение эмульгаторов: Жиры и масла | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "application-noodles",
+      "found": true,
+      "title": "Применение эмульгаторов: Лапша и мучные изделия | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "applications",
+      "found": true,
+      "title": "Применение | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "blog",
+      "found": true,
+      "title": "Блог | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "found": true,
+      "title": "Как подготовить испытание эмульгатора для выпечки"
+    },
+    {
+      "locale": "ru",
+      "key": "blog-choosing-food-emulsifiers",
+      "found": true,
+      "title": "Как выбрать пищевой эмульгатор: начните с применения"
+    },
+    {
+      "locale": "ru",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "found": true,
+      "title": "Что включить в запрос цены на пищевой эмульгатор"
+    },
+    {
+      "locale": "ru",
+      "key": "contact",
+      "found": true,
+      "title": "Контакты и запросы — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "privacy",
+      "found": true,
+      "title": "Уведомление о конфиденциальности — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "product-citrem",
+      "found": true,
+      "title": "CITREM"
+    },
+    {
+      "locale": "ru",
+      "key": "product-csl",
+      "found": true,
+      "title": "CSL"
+    },
+    {
+      "locale": "ru",
+      "key": "product-datem",
+      "found": true,
+      "title": "DATEM"
+    },
+    {
+      "locale": "ru",
+      "key": "product-gml",
+      "found": true,
+      "title": "GML"
+    },
+    {
+      "locale": "ru",
+      "key": "product-gms",
+      "found": true,
+      "title": "GMS"
+    },
+    {
+      "locale": "ru",
+      "key": "product-lecithin",
+      "found": true,
+      "title": "LECITHIN"
+    },
+    {
+      "locale": "ru",
+      "key": "product-pge",
+      "found": true,
+      "title": "PGE"
+    },
+    {
+      "locale": "ru",
+      "key": "product-pgms",
+      "found": true,
+      "title": "PGMS"
+    },
+    {
+      "locale": "ru",
+      "key": "product-pgpr",
+      "found": true,
+      "title": "PGPR"
+    },
+    {
+      "locale": "ru",
+      "key": "products",
+      "found": true,
+      "title": "Каталог продуктов — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ru",
+      "key": "product-ssl",
+      "found": true,
+      "title": "SSL"
+    },
+    {
+      "locale": "ru",
+      "key": "product-sugar-esters",
+      "found": true,
+      "title": "SUCROSE ESTERS"
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "found": true,
+      "title": "Качество и поставки — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "home",
+      "found": true,
+      "title": "Home"
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "found": true,
+      "title": "عن Flaia | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-bakery",
+      "found": true,
+      "title": "تطبيقات المستحلبات: المخبوزات | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-beverages",
+      "found": true,
+      "title": "تطبيقات المستحلبات: المشروبات ومبيضات القهوة | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-chocolate",
+      "found": true,
+      "title": "تطبيقات المستحلبات: الشوكولاتة والحلويات | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-dairy",
+      "found": true,
+      "title": "تطبيقات المستحلبات: الألبان والآيس كريم | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-fats",
+      "found": true,
+      "title": "تطبيقات المستحلبات: الدهون والزيوت | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "application-noodles",
+      "found": true,
+      "title": "تطبيقات المستحلبات: المعكرونة ومنتجات الدقيق | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "applications",
+      "found": true,
+      "title": "التطبيقات | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "blog",
+      "found": true,
+      "title": "المدونة | Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "blog-bakery-emulsifier-evaluation",
+      "found": true,
+      "title": "التحضير لتقييم مستحلب للمخبوزات"
+    },
+    {
+      "locale": "ar",
+      "key": "blog-choosing-food-emulsifiers",
+      "found": true,
+      "title": "اختيار المستحلب الغذائي: ابدأ بالتطبيق"
+    },
+    {
+      "locale": "ar",
+      "key": "blog-preparing-an-emulsifier-quotation",
+      "found": true,
+      "title": "ما الذي تذكره في طلب عرض سعر لمستحلب غذائي؟"
+    },
+    {
+      "locale": "ar",
+      "key": "contact",
+      "found": true,
+      "title": "الاتصال والاستفسارات — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "privacy",
+      "found": true,
+      "title": "إشعار الخصوصية — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "product-citrem",
+      "found": true,
+      "title": "CITREM"
+    },
+    {
+      "locale": "ar",
+      "key": "product-csl",
+      "found": true,
+      "title": "CSL"
+    },
+    {
+      "locale": "ar",
+      "key": "product-datem",
+      "found": true,
+      "title": "DATEM"
+    },
+    {
+      "locale": "ar",
+      "key": "product-gml",
+      "found": true,
+      "title": "GML"
+    },
+    {
+      "locale": "ar",
+      "key": "product-gms",
+      "found": true,
+      "title": "GMS"
+    },
+    {
+      "locale": "ar",
+      "key": "product-lecithin",
+      "found": true,
+      "title": "LECITHIN"
+    },
+    {
+      "locale": "ar",
+      "key": "product-pge",
+      "found": true,
+      "title": "PGE"
+    },
+    {
+      "locale": "ar",
+      "key": "product-pgms",
+      "found": true,
+      "title": "PGMS"
+    },
+    {
+      "locale": "ar",
+      "key": "product-pgpr",
+      "found": true,
+      "title": "PGPR"
+    },
+    {
+      "locale": "ar",
+      "key": "products",
+      "found": true,
+      "title": "دليل المنتجات — Flaia Food Ingredients"
+    },
+    {
+      "locale": "ar",
+      "key": "product-ssl",
+      "found": true,
+      "title": "SSL"
+    },
+    {
+      "locale": "ar",
+      "key": "product-sugar-esters",
+      "found": true,
+      "title": "SUCROSE ESTERS"
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "found": true,
+      "title": "الجودة والتوريد — Flaia Food Ingredients"
+    }
+  ],
+  "samples": [
+    {
+      "label": "product gms (en)",
+      "url": "/products/gms",
+      "missing": [],
+      "cmsTitle": "GMS",
+      "renderedTitle": "GMS",
+      "titleMatches": true
+    },
+    {
+      "label": "application bakery (en)",
+      "url": "/applications/bakery",
+      "missing": [],
+      "cmsTitle": "Bakery emulsifier applications | Flaia Food Ingredients",
+      "renderedTitle": "Bakery emulsifier applications | Flaia Food Ingredients",
+      "titleMatches": true
+    },
+    {
+      "label": "blog choosing-food-emulsifiers (en)",
+      "url": "/blog/choosing-food-emulsifiers",
+      "missing": [],
+      "cmsTitle": "Choosing a food emulsifier: start with the application",
+      "renderedTitle": "Choosing a food emulsifier: start with the application",
+      "titleMatches": true
+    }
+  ],
+  "studio": {
+    "status": 200
+  },
+  "siteSettings": {
+    "address": {
+      "ar": "Hainan Flaia Industry Co., Ltd.، هايكو، هاينان، الصين",
+      "en": "Hainan Flaia Industry Co., Ltd., Haikou, Hainan, China",
+      "ru": "Hainan Flaia Industry Co., Ltd., Хайкоу, Хайнань, Китай"
+    },
+    "brandName": {
+      "ar": "Flaia",
+      "en": "Flaia",
+      "ru": "Flaia"
+    },
+    "email": "sales@flaiafood.com",
+    "legalName": "Hainan Flaia Industry Co., Ltd.",
+    "phone": "+86 898 6868 6868"
+  },
+  "failures": []
+}

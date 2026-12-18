@@ -1,0 +1,560 @@
+{
+  "generatedAt": "2026-12-18T10:30:26.072Z",
+  "rows": [
+    {
+      "locale": "en",
+      "key": "about",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 7644,
+      "above": 7635,
+      "below": 9,
+      "belowBox": {
+        "minY": 705,
+        "maxY": 1195,
+        "minX": 206,
+        "maxX": 632
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 8262,
+      "above": 8253,
+      "below": 9,
+      "belowBox": {
+        "minY": 705,
+        "maxY": 1195,
+        "minX": 206,
+        "maxX": 632
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 5871,
+      "above": 5862,
+      "below": 9,
+      "belowBox": {
+        "minY": 713,
+        "maxY": 1203,
+        "minX": 838,
+        "maxX": 1264
+      }
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "viewport": "bp-999",
+      "width": 999,
+      "total": 9180,
+      "above": 9173,
+      "below": 7,
+      "belowBox": {
+        "minY": 523,
+        "maxY": 2290,
+        "minX": 93,
+        "maxX": 439
+      }
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9179,
+      "above": 9173,
+      "below": 6,
+      "belowBox": {
+        "minY": 520,
+        "maxY": 2440,
+        "minX": 34,
+        "maxX": 283
+      }
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 7667,
+      "above": 7661,
+      "below": 6,
+      "belowBox": {
+        "minY": 601,
+        "maxY": 2378,
+        "minX": 251,
+        "maxX": 508
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9832,
+      "above": 9826,
+      "below": 6,
+      "belowBox": {
+        "minY": 520,
+        "maxY": 2655,
+        "minX": 34,
+        "maxX": 283
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "viewport": "bp-1181",
+      "width": 1181,
+      "total": 8543,
+      "above": 8537,
+      "below": 6,
+      "belowBox": {
+        "minY": 2345,
+        "maxY": 2491,
+        "minX": 161,
+        "maxX": 405
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 8229,
+      "above": 8223,
+      "below": 6,
+      "belowBox": {
+        "minY": 601,
+        "maxY": 2428,
+        "minX": 251,
+        "maxX": 508
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "viewport": "bp-1179",
+      "width": 1179,
+      "total": 5106,
+      "above": 5100,
+      "below": 6,
+      "belowBox": {
+        "minY": 622,
+        "maxY": 1111,
+        "minX": 697,
+        "maxX": 849
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 8621,
+      "above": 8615,
+      "below": 6,
+      "belowBox": {
+        "minY": 528,
+        "maxY": 2341,
+        "minX": 410,
+        "maxX": 655
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 5905,
+      "above": 5899,
+      "below": 6,
+      "belowBox": {
+        "minY": 609,
+        "maxY": 2404,
+        "minX": 883,
+        "maxX": 1140
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "viewport": "bp-1179",
+      "width": 1179,
+      "total": 6772,
+      "above": 6767,
+      "below": 5,
+      "belowBox": {
+        "minY": 614,
+        "maxY": 1104,
+        "minX": 128,
+        "maxX": 263
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "viewport": "bp-1181",
+      "width": 1181,
+      "total": 8553,
+      "above": 8548,
+      "below": 5,
+      "belowBox": {
+        "minY": 620,
+        "maxY": 1109,
+        "minX": 128,
+        "maxX": 264
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "viewport": "bp-1179",
+      "width": 1179,
+      "total": 6772,
+      "above": 6767,
+      "below": 5,
+      "belowBox": {
+        "minY": 2333,
+        "maxY": 2485,
+        "minX": 163,
+        "maxX": 404
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "viewport": "bp-1181",
+      "width": 1181,
+      "total": 6127,
+      "above": 6122,
+      "below": 5,
+      "belowBox": {
+        "minY": 628,
+        "maxY": 1117,
+        "minX": 699,
+        "maxX": 850
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "viewport": "bp-1179",
+      "width": 1179,
+      "total": 5105,
+      "above": 5100,
+      "below": 5,
+      "belowBox": {
+        "minY": 2283,
+        "maxY": 2435,
+        "minX": 733,
+        "maxX": 974
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "viewport": "bp-1181",
+      "width": 1181,
+      "total": 6214,
+      "above": 6209,
+      "below": 5,
+      "belowBox": {
+        "minY": 2289,
+        "maxY": 2441,
+        "minX": 734,
+        "maxX": 975
+      }
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 867,
+      "above": 863,
+      "below": 4,
+      "belowBox": {
+        "minY": 613,
+        "maxY": 1594,
+        "minX": 43,
+        "maxX": 161
+      }
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9177,
+      "above": 9173,
+      "below": 4,
+      "belowBox": {
+        "minY": 659,
+        "maxY": 1183,
+        "minX": 38,
+        "maxX": 156
+      }
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "viewport": "bp-999",
+      "width": 999,
+      "total": 9177,
+      "above": 9173,
+      "below": 4,
+      "belowBox": {
+        "minY": 598,
+        "maxY": 704,
+        "minX": 93,
+        "maxX": 214
+      }
+    },
+    {
+      "locale": "en",
+      "key": "about",
+      "viewport": "bp-1001",
+      "width": 1001,
+      "total": 5654,
+      "above": 5650,
+      "below": 4,
+      "belowBox": {
+        "minY": 620,
+        "maxY": 726,
+        "minX": 98,
+        "maxX": 219
+      }
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "viewport": "bp-1001",
+      "width": 1001,
+      "total": 5664,
+      "above": 5660,
+      "below": 4,
+      "belowBox": {
+        "minY": 2342,
+        "maxY": 2428,
+        "minX": 140,
+        "maxX": 345
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 895,
+      "above": 891,
+      "below": 4,
+      "belowBox": {
+        "minY": 644,
+        "maxY": 1533,
+        "minX": 43,
+        "maxX": 161
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "about",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9830,
+      "above": 9826,
+      "below": 4,
+      "belowBox": {
+        "minY": 631,
+        "maxY": 1128,
+        "minX": 38,
+        "maxX": 156
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 825,
+      "above": 821,
+      "below": 4,
+      "belowBox": {
+        "minY": 596,
+        "maxY": 1406,
+        "minX": 43,
+        "maxX": 161
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "about",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 8619,
+      "above": 8615,
+      "below": 4,
+      "belowBox": {
+        "minY": 606,
+        "maxY": 1069,
+        "minX": 419,
+        "maxX": 544
+      }
+    },
+    {
+      "locale": "en",
+      "key": "home",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9175,
+      "above": 9173,
+      "below": 2,
+      "belowBox": {
+        "minY": 3196,
+        "maxY": 3261,
+        "minX": 381,
+        "maxX": 382
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "home",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 9828,
+      "above": 9826,
+      "below": 2,
+      "belowBox": {
+        "minY": 3366,
+        "maxY": 3366,
+        "minX": 381,
+        "maxX": 382
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "home",
+      "viewport": "tablet",
+      "width": 768,
+      "total": 8617,
+      "above": 8615,
+      "below": 2,
+      "belowBox": {
+        "minY": 3130,
+        "maxY": 3195,
+        "minX": 39,
+        "maxX": 40
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "home",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 5843,
+      "above": 5841,
+      "below": 2,
+      "belowBox": {
+        "minY": 892,
+        "maxY": 2352,
+        "minX": 777,
+        "maxX": 900
+      }
+    },
+    {
+      "locale": "en",
+      "key": "home",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 7530,
+      "above": 7529,
+      "below": 1,
+      "belowBox": {
+        "minY": 2386,
+        "maxY": 2386,
+        "minX": 988,
+        "maxX": 988
+      }
+    },
+    {
+      "locale": "en",
+      "key": "quality",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 864,
+      "above": 863,
+      "below": 1,
+      "belowBox": {
+        "minY": 3863,
+        "maxY": 3863,
+        "minX": 192,
+        "maxX": 192
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "home",
+      "viewport": "bp-1181",
+      "width": 1181,
+      "total": 8426,
+      "above": 8425,
+      "below": 1,
+      "belowBox": {
+        "minY": 825,
+        "maxY": 825,
+        "minX": 119,
+        "maxX": 119
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "home",
+      "viewport": "desktop",
+      "width": 1440,
+      "total": 8149,
+      "above": 8148,
+      "below": 1,
+      "belowBox": {
+        "minY": 2386,
+        "maxY": 2386,
+        "minX": 988,
+        "maxX": 988
+      }
+    },
+    {
+      "locale": "ru",
+      "key": "quality",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 892,
+      "above": 891,
+      "below": 1,
+      "belowBox": {
+        "minY": 4115,
+        "maxY": 4115,
+        "minX": 192,
+        "maxX": 192
+      }
+    },
+    {
+      "locale": "ar",
+      "key": "quality",
+      "viewport": "mobile",
+      "width": 390,
+      "total": 822,
+      "above": 821,
+      "below": 1,
+      "belowBox": {
+        "minY": 3643,
+        "maxY": 3643,
+        "minX": 192,
+        "maxX": 192
+      }
+    }
+  ]
+}

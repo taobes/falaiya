@@ -1,0 +1,88 @@
+{
+  "base": "http://localhost:3102",
+  "generatedAt": "2026-12-18T10:31:12.386Z",
+  "steps": [
+    {
+      "name": "hydration enables submit button",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "empty required fields blocked by native validation",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "consent is required before submit",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "400 validation UI",
+      "detail": "role=alert, aria-invalid=true, field message shown",
+      "pass": true
+    },
+    {
+      "name": "submitting disables button",
+      "detail": "label=\"Sending…\"",
+      "pass": true
+    },
+    {
+      "name": "success shows reference",
+      "detail": "role=status",
+      "pass": true
+    },
+    {
+      "name": "form resets after success",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "button re-enabled after success",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "429 shows countdown and disables submit",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "429 countdown re-enables submit",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "502 shows fallback reference and keeps input",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "503 shows unavailable message",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "dev mock success returns enq_ reference",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "honeypot submission answered with success shape",
+      "detail": "",
+      "pass": true
+    },
+    {
+      "name": "AR contact form renders RTL with same fields",
+      "detail": "",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [
+    "console: Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "console: Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+    "console: Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "console: Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ]
+}
