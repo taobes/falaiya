@@ -12,6 +12,7 @@ import {BODY_CLASS_INIT} from '@/lib/body-class';
 import '@/styles/tailwind.css';
 import '@/styles/site.css';
 import '@/styles/url-compat.css';
+import '@/styles/language-switcher.css';
 
 export const metadata: Metadata = {
   // D19: favicon is cropped from the supplied FALAIYA logo mark.

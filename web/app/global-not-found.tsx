@@ -10,6 +10,7 @@ import ar from '@/messages/ar.json';
 import '@/styles/tailwind.css';
 import '@/styles/site.css';
 import '@/styles/url-compat.css';
+import '@/styles/language-switcher.css';
 
 const TITLES: Record<NotFoundLocale, string> = {
   en: 'Page not found — Flaia',

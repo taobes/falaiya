@@ -38,20 +38,20 @@
     "top": "العودة إلى الأعلى"
   },
   "language": {
-    "summary": "AR",
-    "summaryAria": "اختر اللغة",
+    "aria": "اللغة",
+    "menuAria": "قائمة اللغة",
     "labels": {
       "en": {
-        "text": "EN",
-        "aria": null
+        "name": "English",
+        "short": "EN"
       },
       "ru": {
-        "text": "Русский",
-        "aria": "Русский"
+        "name": "Русский",
+        "short": "RU"
       },
       "ar": {
-        "text": "العربية",
-        "aria": "العربية"
+        "name": "العربية",
+        "short": "AR"
       }
     }
   },
