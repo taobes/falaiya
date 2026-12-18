@@ -1,0 +1,37 @@
+page_no,page,language,desktop_screenshot,tablet_screenshot,mobile_screenshot,reviewer_signoff,date,notes
+1,Home,en (English),shots/en-01-home-desktop-1440x900.png,shots/en-01-home-tablet-834x1112.png,shots/en-01-home-mobile-390x844.png,,,D20 胶囊页头
+1,Home,ru (Русский),shots/ru-01-home-desktop-1440x900.png,shots/ru-01-home-tablet-834x1112.png,shots/ru-01-home-mobile-390x844.png,,,D20 胶囊页头
+1,Home,ar (العربية),shots/ar-01-home-desktop-1440x900.png,shots/ar-01-home-tablet-834x1112.png,shots/ar-01-home-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+2,About,en (English),shots/en-02-about-desktop-1440x900.png,shots/en-02-about-tablet-834x1112.png,shots/en-02-about-mobile-390x844.png,,,D20 胶囊页头
+2,About,ru (Русский),shots/ru-02-about-desktop-1440x900.png,shots/ru-02-about-tablet-834x1112.png,shots/ru-02-about-mobile-390x844.png,,,D20 胶囊页头
+2,About,ar (العربية),shots/ar-02-about-desktop-1440x900.png,shots/ar-02-about-tablet-834x1112.png,shots/ar-02-about-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+3,Products,en (English),shots/en-03-products-desktop-1440x900.png,shots/en-03-products-tablet-834x1112.png,shots/en-03-products-mobile-390x844.png,,,D20 胶囊页头
+3,Products,ru (Русский),shots/ru-03-products-desktop-1440x900.png,shots/ru-03-products-tablet-834x1112.png,shots/ru-03-products-mobile-390x844.png,,,D20 胶囊页头
+3,Products,ar (العربية),shots/ar-03-products-desktop-1440x900.png,shots/ar-03-products-tablet-834x1112.png,shots/ar-03-products-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+4,Product — GMS,en (English),shots/en-04-product-gms-desktop-1440x900.png,shots/en-04-product-gms-tablet-834x1112.png,shots/en-04-product-gms-mobile-390x844.png,,,D20 胶囊页头
+4,Product — GMS,ru (Русский),shots/ru-04-product-gms-desktop-1440x900.png,shots/ru-04-product-gms-tablet-834x1112.png,shots/ru-04-product-gms-mobile-390x844.png,,,D20 胶囊页头
+4,Product — GMS,ar (العربية),shots/ar-04-product-gms-desktop-1440x900.png,shots/ar-04-product-gms-tablet-834x1112.png,shots/ar-04-product-gms-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+5,Applications,en (English),shots/en-05-applications-desktop-1440x900.png,shots/en-05-applications-tablet-834x1112.png,shots/en-05-applications-mobile-390x844.png,,,D20 胶囊页头
+5,Applications,ru (Русский),shots/ru-05-applications-desktop-1440x900.png,shots/ru-05-applications-tablet-834x1112.png,shots/ru-05-applications-mobile-390x844.png,,,D20 胶囊页头
+5,Applications,ar (العربية),shots/ar-05-applications-desktop-1440x900.png,shots/ar-05-applications-tablet-834x1112.png,shots/ar-05-applications-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+6,Application — Bakery,en (English),shots/en-06-application-bakery-desktop-1440x900.png,shots/en-06-application-bakery-tablet-834x1112.png,shots/en-06-application-bakery-mobile-390x844.png,,,D20 胶囊页头
+6,Application — Bakery,ru (Русский),shots/ru-06-application-bakery-desktop-1440x900.png,shots/ru-06-application-bakery-tablet-834x1112.png,shots/ru-06-application-bakery-mobile-390x844.png,,,D20 胶囊页头
+6,Application — Bakery,ar (العربية),shots/ar-06-application-bakery-desktop-1440x900.png,shots/ar-06-application-bakery-tablet-834x1112.png,shots/ar-06-application-bakery-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+7,Quality,en (English),shots/en-07-quality-desktop-1440x900.png,shots/en-07-quality-tablet-834x1112.png,shots/en-07-quality-mobile-390x844.png,,,D20 胶囊页头
+7,Quality,ru (Русский),shots/ru-07-quality-desktop-1440x900.png,shots/ru-07-quality-tablet-834x1112.png,shots/ru-07-quality-mobile-390x844.png,,,D20 胶囊页头
+7,Quality,ar (العربية),shots/ar-07-quality-desktop-1440x900.png,shots/ar-07-quality-tablet-834x1112.png,shots/ar-07-quality-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+8,Blog,en (English),shots/en-08-blog-desktop-1440x900.png,shots/en-08-blog-tablet-834x1112.png,shots/en-08-blog-mobile-390x844.png,,,D20 胶囊页头
+8,Blog,ru (Русский),shots/ru-08-blog-desktop-1440x900.png,shots/ru-08-blog-tablet-834x1112.png,shots/ru-08-blog-mobile-390x844.png,,,D20 胶囊页头
+8,Blog,ar (العربية),shots/ar-08-blog-desktop-1440x900.png,shots/ar-08-blog-tablet-834x1112.png,shots/ar-08-blog-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+9,Blog — Choosing food emulsifiers,en (English),shots/en-09-blog-choosing-desktop-1440x900.png,shots/en-09-blog-choosing-tablet-834x1112.png,shots/en-09-blog-choosing-mobile-390x844.png,,,D20 胶囊页头
+9,Blog — Choosing food emulsifiers,ru (Русский),shots/ru-09-blog-choosing-desktop-1440x900.png,shots/ru-09-blog-choosing-tablet-834x1112.png,shots/ru-09-blog-choosing-mobile-390x844.png,,,D20 胶囊页头
+9,Blog — Choosing food emulsifiers,ar (العربية),shots/ar-09-blog-choosing-desktop-1440x900.png,shots/ar-09-blog-choosing-tablet-834x1112.png,shots/ar-09-blog-choosing-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+10,Contact,en (English),shots/en-10-contact-desktop-1440x900.png,shots/en-10-contact-tablet-834x1112.png,shots/en-10-contact-mobile-390x844.png,,,D20 胶囊页头
+10,Contact,ru (Русский),shots/ru-10-contact-desktop-1440x900.png,shots/ru-10-contact-tablet-834x1112.png,shots/ru-10-contact-mobile-390x844.png,,,D20 胶囊页头
+10,Contact,ar (العربية),shots/ar-10-contact-desktop-1440x900.png,shots/ar-10-contact-tablet-834x1112.png,shots/ar-10-contact-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+11,Privacy,en (English),shots/en-11-privacy-desktop-1440x900.png,shots/en-11-privacy-tablet-834x1112.png,shots/en-11-privacy-mobile-390x844.png,,,D20 胶囊页头
+11,Privacy,ru (Русский),shots/ru-11-privacy-desktop-1440x900.png,shots/ru-11-privacy-tablet-834x1112.png,shots/ru-11-privacy-mobile-390x844.png,,,D20 胶囊页头
+11,Privacy,ar (العربية),shots/ar-11-privacy-desktop-1440x900.png,shots/ar-11-privacy-tablet-834x1112.png,shots/ar-11-privacy-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
+12,404 Not found,en (English),shots/en-12-not-found-desktop-1440x900.png,shots/en-12-not-found-tablet-834x1112.png,shots/en-12-not-found-mobile-390x844.png,,,D20 胶囊页头
+12,404 Not found,ru (Русский),shots/ru-12-not-found-desktop-1440x900.png,shots/ru-12-not-found-tablet-834x1112.png,shots/ru-12-not-found-mobile-390x844.png,,,D20 胶囊页头
+12,404 Not found,ar (العربية),shots/ar-12-not-found-desktop-1440x900.png,shots/ar-12-not-found-tablet-834x1112.png,shots/ar-12-not-found-mobile-390x844.png,,,RTL 布局；D20 胶囊页头
