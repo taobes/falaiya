@@ -1,0 +1,9852 @@
+{
+ "band": 140,
+ "before": [
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 2,
+   "domDiffs": 16,
+   "bbox": [
+    381,
+    50,
+    744,
+    3262
+   ],
+   "below": 2
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 1,
+   "domDiffs": 16,
+   "bbox": [
+    489,
+    43,
+    1340,
+    2387
+   ],
+   "below": 1
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    43,
+    38,
+    372,
+    1595
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    38,
+    50,
+    744,
+    1184
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "bp-999",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    93,
+    50,
+    975,
+    705
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "bp-1001",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    98,
+    43,
+    969,
+    727
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 9,
+   "domDiffs": 5,
+   "bbox": [
+    206,
+    43,
+    1340,
+    1196
+   ],
+   "below": 9
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "bp-999",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1001",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 1,
+   "domDiffs": 5,
+   "bbox": [
+    192,
+    38,
+    372,
+    3864
+   ],
+   "below": 1
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    34,
+    50,
+    744,
+    2441
+   ],
+   "below": 6
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "bp-999",
+   "diffPixels": 7,
+   "domDiffs": 5,
+   "bbox": [
+    93,
+    50,
+    975,
+    2291
+   ],
+   "below": 7
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "bp-1001",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    140,
+    43,
+    969,
+    2429
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    251,
+    43,
+    1340,
+    2379
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 2,
+   "domDiffs": 16,
+   "bbox": [
+    365,
+    50,
+    744,
+    3367
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "bp-1181",
+   "diffPixels": 1,
+   "domDiffs": 16,
+   "bbox": [
+    119,
+    43,
+    1149,
+    826
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 1,
+   "domDiffs": 16,
+   "bbox": [
+    457,
+    43,
+    1340,
+    2387
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    43,
+    40,
+    372,
+    1534
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    38,
+    50,
+    744,
+    1129
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "bp-1179",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    128,
+    40,
+    1147,
+    1105
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "bp-1181",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    128,
+    43,
+    1149,
+    1110
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 9,
+   "domDiffs": 5,
+   "bbox": [
+    206,
+    43,
+    1340,
+    1196
+   ],
+   "below": 9
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 1,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    4116
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    34,
+    50,
+    744,
+    2656
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "bp-1179",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    163,
+    40,
+    1147,
+    2486
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "bp-1181",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    161,
+    43,
+    1149,
+    2492
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    251,
+    43,
+    1340,
+    2429
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 2,
+   "domDiffs": 16,
+   "bbox": [
+    24,
+    50,
+    349,
+    3196
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 16,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 2,
+   "domDiffs": 16,
+   "bbox": [
+    100,
+    43,
+    901,
+    2353
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    1407
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 4,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    545,
+    1070
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "bp-1179",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    850,
+    1112
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "bp-1181",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    851,
+    1118
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 9,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    1265,
+    1204
+   ],
+   "below": 9
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 5,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 6,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 7,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 2,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 13,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 8,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1179",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1181",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 0,
+   "domDiffs": 4,
+   "bbox": null,
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 1,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    3644
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    656,
+    2342
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "bp-1179",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    975,
+    2436
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "bp-1181",
+   "diffPixels": 5,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    976,
+    2442
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 6,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    1141,
+    2405
+   ],
+   "below": 6
+  }
+ ],
+ "after": [
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 17,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 9175,
+   "domDiffs": 17,
+   "bbox": [
+    381,
+    50,
+    744,
+    3262
+   ],
+   "below": 2
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 17,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "bp-1001",
+   "diffPixels": 5623,
+   "domDiffs": 17,
+   "bbox": [
+    252,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 7530,
+   "domDiffs": 17,
+   "bbox": [
+    489,
+    43,
+    1340,
+    2387
+   ],
+   "below": 1
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 867,
+   "domDiffs": 6,
+   "bbox": [
+    43,
+    38,
+    372,
+    1595
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 9177,
+   "domDiffs": 6,
+   "bbox": [
+    38,
+    50,
+    744,
+    1184
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "bp-999",
+   "diffPixels": 9177,
+   "domDiffs": 6,
+   "bbox": [
+    93,
+    50,
+    975,
+    705
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "bp-1001",
+   "diffPixels": 5654,
+   "domDiffs": 6,
+   "bbox": [
+    98,
+    43,
+    969,
+    727
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 7644,
+   "domDiffs": 6,
+   "bbox": [
+    206,
+    43,
+    1340,
+    1196
+   ],
+   "below": 9
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 8,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 8,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 8,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 8,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 8,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 7,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 7,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 7,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 6,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 6,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 6,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 6,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 6,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 7,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 7,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 7,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 7,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 7,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 7,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 7,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 8,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 8,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 8,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 8,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 8,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "bp-1001",
+   "diffPixels": 5655,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 7654,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "bp-1001",
+   "diffPixels": 5610,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 7515,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1001",
+   "diffPixels": 5610,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 7515,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1001",
+   "diffPixels": 5610,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 7515,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1001",
+   "diffPixels": 5610,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 7515,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "bp-1001",
+   "diffPixels": 5596,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 7549,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 3,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 3,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "bp-1001",
+   "diffPixels": 5483,
+   "domDiffs": 3,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 7380,
+   "domDiffs": 3,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 5,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 5,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 5,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 5,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 5,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 5,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 5,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 5,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 5,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 5,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 5,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 5,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 14,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 14,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 14,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 14,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 14,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 9,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 9,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 9,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 9,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 863,
+   "domDiffs": 5,
+   "bbox": [
+    194,
+    38,
+    372,
+    102
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    407,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "bp-999",
+   "diffPixels": 9173,
+   "domDiffs": 5,
+   "bbox": [
+    638,
+    50,
+    975,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1001",
+   "diffPixels": 5646,
+   "domDiffs": 5,
+   "bbox": [
+    254,
+    43,
+    969,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 7635,
+   "domDiffs": 5,
+   "bbox": [
+    491,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 864,
+   "domDiffs": 6,
+   "bbox": [
+    192,
+    38,
+    372,
+    3864
+   ],
+   "below": 1
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 9179,
+   "domDiffs": 6,
+   "bbox": [
+    34,
+    50,
+    744,
+    2441
+   ],
+   "below": 6
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "bp-999",
+   "diffPixels": 9180,
+   "domDiffs": 6,
+   "bbox": [
+    93,
+    50,
+    975,
+    2291
+   ],
+   "below": 7
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "bp-1001",
+   "diffPixels": 5664,
+   "domDiffs": 6,
+   "bbox": [
+    140,
+    43,
+    969,
+    2429
+   ],
+   "below": 4
+  },
+  {
+   "locale": "en",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 7667,
+   "domDiffs": 6,
+   "bbox": [
+    251,
+    43,
+    1340,
+    2379
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 17,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 9828,
+   "domDiffs": 17,
+   "bbox": [
+    365,
+    50,
+    744,
+    3367
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 17,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "bp-1181",
+   "diffPixels": 8426,
+   "domDiffs": 17,
+   "bbox": [
+    119,
+    43,
+    1149,
+    826
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 8149,
+   "domDiffs": 17,
+   "bbox": [
+    457,
+    43,
+    1340,
+    2387
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 895,
+   "domDiffs": 6,
+   "bbox": [
+    43,
+    40,
+    372,
+    1534
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 9830,
+   "domDiffs": 6,
+   "bbox": [
+    38,
+    50,
+    744,
+    1129
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "bp-1179",
+   "diffPixels": 6772,
+   "domDiffs": 6,
+   "bbox": [
+    128,
+    40,
+    1147,
+    1105
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "bp-1181",
+   "diffPixels": 8553,
+   "domDiffs": 6,
+   "bbox": [
+    128,
+    43,
+    1149,
+    1110
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 8262,
+   "domDiffs": 6,
+   "bbox": [
+    206,
+    43,
+    1340,
+    1196
+   ],
+   "below": 9
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 8,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 8,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 8,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 8,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 8,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 7,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 7,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 7,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 7,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 7,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 6,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 6,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 6,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 6,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 6,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 7,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 7,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 7,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 7,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 7,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 7,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 7,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 7,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 7,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 7,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 8,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 8,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 8,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 8,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 8,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "bp-1181",
+   "diffPixels": 8548,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 8249,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "bp-1181",
+   "diffPixels": 8341,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 8054,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1181",
+   "diffPixels": 8341,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 8054,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1181",
+   "diffPixels": 8341,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 8054,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1181",
+   "diffPixels": 8341,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 8054,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "bp-1181",
+   "diffPixels": 8340,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 8056,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 3,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 3,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 3,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "bp-1181",
+   "diffPixels": 8197,
+   "domDiffs": 3,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 7926,
+   "domDiffs": 3,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 5,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 5,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 5,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 5,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 5,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 5,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 5,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 5,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 5,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 5,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 5,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 5,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 5,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 5,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 5,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 5,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 14,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 14,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 14,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 14,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 14,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 9,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 9,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 9,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 9,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 9,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 891,
+   "domDiffs": 5,
+   "bbox": [
+    184,
+    40,
+    372,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 9826,
+   "domDiffs": 5,
+   "bbox": [
+    365,
+    50,
+    744,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1179",
+   "diffPixels": 6767,
+   "domDiffs": 5,
+   "bbox": [
+    734,
+    40,
+    1147,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1181",
+   "diffPixels": 8500,
+   "domDiffs": 5,
+   "bbox": [
+    273,
+    43,
+    1149,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 8210,
+   "domDiffs": 5,
+   "bbox": [
+    458,
+    43,
+    1340,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 892,
+   "domDiffs": 6,
+   "bbox": [
+    184,
+    40,
+    372,
+    4116
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 9832,
+   "domDiffs": 6,
+   "bbox": [
+    34,
+    50,
+    744,
+    2656
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "bp-1179",
+   "diffPixels": 6772,
+   "domDiffs": 6,
+   "bbox": [
+    163,
+    40,
+    1147,
+    2486
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "bp-1181",
+   "diffPixels": 8543,
+   "domDiffs": 6,
+   "bbox": [
+    161,
+    43,
+    1149,
+    2492
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ru",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 8229,
+   "domDiffs": 6,
+   "bbox": [
+    251,
+    43,
+    1340,
+    2429
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 17,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "tablet",
+   "diffPixels": 8617,
+   "domDiffs": 17,
+   "bbox": [
+    24,
+    50,
+    349,
+    3196
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 17,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "bp-1181",
+   "diffPixels": 6120,
+   "domDiffs": 17,
+   "bbox": [
+    32,
+    43,
+    698,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "home",
+   "viewport": "desktop",
+   "diffPixels": 5843,
+   "domDiffs": 17,
+   "bbox": [
+    100,
+    43,
+    901,
+    2353
+   ],
+   "below": 2
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "mobile",
+   "diffPixels": 825,
+   "domDiffs": 6,
+   "bbox": [
+    18,
+    40,
+    207,
+    1407
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "tablet",
+   "diffPixels": 8619,
+   "domDiffs": 6,
+   "bbox": [
+    24,
+    50,
+    545,
+    1070
+   ],
+   "below": 4
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "bp-1179",
+   "diffPixels": 5106,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    40,
+    850,
+    1112
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "bp-1181",
+   "diffPixels": 6127,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    43,
+    851,
+    1118
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "about",
+   "viewport": "desktop",
+   "diffPixels": 5871,
+   "domDiffs": 6,
+   "bbox": [
+    100,
+    43,
+    1265,
+    1204
+   ],
+   "below": 9
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 8,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 8,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 8,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 8,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-bakery",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 8,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 7,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 7,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-beverages",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 7,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 6,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 6,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-chocolate",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 6,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 7,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 7,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-dairy",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 7,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 7,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 7,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 7,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-fats",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 7,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 8,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 8,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 8,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 8,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "application-noodles",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 8,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "bp-1181",
+   "diffPixels": 6181,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "applications",
+   "viewport": "desktop",
+   "diffPixels": 5896,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "bp-1181",
+   "diffPixels": 6123,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog",
+   "viewport": "desktop",
+   "diffPixels": 5829,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "bp-1181",
+   "diffPixels": 6123,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-bakery-emulsifier-evaluation",
+   "viewport": "desktop",
+   "diffPixels": 5829,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "bp-1181",
+   "diffPixels": 6123,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-choosing-food-emulsifiers",
+   "viewport": "desktop",
+   "diffPixels": 5829,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "bp-1181",
+   "diffPixels": 6123,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "blog-preparing-an-emulsifier-quotation",
+   "viewport": "desktop",
+   "diffPixels": 5829,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    10017,
+    40,
+    10206,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    10023,
+    50,
+    10348,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    10031,
+    40,
+    10373,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "bp-1181",
+   "diffPixels": 6045,
+   "domDiffs": 3,
+   "bbox": [
+    10031,
+    43,
+    10696,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "contact",
+   "viewport": "desktop",
+   "diffPixels": 5765,
+   "domDiffs": 3,
+   "bbox": [
+    10099,
+    43,
+    10770,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 3,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 3,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "bp-1181",
+   "diffPixels": 5943,
+   "domDiffs": 3,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "privacy",
+   "viewport": "desktop",
+   "diffPixels": 5659,
+   "domDiffs": 3,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-citrem",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-csl",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-datem",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gml",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-gms",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-lecithin",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pge",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgms",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-pgpr",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 14,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 14,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 14,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 14,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "products",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 14,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 9,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 9,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 9,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-ssl",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 9,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "mobile",
+   "diffPixels": 821,
+   "domDiffs": 5,
+   "bbox": [
+    18,
+    40,
+    207,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "tablet",
+   "diffPixels": 8615,
+   "domDiffs": 5,
+   "bbox": [
+    24,
+    50,
+    349,
+    94
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1179",
+   "diffPixels": 5100,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    40,
+    374,
+    104
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "bp-1181",
+   "diffPixels": 6159,
+   "domDiffs": 5,
+   "bbox": [
+    32,
+    43,
+    697,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "product-sugar-esters",
+   "viewport": "desktop",
+   "diffPixels": 5894,
+   "domDiffs": 5,
+   "bbox": [
+    100,
+    43,
+    771,
+    107
+   ],
+   "below": 0
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "mobile",
+   "diffPixels": 822,
+   "domDiffs": 6,
+   "bbox": [
+    18,
+    40,
+    207,
+    3644
+   ],
+   "below": 1
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "tablet",
+   "diffPixels": 8621,
+   "domDiffs": 6,
+   "bbox": [
+    24,
+    50,
+    656,
+    2342
+   ],
+   "below": 6
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "bp-1179",
+   "diffPixels": 5105,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    40,
+    975,
+    2436
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "bp-1181",
+   "diffPixels": 6214,
+   "domDiffs": 6,
+   "bbox": [
+    32,
+    43,
+    976,
+    2442
+   ],
+   "below": 5
+  },
+  {
+   "locale": "ar",
+   "key": "quality",
+   "viewport": "desktop",
+   "diffPixels": 5905,
+   "domDiffs": 6,
+   "bbox": [
+    100,
+    43,
+    1141,
+    2405
+   ],
+   "below": 6
+  }
+ ]
+}
