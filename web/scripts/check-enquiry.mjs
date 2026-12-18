@@ -78,8 +78,10 @@ const large = await post(`${base}/api/enquiry`, {
 check(large.response.status === 413, `413: got ${large.response.status}`);
 check(large.json?.error?.code === 'PAYLOAD_TOO_LARGE', `413: got ${large.json?.error?.code}`);
 
+// The default window allows 10 submissions per client; the 11th must be limited.
+const rateLimitMax = Number(process.env.ENQUIRY_RATE_LIMIT_MAX ?? 10);
 let limited = null;
-for (let index = 0; index < 6; index += 1) {
+for (let index = 0; index < rateLimitMax + 1; index += 1) {
   limited = await post(`${base}/api/enquiry`, {headers: client('10.0.0.6')});
 }
 check(limited.response.status === 429, `429: got ${limited.response.status}`);
