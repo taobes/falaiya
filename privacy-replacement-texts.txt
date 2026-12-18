@@ -1,0 +1,75 @@
+SANITY STUDIO 内容替换文本（三语）
+项目 r6l7lo43 / dataset production
+只复制每个 [替换为] 下面的整段文字，粘贴到 Studio 对应位置后 Publish。
+
+====================================================================
+一、隐私页 —— External services 段落
+文档：page-en-privacy / page-ru-privacy / page-ar-privacy
+路径：Content → Sections → [1] Rich text → 小标题 "External services" 下面的段落
+====================================================================
+
+[EN] page-en-privacy
+[替换为]
+Images on this website are delivered by Sanity's image CDN. The website uses no third-party analytics, external fonts or tracking cookies. Telephone and email links open the corresponding applications on your device.
+
+--------------------------------------------------------------------
+
+[RU] page-ru-privacy
+[替换为]
+Изображения на сайте доставляются через CDN изображений Sanity. Сайт не подключает стороннюю аналитику, внешние шрифты или отслеживающие файлы cookie. Ссылки на телефон и почту открывают приложения на вашем устройстве.
+
+--------------------------------------------------------------------
+
+[AR] page-ar-privacy
+[替换为]
+تُقدَّم صور هذا الموقع عبر شبكة توصيل الصور (CDN) الخاصة بـ Sanity. ولا يستخدم الموقع تحليلات خارجية أو خطوطاً خارجية أو ملفات تعريف ارتباط للتتبع. تفتح روابط الهاتف والبريد التطبيقات المناسبة على جهازك.
+
+====================================================================
+二、联系页 —— 同意文案补空格
+文档：page-en-contact / page-ru-contact / page-ar-contact
+路径：Content → Sections → [1] Contact grid → Form
+只改 "Consent text before link" 与 "Consent text after link"，
+"Consent link label" 保持不变。
+注意：before 末尾、after 开头各有一个空格（复制时不要删掉）。
+====================================================================
+
+[EN] page-en-contact
+Consent text before link:
+I have read the 
+
+Consent text after link:
+ and agree to use my information to prepare this enquiry.
+
+（改后整句应为：I have read the privacy notice and agree to use my information to prepare this enquiry.）
+
+--------------------------------------------------------------------
+
+[RU] page-ru-contact
+Consent text before link:
+Я прочитал(а) 
+
+Consent text after link:
+ и согласен(на) использовать мои данные для подготовки этого запроса.
+
+（改后整句应为：Я прочитал(а) уведомление о конфиденциальности и согласен(на) использовать мои данные для подготовки этого запроса.）
+
+--------------------------------------------------------------------
+
+[AR] page-ar-contact
+Consent text before link:
+قرأت 
+
+Consent text after link:
+ وأوافق على استخدام بياناتي لإعداد هذا الاستفسار.
+
+（改后整句应为：قرأت إشعار الخصوصية وأوافق على استخدام بياناتي لإعداد هذا الاستفسار.）
+
+====================================================================
+三、不要改的内容
+====================================================================
+- Slug：privacy / contact
+- Translation key：privacy / contact
+- Title、SEO 字段、Language
+- Page header 区块、其它段落、其它语言文档
+- Consent link label（privacy notice / уведомление о конфиденциальности / إشعار الخصوصية）
+- 任何区块都不要删除
