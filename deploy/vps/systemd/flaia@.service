@@ -1,0 +1,45 @@
+[Unit]
+Description=Flaia Next.js standalone server (%i)
+Documentation=https://github.com/taobes/falaiya
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=flaia
+Group=flaia
+# /srv/flaia/blue and /srv/flaia/green are symlinks to a release's server.js
+# directory. Both colours can run at the same time for zero-downtime switching.
+WorkingDirectory=/srv/flaia/%i
+EnvironmentFile=/srv/flaia/shared/app.env
+Environment=NODE_ENV=production
+ExecStart=/usr/local/lib/flaia/run-instance.sh %i
+Restart=always
+RestartSec=2
+TimeoutStopSec=30
+KillSignal=SIGTERM
+SyslogIdentifier=flaia-%i
+LimitNOFILE=65535
+UMask=0027
+
+# One Next.js process for this site normally stays around 200-350 MB.
+# Keep a hard cap so a runaway cannot take down the other colour or Nginx.
+MemoryHigh=768M
+MemoryMax=1G
+
+# Hardening. The release tree is read-only at runtime; only the ISR cache
+# (/var/lib/flaia) and deploy metadata (/srv/flaia/shared) are writable.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+ReadWritePaths=/srv/flaia /var/lib/flaia
+
+[Install]
+WantedBy=multi-user.target

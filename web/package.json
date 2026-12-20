@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "start:standalone": "node .next/standalone/web/server.js",
+    "typecheck": "tsc --noEmit",
     "content:build": "node scripts/build-reference-content.mjs",
     "content:build:inner": "node scripts/build-inner-content.mjs",
     "test:visual": "node scripts/visual/compare.mjs",

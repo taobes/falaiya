@@ -159,19 +159,17 @@ if (response.ok && result.ok) {
 - 新增预览/灰度域名时必须同步加入 `ENQUIRY_ALLOWED_ORIGINS`（逗号分隔，大小写与末尾斜杠会被归一化）。
 - handler 仍不返回 CORS 头：跨域浏览器请求不会被放行，跨站 JSON 提交需要先通过预检，因此不额外引入 CSRF token。
 
-## 5. 部署（Vercel + Cloudflare DNS，D09/D16）
+## 5. 部署（自托管 VPS + Nginx + Cloudflare，D09/D16）
 
-1. 在 Vercel 项目 Settings → Environment Variables 配置第 3 节变量；先设 `ENQUIRY_MAIL_PROVIDER=mock` 完成前后端联调。
+1. 在 `/srv/flaia/shared/app.env` 配置第 3 节变量（模板见 `deploy/vps/env/app.env.example`）；先设 `ENQUIRY_MAIL_PROVIDER=mock` 完成前后端联调，生产发信前改成 `resend`。
 2. Resend 账号就绪后：
    - 在 Resend 添加域名 `flaiafood.com`，按提示在 Cloudflare 添加 SPF/DKIM（及可选 DMARC）记录；
    - 验证通过后设置 `RESEND_API_KEY`、`ENQUIRY_MAIL_PROVIDER=resend`（或删除该变量走 `auto`）；
    - 发一封真实询盘验证收件、`Reply-To`、退信。
 3. `web/app/api/enquiry/route.ts` 必须使用 Node runtime（`export const runtime = "nodejs"`）：限流键使用 `node:net` 的 `isIP` 做校验，因此核心包不再兼容 Edge runtime。
-4. **构建上下文**：若 Vercel 的 Root Directory 设为 `web/`，Vercel 不会上传仓库根下的 `services/`，§4.1 的相对路径引用会在构建时找不到模块。二选一：
-   - Root Directory 设为仓库根，Build Command / Output Directory 指向 `web/`（推荐，无需改根 `package.json`）；
-   - 或把 `services/enquiry` 作为 workspace/`file:` 依赖装进 `web/`（需要改根 `package.json`，属其他任务边界）。
-5. 上线后检查 Vercel 日志事件：`enquiry.sent`、`enquiry.validation_failed`、`enquiry.origin_blocked`、`enquiry.rate_limited`、`enquiry.honeypot_triggered`、`enquiry.mail_failed`、`enquiry.fallback`。
-6. 保留上一版部署以便回滚（D16）。
+4. **构建上下文**：standalone 产物需要仓库根下的 `services/`。`web/next.config.ts` 已设 `outputFileTracingRoot` 指向仓库根，`deploy/vps/scripts/deploy.sh` 从仓库根解出源码并在 `web/` 构建，不需要 Vercel Root Directory 配置。
+5. 上线后通过 journald 检查事件：`journalctl -u flaia@blue -f` / `flaia@green`，关注 `enquiry.sent`、`enquiry.validation_failed`、`enquiry.origin_blocked`、`enquiry.rate_limited`、`enquiry.honeypot_triggered`、`enquiry.mail_failed`、`enquiry.fallback`。
+6. 发布与回滚见 `deploy/vps/README.md`：蓝绿两实例 + Nginx upstream 切换，保留上一版产物（D16）。
 
 ## 6. 测试覆盖
 
@@ -193,7 +191,7 @@ npm test
 | 项 | 状态 | 说明 |
 |---|---|---|
 | Resend 真实发信 | 未验证 | 账号与 `flaiafood.com` 域名验证未就绪；当前默认 mock，代码与重试已就绪 |
-| 全局限流 | 未完成 | 默认进程内内存，Vercel 多实例下非严格；需 Redis/Upstash 等付费依赖，需客户确认后再引入 |
+| 全局限流 | 单机足够 | 默认进程内内存；单机单活跃实例下即为全局限流，不需要 Redis。仅多源站实例或跨重启严格限流时才需 Redis/Upstash |
 | Cloudflare Turnstile | 未实现 | D14 仅要求 zod + 限流 + 蜜罐；如需叠加验证码需前端密钥与契约扩展 |
 | 自动回复邮件 | 未实现 | 任务范围外；可在 `handler.ts` 成功分支追加第二个 `mailer.send` |
 | SMTP 通道 | 未实现 | 本期只做 Resend；`Mailer` 接口可直接加 SMTP 实现 |
@@ -208,5 +206,5 @@ npm test
 | 决策 | 实现位置 | 验证结果 |
 |---|---|---|
 | D04 品牌 Flaia、公司全称、`sales@flaiafood.com` | `src/mail/templates.ts`（`BRAND`、邮件 HTML/文本页脚）、`src/config.ts`（默认收件/兜底邮箱、默认发件人）、`src/next-route.ts` | `test/templates.test.ts` 断言品牌、公司全称、邮箱、电话与地址，且不含 `FALAIYA`；`test/config.test.ts` 断言默认值 |
-| D09 Next.js App Router + TS，Vercel | `src/handler.ts`（Fetch API）、`src/next-route.ts`（`POST`/`OPTIONS`）、`src/rate-limit.ts`（`node:net`，要求 Node runtime）、README §4–§5 | `npm run typecheck` 通过；61 个测试通过；挂载方式与部署步骤已写入 README |
+| D09 Next.js App Router + TS，自托管 VPS + Nginx | `src/handler.ts`（Fetch API）、`src/next-route.ts`（`POST`/`OPTIONS`）、`src/rate-limit.ts`（`node:net`，要求 Node runtime）、README §4–§5、`deploy/vps/` | `npm run typecheck` 通过；61 个测试通过；standalone + `test:enquiry` 通过；部署步骤已写入 `deploy/vps/README.md` |
 | D14 `/api/enquiry` + Resend/SMTP + zod + 限流 + 蜜罐 + 错误态 | `src/handler.ts`、`src/schema.ts`、`src/rate-limit.ts`、`src/audit.ts`、`src/mail/resend.ts`、`src/mail/mock.ts`、`src/contract.ts`、`CONTRACT.md` | 测试覆盖成功、400/403/405/413/415/429/502/500、Origin 允许列表、真实 IP 优先级、蜜罐审计、CRLF/NUL 拒绝、重试与兜底；SMTP 与隐私政策两项另见缺口表 |
